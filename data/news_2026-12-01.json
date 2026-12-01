@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 12:23:38 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 5,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 4,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 13,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 1,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 16,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 4,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 2,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 1,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "一些 3d 场景好玩的尝试",
+      "link": "https://www.v2ex.com/t/1261094#reply4",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "线下数字化",
+      "lens": "用户作品",
+      "published": "11-30 23:40",
+      "ts": 1796053212,
+      "summary": "最近做了两个 3d 场景，使用的 gpt-6.2 astra ultra heigh 模式，我是一位技术开发但是并没有 TA 基础。借助 gpt 然后自己去看渲染相关的技术名词以及方案，得到两个感觉还可以的结果 链接展示的是其中一个，这是模仿赛博朋克风格做的场景，这种场景感觉做起来细节太多了，现在的这个链接效果我感觉勉强 60 分吧。",
+      "why": "关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 108.76,
+      "relevance": 9
+    },
+    {
+      "title": "第一次使用AI + Figma MCP开发网页小结",
+      "link": "https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/",
+      "source": "前端技术精选",
+      "signals": [
+        "前端技术精选"
+      ],
+      "category": "今日信息流",
+      "topic": "MCP与地图接口",
+      "lens": "技术实践",
+      "published": "11-27 08:00",
+      "ts": 1795737600,
+      "summary": "第一次使用AI + Figma MCP开发网页小结",
+      "why": "关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "前端专业精选",
+      "confidence_class": "professional",
+      "score": 180,
+      "relevance": 21
+    },
+    {
+      "title": "Termexo v0.18.1 与 Fleet v0.1.1 发布，支持桌面悬浮监控和多机编排",
+      "link": "https://www.oschina.net/news/503887",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent编排",
+      "lens": "工具发布",
+      "published": "11-30 00:35",
+      "ts": 1795970157,
+      "summary": "Termexo 是一款采用 MIT 许可证的本地编程 Agent 工作台，用真实终端组织 Claude Code、Codex、OpenCode 等会话。Termexo v0.18.1 已发布，独立的多机编排工具 Termexo Fleet 也已发布 v0.1.1。",
+      "why": "关注编排的可靠性与可恢复性：任务如何调度、失败如何回滚、结果如何验证，复现一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 121,
+      "relevance": 9
+    },
+    {
+      "title": "JeeSite V5.20.0 发布，AI 智枢、帮填、任务、工具集、智能体",
+      "link": "https://www.oschina.net/news/503936",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-01 08:39",
+      "ts": 1796085574,
+      "summary": "升级内容 AI 智枢（界面化配置） 新增 AI 大模型：基于 Spring AI 接入 OpenAI、Ollama、DeepSeek、通义千问、等更多模型 新增 AI 向量库：Chroma、PGVector、Elasticsearch、Milvus、等更多向量库 新增 AI Tool：Spring Bean 本地调用、MCP 远程调用、HTTP 调用 新增 AI MCP：客户端和服务端 Streamable_HTTP、SSE、Std...",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 262.76,
+      "relevance": 36
+    },
+    {
+      "title": "Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent",
+      "link": "https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "实测评价",
+      "published": "11-30 22:19",
+      "ts": 1796048392,
+      "summary": "Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 216.31,
+      "relevance": 27
+    },
+    {
+      "title": "硬技能（hard skills）和软技能（soft skills）",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=39731&do=blog&id=1563035",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "概念科普",
+      "published": "11-28 12:41",
+      "ts": 1795840877,
+      "summary": "硬技能（hard skills）和软技能（soft skills）",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 243,
+      "relevance": 34
+    },
+    {
+      "title": "CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起，续费同价",
+      "link": "https://www.appinn.com/cloudcone-cyber-monday-2026/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "工具发布",
+      "published": "11-30 19:44",
+      "ts": 1796039090,
+      "summary": "CloudCone 又发来邮件，黑五之后的网络星期一（Cyber Monday）优惠上线了。这次有三款洛杉矶 VPS，最低 11.99 美元/年。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 149.45,
+      "relevance": 15
+    },
+    {
+      "title": "TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper",
+      "link": "https://www.appinn.com/telemetrycleaner/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "提示词",
+      "lens": "案例复盘",
+      "published": "11-29 17:16",
+      "ts": 1795943771,
+      "summary": "你知道吗？部分国行安卓手机中，预装了一些没有桌面图标、无法通过常规方式卸载的运营商应用。",
+      "why": "保存可复用的提示结构，用同一输入做一次前后对比。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 102,
+      "relevance": 6
+    },
+    {
+      "title": "周末两天许愿了一个纯 WebGPU 的浏览器 FPS 游戏：零 Three.js、零外部模型与音频，点开即玩",
+      "link": "https://www.v2ex.com/t/1260766#reply12",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "用户作品",
+      "published": "11-29 22:47",
+      "ts": 1795963629,
+      "summary": "纯 AI 写的 WebGPU + WGSL，零 Three.js 运行时 没有引 Three.js 或 Babylon。零外部 3D 模型、零外部贴图、零外部音频。",
+      "why": "可拆出一个界面、交互或游戏机制。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 135,
+      "relevance": 15
+    },
+    {
+      "title": "拓扑量子物态研究获关键理论突破",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/11/2026112494352684158312.shtm?id=158312",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "11-24 17:43",
+      "ts": 1795513380,
+      "summary": "近日，香港科技大学（广州）助理教授周桐、李昊翔课题组在二维层状电子化合物YCl中取得关键理论突破，预言该体系存在多轨道关联拓扑平带，并支持稳健的二维铁磁基态与电门可控的量子反常...",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 140,
+      "relevance": 12
+    },
+    {
+      "title": "R 星确认《GTA 6》地图面向长期更新设计，预留扩展空间",
+      "link": "https://www.ithome.com/1/034/826.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "工具发布",
+      "published": "12-01 10:09",
+      "ts": 1796090989,
+      "summary": "IT之家 12 月 1 日消息，Rockstar Games 表示，在设计《GTA 6》时就已经考虑到游戏的长期生命周期。IT之家注意到，Rockstar 设计副总裁斯蒂芬 · 唐金（Stephen Donkin）在接受 Kotaku 采访时透露，开发团队制作《GTA 6》地图时采用了可拓展的架构，后续如果有需要，就能对地图进行扩容。",
+      "why": "可练习把位置、数据和模糊关系连接起来。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 144.26,
+      "relevance": 15
+    },
+    {
+      "title": "闭源软件还有未来吗",
+      "link": "https://www.v2ex.com/t/1261179#reply30",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-01 10:50",
+      "ts": 1796093422,
+      "summary": "今天下载试用了下 OpenIdea 发现整体的体验和 IntelliJ Idea 很接近了，甚至都还有插件系统 加上 Tauri + Rust 的优势，相信取代 IntelliJ Idea 指日可待 但是在喜迎开源平替以及看乐子的同时 我突然意识到 AI 极大增强了这样的软件迭代模式 让开源社区来分摊软件测试的成本 软件开发者只需要让 AI 不断地生成代码，社区就会自动帮忙测试并提 issue 相比之下，闭源软件因为没有社区只能自己承担测试成本，而复杂软件的测试成本是巨大的…",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 200.48,
+      "relevance": 27
+    },
+    {
+      "title": "到如今终于在 AI 帮助下手写了一个极简 agentLoop",
+      "link": "https://www.v2ex.com/t/1261139#reply4",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "教程方法",
+      "published": "12-01 09:43",
+      "ts": 1796089438,
+      "summary": "一直知道各种 Agent 本质上就是 loop，用户提问 -> agent 查询上下文、调用工具 -> 回答，这个过程不断的循环。眼高手低，今天才参考 pi-agent 的实现，手写实现了一个极简的 loop 循环 + bash 工具： export async function runAgentLoop({ systemPrompt, history, input, model, tools, emit = () => { }, signal, maxTurns = MA…",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 190.12,
+      "relevance": 25
+    },
+    {
+      "title": "苹果升级对 OpenAI 的诉讼，指控前高管唐坦离职前拷贝了数万份机密文件",
+      "link": "https://www.ithome.com/1/034/811.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "专家观点",
+      "published": "12-01 09:43",
+      "ts": 1796089401,
+      "summary": "IT之家 12 月 1 日消息，苹果正在升级和 OpenAI 的法律纠纷，于当地时间周一提交了修改诉状草案。苹果在文件中指控，OpenAI 硬件负责人唐坦（Tang Tan）在 2024 年离职前不久，借助迁移助理工具， 把数万份机密文件以及他在苹果的全部工作邮箱内容复制到了一台个人 MacBook Air 上 。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 189.11,
+      "relevance": 24
+    },
+    {
+      "title": "JeeSite AI 智枢：模型、工具、智能体、表单帮填，一处配置，处处用",
+      "link": "https://www.oschina.net/news/503888",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "11-30 09:47",
+      "ts": 1796003256,
+      "summary": "简介 JeeSite AI 基于 Spring AI 2.x 实现，结构清晰、代码简洁，既适合正式项目使用，也适合作为学习 AI 开发的参考。这是一套可配置的 AI 能力平台。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 181,
+      "relevance": 21
+    },
+    {
+      "title": "智能体系统的风险归因与防御｜AICon北京",
+      "link": "https://www.infoq.cn/article/1t8iBPzjiZ2yAixeRQt7?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "技术实践",
+      "published": "12-01 18:00",
+      "ts": 1796119200,
+      "summary": "智能体系统的风险归因与防御｜AICon北京",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 161.0,
+      "relevance": 15
+    },
+    {
+      "title": "当 Agent 开发的门槛越来越低，企业规模化应用的门槛在哪里？",
+      "link": "https://www.infoq.cn/article/KLWAP1ueDfRiiSuN23lX?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "技术实践",
+      "published": "12-01 17:00",
+      "ts": 1796115600,
+      "summary": "当 Agent 开发的门槛越来越低，企业规模化应用的门槛在哪里？",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 161.0,
+      "relevance": 15
+    },
+    {
+      "title": "年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？",
+      "link": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "概念科普",
+      "published": "12-01 01:45",
+      "ts": 1796060716,
+      "summary": "年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 157.46,
+      "relevance": 15
+    },
+    {
+      "title": "“手搓代码时代已结束”：微软 Copilot 负责人称未来编程会“说人话”就行，推荐试用 Claude Code 等",
+      "link": "https://www.ithome.com/1/034/816.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "专家观点",
+      "published": "12-01 09:54",
+      "ts": 1796090042,
+      "summary": "IT之家 12 月 1 日消息，科技媒体 Windows Latest 今天（12 月 1 日）发布博文，报道称微软 Copilot 负责人查尔斯 · 拉曼纳（Charles Lamanna）近日表示， 逐行读写代码的时代已经过去，未来开发者将更多通过自然语言向 AI 描述软件需求，由系统自动生成并转换为可运行代码。拉曼纳认为，这一转变过程，类似于汇编语言逐渐被高级编程语言取代。",
+      "why": "分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 154.17,
+      "relevance": 17
+    },
+    {
+      "title": "Linux 内核 SquashFS 的作者被 AI 扫描、AI Review 惹怒了。我都怀疑部份扫 Bug 的人、做 Review 的人是不是已经变成“脚本小子”那种状态——也就是拿到工具往死里用，至于代码内容一概不看",
+      "link": "https://www.v2ex.com/t/1261099#reply6",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-01 00:25",
+      "ts": 1796055939,
+      "summary": "相关新闻： SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances 看起来，来龙去脉是： AI 扫描工具生成了一大堆 Bug Issue，于是 Phillip Lougher 提交了 20 个 Patch 做修复。在提交这些 Patch 之前已经有一堆“中间 Patch”，用途是减少 Sashiko AI 产生的噪声。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 152.01,
+      "relevance": 18
+    },
+    {
+      "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+      "link": "https://www.solidot.org/story?sid=86019",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "概念科普",
+      "published": "11-28 23:03",
+      "ts": 1795878233,
+      "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 151,
+      "relevance": 17
+    },
+    {
+      "title": "Rust 编写：AI 助力开源 Linux 显卡驱动，性能较英伟达原版最高提升 23%",
+      "link": "https://www.ithome.com/1/034/848.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-01 11:18",
+      "ts": 1796095116,
+      "summary": "IT之家 12 月 1 日消息，科技媒体 TechPowerUp 昨日（11 月 30 日）发布博文，介绍了名为 Nvdriver 的开源 NVIDIA Linux 内核驱动程序，开发者声称在某些场景下， 其 GPU 性能最高可比 NVIDIA 官方驱动提升 23%。项目成员方面，该项目由 QuixiAI 组织开发，核心贡献者包括 Eric Hartford（@ehartford）、Cinderella-Man、morebrackets、gstephan、kubuntuga…",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 149.64,
+      "relevance": 16
+    },
+    {
+      "title": "Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存",
+      "link": "https://www.appinn.com/strata-0-2-23/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "11-29 16:24",
+      "ts": 1795940684,
+      "summary": "青小蛙最近一直在使用的本地大模型推理工具 Strata 又更新了。最新的 Strata 0.2.23 继续优化了推理性能，尤其是对新模型 Inkling-2-Mini 的支持。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 147,
+      "relevance": 15
+    },
+    {
+      "title": "60万奖金、三大赛道、五款专属赛具！首届移远开发者大赛开启报名",
+      "link": "https://www.oschina.net/news/503945",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "专家观点",
+      "published": "12-01 10:38",
+      "ts": 1796092738,
+      "summary": "11 月 30 日，首届移远开发者大赛正式启动，面向全国高校学生、各行业开发者及技术爱好者开放报名。大赛围绕物联网、人工智能、具身智能三大技术方向，鼓励开发者结合实际应用需求，开展创新应用设计与原型开发，推动前沿技术的实践探索与创新成果转化。",
+      "why": "分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 143.42,
+      "relevance": 12
+    },
+    {
+      "title": ".online 域名续费 122 一年 这正常么？ 我怎么记得.com 域名续费也才几十块不到一百块一年啊。狗腾讯这真良心么？",
+      "link": "https://www.v2ex.com/t/1261140#reply10",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "用户作品",
+      "published": "12-01 09:47",
+      "ts": 1796089653,
+      "summary": "持有 zeronote.online 域名（顺便埋个外链 https://zeronote.online , 即开免登录本地记录草稿笔记） 我记得买的时候 11 块还是十几块一年，妈的续费就变 122 了。刚才看了一下，site chat store 域名都是 第一年便宜 后面续费比肩 com",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 142.14,
+      "relevance": 15
+    },
+    {
+      "title": "Google 因违规暂停比利时的数据中心项目建设",
+      "link": "https://www.solidot.org/story?sid=86024",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "社区观察",
+      "published": "11-30 13:57",
+      "ts": 1796018225,
+      "summary": "Google 暂停了比利时 Farciennes 的数据中心项目建设，当地政府称该项目属于违规建设。当地政府发言人 Nicolas Yernaux 称，Google 未取得相应的规划许可，属于严重违规。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 141.52,
+      "relevance": 15
+    }
+  ]
+}
