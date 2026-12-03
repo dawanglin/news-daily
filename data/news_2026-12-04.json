@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04 00:13:51 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 5,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 16,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 4,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 2,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 1,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "赛博领鸡蛋：POK – 支持 PS2、3DS、Wii 等 22 种游戏系统的 iPhone 模拟器",
+      "link": "https://www.appinn.com/pok-emulator/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "线下数字化",
+      "lens": "工具发布",
+      "published": "12-02 17:47",
+      "ts": 1796204829,
+      "summary": "又到了赛博领鸡蛋的时间。POK 是一款 iPhone、iPad 游戏模拟器，能玩 PS2、PSP、3DS、NDS、GBA、Wii、GameCube 等平台的游戏。",
+      "why": "关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 117,
+      "relevance": 9
+    },
+    {
+      "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "link": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "MCP与地图接口",
+      "lens": "工具发布",
+      "published": "12-04 00:58",
+      "ts": 1796317093,
+      "summary": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "why": "关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 191.0,
+      "relevance": 21
+    },
+    {
+      "title": "OpenAI 和 SpaceX 达成协议，Grok Build 可接入 GPT 模型",
+      "link": "https://www.oschina.net/news/504024/openai-models-stay-grok-build-after-spacex",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "专家观点",
+      "published": "12-03 14:55",
+      "ts": 1796280925,
+      "summary": "OpenAI 官宣和 SpaceX 达成新协议，旗下包括 Astra 在内的模型会继续留在 Grok Build 里。OpenAI 那条帖子写得很客气：“对开发者来说是好消息，OpenAI 和 SpaceX 的团队努力达成了一项新协议，把包括 Astra 在内的 OpenAI 模型带到 @Build（原 Cursor）。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 305.9,
+      "relevance": 45
+    },
+    {
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "link": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "教程方法",
+      "published": "12-04 05:47",
+      "ts": 1796334464,
+      "summary": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 191.0,
+      "relevance": 21
+    },
+    {
+      "title": "大家用 ai 写代码、平时会哪些 skill 呢",
+      "link": "https://www.v2ex.com/t/1261838#reply35",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "实测评价",
+      "published": "12-03 11:12",
+      "ts": 1796267547,
+      "summary": "问了下 ai、ai 推荐的 go-skills、claude-skills",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 156.66,
+      "relevance": 19
+    },
+    {
+      "title": "WorkBuddy 应用生成背后的数据层：腾讯云 PG",
+      "link": "https://www.infoq.cn/article/bchowKxa8389jb948X23?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "技术实践",
+      "published": "12-03 22:33",
+      "ts": 1796308414,
+      "summary": "WorkBuddy 应用生成背后的数据层：腾讯云 PG",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 130.44,
+      "relevance": 9
+    },
+    {
+      "title": "同一段提示词跑四个风格，我把差异记了一次",
+      "link": "https://www.v2ex.com/t/1261959#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "提示词",
+      "lens": "用户作品",
+      "published": "12-03 17:15",
+      "ts": 1796289319,
+      "summary": "最近在测「提示词里的风格词到底占多大权重」，做法比较笨：把主体、材质、构图全部锁死，只换风格描述，同一个花瓶出了四张图。结果按我自己的体感排： 写实：最省事，一句话就够，基本能直接当商品图用。",
+      "why": "保存可复用的提示结构，用同一输入做一次前后对比。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 145.68,
+      "relevance": 16
+    },
+    {
+      "title": "独立开发了一款文字修仙自走棋小游戏《万道棋局》，终于上线了，欢迎大家试玩",
+      "link": "https://www.v2ex.com/t/1261908#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "工具发布",
+      "published": "12-03 15:25",
+      "ts": 1796282746,
+      "summary": "最近独立开发了一款文字修仙自走棋小游戏—— 《万道棋局》 ，目前已经正式上线。游戏将修仙、文字卡牌和自走棋相结合，主要玩法是修士招募、升星、三路布阵和玩家对战，主打轻量化的策略体验。",
+      "why": "可拆出一个界面、交互或游戏机制。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 110.07,
+      "relevance": 9
+    },
+    {
+      "title": "科研人员实现量子纠缠结构高效检测与定量表征",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/2026123201229449158714.shtm?id=158714",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "教程方法",
+      "published": "12-04 04:12",
+      "ts": 1796328720,
+      "summary": "12月1日，深圳国际量子研究院团队在《物理评论快报》发表研究，提出了量子纠缠结构高效测量与定量表征新方法。量子纠缠是量子计算、量子精密测量和量子信息处理的重要资源。",
+      "why": "抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 198.0,
+      "relevance": 22
+    },
+    {
+      "title": "开源版 qOntology 本体工程平台 v1.1.5 发布：新增智能问答，支持自然语言查询知识图谱",
+      "link": "https://www.oschina.net/news/504023",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "工具发布",
+      "published": "12-03 14:50",
+      "ts": 1796280617,
+      "summary": "qOntology 本体工程平台开源版 v1.1.5 正式发布。本次更新新增智能问答功能，支持通过自然语言提问，自动完成语义识别、本体检索、图谱查询与结果生成，并提供查询依据和执行过程追溯，进一步降低知识图谱的使用门槛。",
+      "why": "可练习把位置、数据和模糊关系连接起来。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 170.87,
+      "relevance": 18
+    },
+    {
+      "title": "刚刚，DeepSeek开源！国产芯片扛起AI推理",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077466&idx=1&sn=64b030e7cc4b7fddb26fc361f5f2b81d",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-01 23:28",
+      "ts": 1796138880,
+      "summary": "刚刚，DeepSeek 正式开源高性能推理框架 DeepInfer 在华为昇腾平台上的全套生产级推理代码（采用 Apache 2.0 协议）。该方案已在真实业务中承接 DeepSeek-V4.1-Flash 的大规模用户流量，标志着新一代国产算力按高标准提供大模型线上推理服务的能力通过实战验证。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 224,
+      "relevance": 29
+    },
+    {
+      "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+      "link": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "技术实践",
+      "published": "12-03 23:33",
+      "ts": 1796312039,
+      "summary": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 220.78,
+      "relevance": 27
+    },
+    {
+      "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
+      "link": "https://www.ithome.com/1/036/622.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-03 21:47",
+      "ts": 1796305670,
+      "summary": "IT之家 12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《 DeepSeek AI 系统性风险管理政策摘要 》文件。文件提到，随着人工智能技术与创新的快速发展，模型能力大幅跃升。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 209.19,
+      "relevance": 28
+    },
+    {
+      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+      "link": "https://www.solidot.org/story?sid=86063",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "社区观察",
+      "published": "12-03 15:52",
+      "ts": 1796284367,
+      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 206.22,
+      "relevance": 27
+    },
+    {
+      "title": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二",
+      "link": "https://www.oschina.net/news/504038",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-03 17:10",
+      "ts": 1796289024,
+      "summary": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二 通用代码生成器光船已发布特默尔尝鲜版三，使用人工智能和伪人工智能界面演示生成示例。相关视频请见：https://www.bilibili.com/video/BV1VPkvz1E6X/ 光船特默尔尝鲜版三修复了人工智能界面前端代码生成的缺陷，请见相关视频中的演示内容。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 201.65,
+      "relevance": 24
+    },
+    {
+      "title": "第一次使用AI + Figma MCP开发网页小结",
+      "link": "https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/",
+      "source": "前端技术精选",
+      "signals": [
+        "前端技术精选"
+      ],
+      "category": "今日信息流",
+      "topic": "MCP与地图接口",
+      "lens": "技术实践",
+      "published": "11-27 08:00",
+      "ts": 1795737600,
+      "summary": "第一次使用AI + Figma MCP开发网页小结",
+      "why": "关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "前端专业精选",
+      "confidence_class": "professional",
+      "score": 180,
+      "relevance": 21
+    },
+    {
+      "title": "两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来",
+      "link": "https://www.oschina.net/news/504036/laravel-for-rust-golang",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "专家观点",
+      "published": "12-03 15:39",
+      "ts": 1796283548,
+      "summary": "Laravel 这两天连着发了两个新框架：12 月 1 日 Laravel Rust，12 月 2 日 Laravel Go。创始人 Taylor Otwell 表示这是一份献给社区的礼物。",
+      "why": "分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 161.14,
+      "relevance": 16
+    },
+    {
+      "title": "这届「云计算春晚」，Agent站上C位",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077872&idx=1&sn=a55ea2821520983a7af2fb764ab5544b",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "专业报道",
+      "published": "12-03 14:59",
+      "ts": 1796281140,
+      "summary": "云计算开始围绕Agent重新设计。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 158.92,
+      "relevance": 15
+    },
+    {
+      "title": "ISPRS IJGI特刊征稿丨空间数据科学与知识发现（第二卷）",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/2026122151424694158620.shtm?id=158620",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "概念科普",
+      "published": "12-03 00:00",
+      "ts": 1796227200,
+      "summary": "期刊名：ISPRS IJGI 期刊主页：https://www.mdpi.com/journal/ijgi 空间数据科学与知识发现已成为应对城镇化、环境可持续性和资源管理等复杂挑战的...",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 155,
+      "relevance": 15
+    },
+    {
+      "title": "华为鸿蒙终端设备数破亿后：HarmonyOS 7.0.0（API 26.0.0）设备量占比跃升至 89.20%",
+      "link": "https://www.ithome.com/1/036/613.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-03 21:19",
+      "ts": 1796303992,
+      "summary": "IT之家 12 月 3 日消息，华为开发者官网今日更新了存量设备 API 版本使用数量参考。截至 2026 年 12 月 1 日，HarmonyOS 设备各 API 版本使用量占比如下（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）： HarmonyOS 版本 API 版本 设备量占比 7.0.0 26.0.0 89.20% 6.1.0 6.1.1(24) 6.30% 6.1.0 6.1.0(23) 3.05% 6.0.0 6.0.…",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 154.04,
+      "relevance": 17
+    },
+    {
+      "title": "逼近GPT-6.1！VideoRSI让27B开源模型在自我进化中学会当导演",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077872&idx=3&sn=7b45d1cb71a0d9e837fcf76266260992",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-03 14:59",
+      "ts": 1796281140,
+      "summary": "从写代码到构建动态世界，VideoRSI让开源模型通过可验证的自我进化，实现媲美顶尖闭源模型的复杂视觉编程能力。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 153.92,
+      "relevance": 14
+    },
+    {
+      "title": "Linger：我们做了一个比 Grok Bot 还好用的本地个人 Agent，已开源（附早鸟福利）",
+      "link": "https://www.v2ex.com/t/1261834#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-03 11:09",
+      "ts": 1796267366,
+      "summary": "各位 V 友好，我们是 Linger 团队。上周我们把 Linger 开源了 目前突破了 5.8k ⭐ Linger 是一个完全跑在本地的个人 Agent：记忆、工具和工作流都在你自己的电脑上运转，本地推理 0 token 费用。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 148.64,
+      "relevance": 17
+    },
+    {
+      "title": "英国宣布禁止公共部门支付勒索软件赎金，中大型企业须强制报告网络安全事件",
+      "link": "https://www.ithome.com/1/036/627.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "案例复盘",
+      "published": "12-03 22:07",
+      "ts": 1796306862,
+      "summary": "IT之家 12 月 3 日消息，英国政府今天宣布，该国学校、地方政府和医院等公共部门将被禁止支付勒索软件赎金，未来中大型企业需要强制报告网络安全事件，确保所有勒索软件攻击案件都能登记在政府系统中。英国政府将于本月晚些时候公布《国家网络行动计划》，为英国网络安全体系带来跨时代的升级。",
+      "why": "可练习把位置、数据和模糊关系连接起来。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 144.3,
+      "relevance": 15
+    },
+    {
+      "title": "可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077612&idx=3&sn=4e3b81178829945a7926e4b7be587db7",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-02 19:17",
+      "ts": 1796210220,
+      "summary": "让编码智能体在制作全过程中「看见、听见」自己渲染的草稿并定位修复。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 144,
+      "relevance": 13
+    },
+    {
+      "title": "全自动无人驾驶地铁加速普及：全国 25 城累计开通 71 条，总里程超 2000 公里",
+      "link": "https://www.ithome.com/1/036/590.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "四川生活",
+      "lens": "科技资讯",
+      "published": "12-03 20:04",
+      "ts": 1796299461,
+      "summary": "IT之家 12 月 3 日消息，据新华社今日报道，随着天津地铁 8 号线及延伸线于 11 月 28 日正式开通初期运营，成为天津首条采用 GoA4 级全自动无人驾驶技术的地铁线路，我国已经有越来越多城市应用全自动无人驾驶地铁。中国城市轨道交通协会数据显示，截至 2026 年 6 月 30 日，中国内地已有北京、上海、深圳等 25 个城市累计开通全自动运行城轨交通线路 71 条，已投入运营的全自动运行线路总长度达到 2073.80 公里，占已投运城轨交通线路总里程的 15.6…",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 143.62,
+      "relevance": 15
+    },
+    {
+      "title": "拓扑量子物态研究获关键理论突破",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/11/2026112494352684158312.shtm?id=158312",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "11-24 17:43",
+      "ts": 1795513380,
+      "summary": "近日，香港科技大学（广州）助理教授周桐、李昊翔课题组在二维层状电子化合物YCl中取得关键理论突破，预言该体系存在多轨道关联拓扑平带，并支持稳健的二维铁磁基态与电门可控的量子反常...",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 140,
+      "relevance": 12
+    }
+  ]
+}
