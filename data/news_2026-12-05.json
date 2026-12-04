@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05 05:46:27 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 5,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 17,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 3,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 14,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 2,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 3,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 2,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "赛博领鸡蛋：POK – 支持 PS2、3DS、Wii 等 22 种游戏系统的 iPhone 模拟器",
+      "link": "https://www.appinn.com/pok-emulator/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "线下数字化",
+      "lens": "工具发布",
+      "published": "12-02 17:47",
+      "ts": 1796204829,
+      "summary": "又到了赛博领鸡蛋的时间。POK 是一款 iPhone、iPad 游戏模拟器，能玩 PS2、PSP、3DS、NDS、GBA、Wii、GameCube 等平台的游戏。",
+      "why": "关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 117,
+      "relevance": 9
+    },
+    {
+      "title": "qData 主数据平台（qData-mdm）开源版 v1.0.3 发布：新增主数据状态配置，升级批量导入审批与质量任务管控",
+      "link": "https://www.oschina.net/news/504067",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "空间数据库",
+      "lens": "工具发布",
+      "published": "12-04 15:48",
+      "ts": 1796370505,
+      "summary": "qData 主数据平台开源版 v1.0.3 正式发布。本次更新新增主数据域与模型目录状态配置，同时围绕质量任务操作管控、批量导入审批及页面信息展示进行优化，进一步完善主数据管理流程与使用体验。",
+      "why": "关注实体如何建立关系与去重：对齐规则、增量维护和规模下的性能，优先试能跑通的小数据。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 169.35,
+      "relevance": 18
+    },
+    {
+      "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "link": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "MCP与地图接口",
+      "lens": "工具发布",
+      "published": "12-04 00:58",
+      "ts": 1796317093,
+      "summary": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "why": "关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 183,
+      "relevance": 21
+    },
+    {
+      "title": "谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型",
+      "link": "https://www.ithome.com/1/037/259.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-04 19:22",
+      "ts": 1796383370,
+      "summary": "IT之家 12 月 4 日消息，谷歌今日宣布，Gemini 4 Neon 模型开始向全球 Google AI Pro 和 Ultra 订阅用户开放，并正式接入谷歌搜索引擎中的 AI Mode（AI 模式）。IT之家注：符合条件的用户可以在 AI Mode 的模型选择菜单中手动切换至 Gemini 4 Neon，用于处理更复杂、需要多步骤推理的问题。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 251.54,
+      "relevance": 37
+    },
+    {
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "案例复盘",
+      "published": "12-04 21:00",
+      "ts": 1796389200,
+      "summary": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 188.08,
+      "relevance": 21
+    },
+    {
+      "title": "开源网站拦截插件 LocalBlock v1.0.0 发布，BlockSite 平替",
+      "link": "https://www.oschina.net/news/504045",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-03 22:46",
+      "ts": 1796309210,
+      "summary": "LocalBlock 正式发布 今天，开源的网站拦截插件 LocalBlock 本地拦截发布 v1.0.0。LocalBlock 是一款 Chrome 网站拦截插件：按时间表屏蔽让你分心的网站，给网站设每天可用时长，开专注计时。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 171,
+      "relevance": 19
+    },
+    {
+      "title": "英伟达把超算送上天，下一步是轨道数据中心",
+      "link": "https://www.oschina.net/news/504053",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "工具发布",
+      "published": "12-04 10:28",
+      "ts": 1796351309,
+      "summary": "NVIDIA 在 GTC DC 大会上发布了 Kyber Galaxy——一台专门为太空设计的 AI 超算。明年随 SpaceX 发射。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 137.57,
+      "relevance": 12
+    },
+    {
+      "title": "Prompt-AI.Art 提示词收录、管理、使用一条龙",
+      "link": "https://www.v2ex.com/t/1262215#reply1",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "提示词",
+      "lens": "工具发布",
+      "published": "12-04 16:05",
+      "ts": 1796371529,
+      "summary": "Prompt-AI.Art 最近把自己收藏 AI 生图提示词的习惯，整理成了一个小工作流工具，整个工具分为以下三个端点: 网页端 网页端可以查看所有公开收录的生图提示词，也可以查看和管理自己收录或收藏的提示词，同时后台还提供了免费的基于 LLM 的图片反推提示词和翻译功能，支持中文和英语互译，未申请公开的提示词，不会被其他人看到，但不影响收录者自己使用。对于申请公开的提示词，需要管理员后台审核处理后进行公开，避免出现违反相关地域或服务器条例的图像。",
+      "why": "保存可复用的提示结构，用同一输入做一次前后对比。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 278.44,
+      "relevance": 43
+    },
+    {
+      "title": "Chrome 扩展「页译」-AI 网页翻译，提取、更正，支持网页登录和 API key 模式",
+      "link": "https://www.v2ex.com/t/1262258#reply3",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "工具发布",
+      "published": "12-04 18:09",
+      "ts": 1796378990,
+      "summary": "页译 · AI 网页翻译 Chrome 扩展 经常需要把外文网文章整理成中文？「页译」可以在浏览器里对照翻译，并把译文复制成可粘贴到 CMS 或 HTML 编辑器的干净 HTML。",
+      "why": "可拆出一个界面、交互或游戏机制。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 139.13,
+      "relevance": 15
+    },
+    {
+      "title": "科研人员实现量子纠缠结构高效检测与定量表征",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/2026123201229449158714.shtm?id=158714",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "教程方法",
+      "published": "12-04 04:12",
+      "ts": 1796328720,
+      "summary": "12月1日，深圳国际量子研究院团队在《物理评论快报》发表研究，提出了量子纠缠结构高效测量与定量表征新方法。量子纠缠是量子计算、量子精密测量和量子信息处理的重要资源。",
+      "why": "抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 190,
+      "relevance": 22
+    },
+    {
+      "title": "ISPRS IJGI特刊征稿丨空间数据科学与知识发现（第二卷）",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/2026122151424694158620.shtm?id=158620",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "概念科普",
+      "published": "12-03 00:00",
+      "ts": 1796227200,
+      "summary": "期刊名：ISPRS IJGI 期刊主页：https://www.mdpi.com/journal/ijgi 空间数据科学与知识发现已成为应对城镇化、环境可持续性和资源管理等复杂挑战的...",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 155,
+      "relevance": 15
+    },
+    {
+      "title": "MiniMax M4 发布，2.74 万亿参数的原生多模态模型",
+      "link": "https://www.oschina.net/news/504057/minimax-m4",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-04 10:55",
+      "ts": 1796352933,
+      "summary": "MiniMax 宣布推出最新多模态模型 M4：2.74 万亿参数、单 Token 激活 660 亿、百万 Token 上下文，原生多模态，并表示这是他们迄今训练过的最智能的模型。在大部分能观测的任务上，包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的...",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 222.72,
+      "relevance": 29
+    },
+    {
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-05 02:11",
+      "ts": 1796407863,
+      "summary": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 219.81,
+      "relevance": 27
+    },
+    {
+      "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
+      "link": "https://www.ithome.com/1/037/190.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "概念科普",
+      "published": "12-04 18:07",
+      "ts": 1796378844,
+      "summary": "IT之家 12 月 4 日消息，阿里巴巴今日宣布，开放“百慕大”科研大模型系统， 为全球科学家提供服务 ，推动跨学科知识融合，加速科学发现与创新进程。官方表示，基于千问大模型，百慕大科研大模型系统 将科研人员置于研究的主导地位 ，其目的不是用 AI 代替科学家，而是为科学家创造一个可以激发潜能，承担海量繁杂工作的科研平台。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 206.12,
+      "relevance": 28
+    },
+    {
+      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+      "link": "https://www.solidot.org/story?sid=86063",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "社区观察",
+      "published": "12-03 15:52",
+      "ts": 1796284367,
+      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 201,
+      "relevance": 27
+    },
+    {
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "link": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "教程方法",
+      "published": "12-04 05:47",
+      "ts": 1796334464,
+      "summary": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 183.01,
+      "relevance": 21
+    },
+    {
+      "title": "第一次使用AI + Figma MCP开发网页小结",
+      "link": "https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/",
+      "source": "前端技术精选",
+      "signals": [
+        "前端技术精选"
+      ],
+      "category": "今日信息流",
+      "topic": "MCP与地图接口",
+      "lens": "技术实践",
+      "published": "11-27 08:00",
+      "ts": 1795737600,
+      "summary": "第一次使用AI + Figma MCP开发网页小结",
+      "why": "关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "前端专业精选",
+      "confidence_class": "professional",
+      "score": 180,
+      "relevance": 21
+    },
+    {
+      "title": "写了个纯本地导出 ChatGPT / Claude / Gemini 对话的 Chrome 插件，刚过审上架",
+      "link": "https://www.v2ex.com/t/1262237#reply2",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-04 17:00",
+      "ts": 1796374842,
+      "summary": "平时写代码查资料经常同时开着 ChatGPT、Claude 和 Gemini，对话聊长了想存成 Markdown 丢进 Obsidian 归档一直挺麻烦。之前试过几个导出插件，不是只支持单个平台，就是要注册账号同步到别人服务器，不太放心把工作对话传出去。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 168.75,
+      "relevance": 21
+    },
+    {
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "link": "https://www.qbitai.com/2026/12/514926.html",
+      "source": "量子位",
+      "signals": [
+        "量子位"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "专家观点",
+      "published": "12-04 11:57",
+      "ts": 1796356644,
+      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 155.06,
+      "relevance": 15
+    },
+    {
+      "title": "这届「云计算春晚」，Agent站上C位",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077872&idx=1&sn=a55ea2821520983a7af2fb764ab5544b",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "专业报道",
+      "published": "12-03 14:59",
+      "ts": 1796281140,
+      "summary": "云计算开始围绕Agent重新设计。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 154,
+      "relevance": 15
+    },
+    {
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "link": "https://www.qbitai.com/2026/12/514860.html",
+      "source": "量子位",
+      "signals": [
+        "量子位"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "专业报道",
+      "published": "12-03 21:41",
+      "ts": 1796305313,
+      "summary": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 153,
+      "relevance": 15
+    },
+    {
+      "title": "逼近GPT-6.1！VideoRSI让27B开源模型在自我进化中学会当导演",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077872&idx=3&sn=7b45d1cb71a0d9e837fcf76266260992",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-03 14:59",
+      "ts": 1796281140,
+      "summary": "从写代码到构建动态世界，VideoRSI让开源模型通过可验证的自我进化，实现媲美顶尖闭源模型的复杂视觉编程能力。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 149,
+      "relevance": 14
+    },
+    {
+      "title": "可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077612&idx=3&sn=4e3b81178829945a7926e4b7be587db7",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-02 19:17",
+      "ts": 1796210220,
+      "summary": "让编码智能体在制作全过程中「看见、听见」自己渲染的草稿并定位修复。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 144,
+      "relevance": 13
+    },
+    {
+      "title": "谷歌更新 Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有效性",
+      "link": "https://www.ithome.com/1/037/286.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "提示词",
+      "lens": "工具发布",
+      "published": "12-04 22:08",
+      "ts": 1796393300,
+      "summary": "IT之家 12 月 4 日消息，谷歌宣布已在 Gemini Interactions API 中推出会话中途修改系统指令和工具列表的功能，目前暂处于预览阶段。开发者可以在智能体运行过程中的任意一轮添加新的系统指令，或动态调整模型可调用的工具，无需重新处理此前的完整对话历史，也不会因此产生额外的历史上下文处理成本。",
+      "why": "保存可复用的提示结构，用同一输入做一次前后对比。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 132.46,
+      "relevance": 13
+    },
+    {
+      "title": "新成果使量子传感增益再攀新高",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/11/2026112622822854158467.shtm?id=158467",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "专家观点",
+      "published": "11-27 06:08",
+      "ts": 1795730880,
+      "summary": "日前，记者从清华大学获悉，该校交叉信息院孙麓岩教授研究团队联合中国科学技术大学邹长铃和李明团队、浙江大学王浩华团队，在超导电路量子电动力学平台上提出并实现了Fock空间量子共焦...",
+      "why": "分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 130,
+      "relevance": 10
+    },
+    {
+      "title": "GitHub万星大佬扎堆B站当UP主，中文AI开源有了第二主场",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077612&idx=2&sn=0d2aa0844495a8b976f126e65a6adbbb",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-02 19:17",
+      "ts": 1796210220,
+      "summary": "写代码在GitHub，找用户、找队友、找灵感，都在B站。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 129,
+      "relevance": 10
+    }
+  ]
+}
