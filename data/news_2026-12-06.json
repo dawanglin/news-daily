@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06 05:40:55 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 2,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 9,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 14,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 2,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 1,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 2,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "赛博领鸡蛋：POK – 支持 PS2、3DS、Wii 等 22 种游戏系统的 iPhone 模拟器",
+      "link": "https://www.appinn.com/pok-emulator/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "线下数字化",
+      "lens": "工具发布",
+      "published": "12-02 17:47",
+      "ts": 1796204829,
+      "summary": "又到了赛博领鸡蛋的时间。POK 是一款 iPhone、iPad 游戏模拟器，能玩 PS2、PSP、3DS、NDS、GBA、Wii、GameCube 等平台的游戏。",
+      "why": "关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 117,
+      "relevance": 9
+    },
+    {
+      "title": "qData 主数据平台（qData-mdm）开源版 v1.0.3 发布：新增主数据状态配置，升级批量导入审批与质量任务管控",
+      "link": "https://www.oschina.net/news/504067",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "空间数据库",
+      "lens": "工具发布",
+      "published": "12-04 15:48",
+      "ts": 1796370505,
+      "summary": "qData 主数据平台开源版 v1.0.3 正式发布。本次更新新增主数据域与模型目录状态配置，同时围绕质量任务操作管控、批量导入审批及页面信息展示进行优化，进一步完善主数据管理流程与使用体验。",
+      "why": "关注实体如何建立关系与去重：对齐规则、增量维护和规模下的性能，优先试能跑通的小数据。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 166,
+      "relevance": 18
+    },
+    {
+      "title": "MiniMax M4 发布，2.74 万亿参数的原生多模态模型",
+      "link": "https://www.oschina.net/news/504057/minimax-m4",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-04 10:55",
+      "ts": 1796352933,
+      "summary": "MiniMax 宣布推出最新多模态模型 M4：2.74 万亿参数、单 Token 激活 660 亿、百万 Token 上下文，原生多模态，并表示这是他们迄今训练过的最智能的模型。在大部分能观测的任务上，包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的...",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 221,
+      "relevance": 29
+    },
+    {
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "案例复盘",
+      "published": "12-04 21:00",
+      "ts": 1796389200,
+      "summary": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 183,
+      "relevance": 21
+    },
+    {
+      "title": "[开源] 写了三个多月，DeepSeek Harness / DSH 跨机协同插件 dsh-zen-remote 3.0 发布",
+      "link": "https://www.v2ex.com/t/1262394#reply3",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-05 15:37",
+      "ts": 1796456224,
+      "summary": "如果你用 DeepSeek/DSH ，又有多设备远程办公的需求，我建议你试试我的这款插件 dsh-zen-remote 。简单来说，这个插件可以把任意电脑上的 DSH 会话无缝挂载到你面前电脑的 DSH APP 里，会话内的模型选择器、AGENT 预设、快捷指令（ /*指令 、 @* 指令以及远端安装插件的自定义指令）、侧边栏工具（文件浏览器、网页浏览器、Git 历史、终端等待）都是你远程电脑上的，可以做到无感本地化体验。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 173.31,
+      "relevance": 22
+    },
+    {
+      "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
+      "link": "https://www.ithome.com/1/037/556.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "科技资讯",
+      "published": "12-05 23:15",
+      "ts": 1796483729,
+      "summary": "IT之家 12 月 5 日消息，据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。根据起诉书，居民们表示， 60 多台燃气发电机发出持续的轰鸣声，堪比“喷气发动机” ，在夜间尤为明显。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 142.86,
+      "relevance": 15
+    },
+    {
+      "title": "下个月不会续订 Codex 了",
+      "link": "https://www.v2ex.com/t/1262003#reply58",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "提示词",
+      "lens": "用户讨论",
+      "published": "12-03 21:41",
+      "ts": 1796305262,
+      "summary": "我感觉现在的 Gpt 简直是人工智障，在我的所有任务上，我是说所有任务，sol6.2 都远远不如 ds4.1flash，比如让他解决一个 bug，sol6.2 回复得很快，但是会给一些假大空的泛泛之谈，不像是 agent 反倒是 chatbot，反观 ds，能够不断思考、执行，很久之后会给我找到 bug 的解决办法。可能给 sol 更全的提示词也能做到，但是 ds 更简单的提示词就能完成啊（缺点就是真的很慢），更别提 opus5.5 了，我简直不敢相信在评分上，sol6.2…",
+      "why": "保存可复用的提示结构，用同一输入做一次前后对比。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 83,
+      "relevance": 5
+    },
+    {
+      "title": "开源工具网页快开 v1.1.0 发布：Mac 用 Spotlight 拼音直达常用网址",
+      "link": "https://www.oschina.net/news/504044",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "工具发布",
+      "published": "12-03 22:46",
+      "ts": 1796309200,
+      "summary": "网页快开正式发布 今天，开源的 Mac 工具网页快开（weblink-launcher）发布 v1.1.0。每天要打开的网址就那么几个：公司邮箱、云控制台、Jenkins、GitHub、各种后台…… 收藏夹翻起来慢，地址栏又记不全。",
+      "why": "可拆出一个界面、交互或游戏机制。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 136,
+      "relevance": 12
+    },
+    {
+      "title": "科研人员实现量子纠缠结构高效检测与定量表征",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/2026123201229449158714.shtm?id=158714",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "教程方法",
+      "published": "12-04 04:12",
+      "ts": 1796328720,
+      "summary": "12月1日，深圳国际量子研究院团队在《物理评论快报》发表研究，提出了量子纠缠结构高效测量与定量表征新方法。量子纠缠是量子计算、量子精密测量和量子信息处理的重要资源。",
+      "why": "抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 190,
+      "relevance": 22
+    },
+    {
+      "title": "ISPRS IJGI特刊征稿丨空间数据科学与知识发现（第二卷）",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/2026122151424694158620.shtm?id=158620",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "概念科普",
+      "published": "12-03 00:00",
+      "ts": 1796227200,
+      "summary": "期刊名：ISPRS IJGI 期刊主页：https://www.mdpi.com/journal/ijgi 空间数据科学与知识发现已成为应对城镇化、环境可持续性和资源管理等复杂挑战的...",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 155,
+      "relevance": 15
+    },
+    {
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-05 19:00",
+      "ts": 1796468400,
+      "summary": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 217.44,
+      "relevance": 27
+    },
+    {
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-05 02:11",
+      "ts": 1796407863,
+      "summary": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 213,
+      "relevance": 27
+    },
+    {
+      "title": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二",
+      "link": "https://www.oschina.net/news/504038",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-03 17:10",
+      "ts": 1796289024,
+      "summary": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二 通用代码生成器光船已发布特默尔尝鲜版三，使用人工智能和伪人工智能界面演示生成示例。相关视频请见：https://www.bilibili.com/video/BV1VPkvz1E6X/ 光船特默尔尝鲜版三修复了人工智能界面前端代码生成的缺陷，请见相关视频中的演示内容。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 196,
+      "relevance": 24
+    },
+    {
+      "title": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+      "link": "https://www.ithome.com/1/037/527.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-05 19:28",
+      "ts": 1796470139,
+      "summary": "IT之家 12 月 5 日消息，12 月 4 日，抖音生活服务更新《抖音生活服务 AIGC 创作规范》，明确 AI 标识、素材授权、营销真实性等要求。据规范正文，面向中国内地用户、使用 AIGC 或深度合成技术制作发布的内容，须通过平台的创作者声明功能，在显著位置标注“内容由 AI 生成”，路径为“作品发布页面 - 添加自主声明 - 内容由 AI 生成”。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 186.6,
+      "relevance": 24
+    },
+    {
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "link": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "教程方法",
+      "published": "12-04 05:47",
+      "ts": 1796334464,
+      "summary": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 183,
+      "relevance": 21
+    },
+    {
+      "title": "Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI",
+      "link": "https://www.ithome.com/1/037/535.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "专家观点",
+      "published": "12-05 20:18",
+      "ts": 1796473126,
+      "summary": "IT之家 12 月 5 日消息，Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）在 X 上发文称，谷歌 Gemini Neon 模型“极其智能”。斯威尼表示，在使用该模型研究复杂数学问题时，AI 已经能够提出超出自己当前理解思路和处理问题的速度，导致他不得不反过来向 AI 学习相关知识，才能跟上模型的推理进度。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 176.88,
+      "relevance": 22
+    },
+    {
+      "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
+      "link": "https://www.ithome.com/1/037/501.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-05 17:41",
+      "ts": 1796463683,
+      "summary": "IT之家 12 月 5 日消息，OpenAI 在其公开数学研究仓库中发布了一组关于四维光滑庞加莱猜想的预印本论文，声称利用内部 AI 模型构造出了该猜想的反例。其中，论文《利用霍瓦诺夫同调检测奇异四维球面》（Exotic four-spheres detected by Khovanov homology）提出了一系列光滑同伦四维球面，并试图证明它们虽然与标准四维球面具有相同的拓扑结构，却无法通过光滑变换相互转换。",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 171.0,
+      "relevance": 21
+    },
+    {
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "link": "https://www.qbitai.com/2026/12/515519.html",
+      "source": "量子位",
+      "signals": [
+        "量子位"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "概念科普",
+      "published": "12-05 17:13",
+      "ts": 1796461999,
+      "summary": "1999年，Agent就得有记忆了",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 161.85,
+      "relevance": 16
+    },
+    {
+      "title": "这届「云计算春晚」，Agent站上C位",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077872&idx=1&sn=a55ea2821520983a7af2fb764ab5544b",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "专业报道",
+      "published": "12-03 14:59",
+      "ts": 1796281140,
+      "summary": "云计算开始围绕Agent重新设计。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 154,
+      "relevance": 15
+    },
+    {
+      "title": "双十二给自己的 pycharm 和 goland 续了三年，依然需要好用的 IDE 看代码",
+      "link": "https://www.v2ex.com/t/1262457#reply8",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "实测评价",
+      "published": "12-05 23:05",
+      "ts": 1796483125,
+      "summary": "虽然现在 AI 写代码这么屌炸天 但是工作中，楼主依然有在认真 review AI 拉的代码 pycharm 和 goland 用好多年， 其他的都用不上 看公众号说，双十二有特殊优惠，买三年送一年，赶紧又上车了 不晓得是不是最后一次买了",
+      "why": "把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 153.8,
+      "relevance": 18
+    },
+    {
+      "title": "逼近GPT-6.1！VideoRSI让27B开源模型在自我进化中学会当导演",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077872&idx=3&sn=7b45d1cb71a0d9e837fcf76266260992",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-03 14:59",
+      "ts": 1796281140,
+      "summary": "从写代码到构建动态世界，VideoRSI让开源模型通过可验证的自我进化，实现媲美顶尖闭源模型的复杂视觉编程能力。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 149,
+      "relevance": 14
+    },
+    {
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "link": "https://www.qbitai.com/2026/12/515122.html",
+      "source": "量子位",
+      "signals": [
+        "量子位"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "专业报道",
+      "published": "12-05 13:13",
+      "ts": 1796447633,
+      "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 145.52,
+      "relevance": 13
+    },
+    {
+      "title": "用 Rust 和 GPUI 重写了 MQTT Explorer",
+      "link": "https://www.v2ex.com/t/1262401#reply1",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-05 15:49",
+      "ts": 1796456949,
+      "summary": "平时开发经常用到经典的 MQTT Explorer，最近折腾 Rust 和 GPUI，从零写了一个原生客户端 MQTT Explorer Rust，目标是在尽量 1:1 还原原版经典交互和布局的前提下，去掉 Electron 的运行时依赖，并顺手补上几个自己日常很想要的功能。GitHub 仓库： https://github.com/HanHan666666/MQTT-Explorer-Rust Releases 下载（Win / macOS / Linux）： https…",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 138.38,
+      "relevance": 15
+    },
+    {
+      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+      "link": "https://sspai.com/post/120053",
+      "source": "少数派",
+      "signals": [
+        "少数派"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "实测评价",
+      "published": "12-05 15:57",
+      "ts": 1796457457,
+      "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。查看全文",
+      "why": "可拆出一个界面、交互或游戏机制。把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "数字生活来源",
+      "confidence_class": "professional",
+      "score": 133.43,
+      "relevance": 12
+    },
+    {
+      "title": "新成果使量子传感增益再攀新高",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/11/2026112622822854158467.shtm?id=158467",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "专家观点",
+      "published": "11-27 06:08",
+      "ts": 1795730880,
+      "summary": "日前，记者从清华大学获悉，该校交叉信息院孙麓岩教授研究团队联合中国科学技术大学邹长铃和李明团队、浙江大学王浩华团队，在超导电路量子电动力学平台上提出并实现了Fock空间量子共焦...",
+      "why": "分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 130,
+      "relevance": 10
+    },
+    {
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "link": "https://www.qbitai.com/2026/12/515097.html",
+      "source": "量子位",
+      "signals": [
+        "量子位"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-05 10:22",
+      "ts": 1796437366,
+      "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 124.57,
+      "relevance": 9
+    }
+  ]
+}
