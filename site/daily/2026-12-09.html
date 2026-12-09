@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f4ee"><meta name="description" content="每日情报简报：筛掉政治造势，留下能理解、能尝试、能落地的信息。"><title>每日情报简报 - 2026-12-09</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f6f4ee;
+  --panel: #fbfaf6;
+  --ink: #24313c;
+  --body: #38454f;
+  --muted: #6c7984;
+  --line: #dfe4e6;
+  --news: #2f7d66;
+  --news-soft: #e2eee9;
+  --biz: #a5672f;
+  --biz-soft: #f3eadb;
+  --focus: #2f7d66;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Micro Hei", sans-serif;
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: var(--news); color: #fff; }
+a { color: inherit; }
+.mast { padding: 34px 40px 22px; border-bottom: 1px solid var(--line); }
+.mast-inner, .page, .footer-inner { width: min(100% - 64px, 1200px); margin-inline: auto; }
+.mast-top { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.mast-links { display: inline-flex; align-items: center; gap: 22px; font-size: 14px; }
+.mast-links a { text-decoration: none; color: var(--muted); padding: 6px 2px; border-bottom: 2px solid transparent; }
+.mast-links a:hover { color: var(--ink); border-bottom-color: var(--news); }
+.mast h1 { margin: 26px 0 4px; font-size: 34px; line-height: 1.15; letter-spacing: -.01em; }
+.mast .subtitle { margin: 0 0 12px; font-size: 17px; color: var(--body); }
+.mast .meta { margin: 0; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.mast .direction { margin: 18px 0 0; color: var(--body); font-size: 14px; border-left: 3px solid var(--news); padding-left: 12px; }
+.layout { display: block; padding: 30px 0 20px; }
+.section-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 18px; padding: 0 0 12px; border-bottom: 1px solid var(--line); margin-bottom: 6px; }
+.section-heading h2 { margin: 0; font-size: 18px; line-height: 1.3; letter-spacing: -.01em; }
+.section-heading > span { color: var(--muted); font-size: 12px; }
+.head-right { display: inline-flex; align-items: baseline; gap: 14px; }
+.quick-jump { color: var(--biz); font-weight: 650; text-decoration: none; }
+.quick-jump:hover { text-decoration: underline; }
+.story { padding: 20px 0 22px; border-bottom: 1px solid var(--line); }
+.story-title { display: block; font-size: 19px; font-weight: 680; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
+.story-title:hover { color: var(--news); }
+.story-title::after { content: "↗"; display: inline-block; margin-left: .3em; color: var(--news); font-size: .72em; font-weight: 500; transform: translateY(-.05em); }
+.story-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.55; }
+.story-meta .topic { padding: 1px 8px; border-radius: 999px; background: var(--news-soft); color: #1f5c4a; font-weight: 600; }
+.story-meta .lens { color: var(--news); font-weight: 600; }
+.story-meta .source, .story-meta .published { font-variant-numeric: tabular-nums; }
+.confidence { color: var(--muted); }
+.confidence.verified { color: var(--news); }
+.confidence.signal { color: var(--biz); }
+.story-summary { margin: 11px 0 0; color: var(--body); font-size: 15px; line-height: 1.82; overflow-wrap: anywhere; }
+.story-why { display: grid; grid-template-columns: auto 1fr; gap: 10px; margin: 13px 0 0; color: var(--body); font-size: 13px; line-height: 1.7; overflow-wrap: anywhere; }
+.story-why strong { align-self: start; color: var(--news); font-size: 12px; font-weight: 650; white-space: nowrap; }
+.archive-link { margin-top: 22px; }
+.archive-link a { color: var(--news); font-size: 13px; }
+.col-business { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); }
+.method-section { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); }
+.col-business .section-heading { border-bottom-color: #e6dcc9; }
+.col-business h2 { color: var(--biz); }
+.biz { margin: 0 0 22px; padding: 20px 0 22px; border-bottom: 1px solid var(--line); }
+.biz-title { margin: 0; font-size: 19px; font-weight: 680; line-height: 1.5; }
+.biz-title a { text-decoration: none; }
+.biz-title a::after { content: "↗"; display: inline-block; margin-left: .3em; color: var(--biz); font-size: .72em; font-weight: 500; transform: translateY(-.05em); }
+.biz-title a:hover { color: var(--biz); }
+.biz-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.55; font-variant-numeric: tabular-nums; }
+.biz-status { margin-left: 8px; padding: 1px 6px; border-radius: 999px; background: var(--news-soft); color: #1f5c4a; font-size: 11px; }
+.biz-status.pending { background: var(--biz-soft); color: #7c4c24; }
+.biz-summary { margin: 11px 0 0; color: var(--body); font-size: 15px; line-height: 1.82; overflow-wrap: anywhere; }
+.biz-empty, .biz-note { color: var(--muted); font-size: 13px; line-height: 1.7; }
+.biz-note { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line); }
+footer { padding: 26px 40px 40px; border-top: 1px solid var(--line); background: var(--panel); color: var(--muted); font-size: 12px; line-height: 1.8; }
+.footer-note { margin-top: 9px; }
+.archive-panel h2 { margin: 20px 0 8px; font-size: 21px; }
+.archive-intro { margin: 0 0 8px; color: var(--muted); font-size: 13px; }
+.archive-list { list-style: none; padding: 0; margin: 0; }
+.archive-list li { padding: 20px 0; border-top: 1px solid var(--line); }
+.archive-list a { display: block; min-height: 44px; text-decoration: none; font-size: 16px; line-height: 1.65; }
+.archive-list .issue { display: block; margin-bottom: 3px; color: var(--news); font-weight: 700; font-variant-numeric: tabular-nums; }
+.edition-meta { display: block; margin-top: 5px; color: var(--muted); font-size: 12px; }
+.back { display: inline-block; margin: 20px 0 8px; color: var(--news); text-decoration: none; font-size: 14px; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 3px; }
+html { scroll-behavior: smooth; }
+@media (hover: hover) { .mast-links a:hover, .story-title:hover, .biz-title a:hover { color: var(--news); } }
+@media (max-width: 960px) { .mast, footer { padding-left: 22px; padding-right: 22px; } .mast-inner, .page, .footer-inner { width: min(100% - 32px, 1200px); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style></head><body>
+<header class="mast"><div class="mast-inner"><div class="mast-top"><nav class="mast-links" aria-label="栏目导航"><a href="../">效率导航</a><a href="#news">新闻</a><a href="#v2ex">V2EX</a><a href="#prompt">Prompt</a><a href="#skill">Skill</a><a href="#business">商业观察</a><a href="../archive/">历史</a></nav></div><h1>每日情报简报</h1><p class="subtitle">今日动态与可落地线索</p><p class="meta">2026年12月9日 星期三 · 共 26 条</p><p class="direction">筛掉政治造势，留下能理解、能尝试、能落地的信息。</p></div></header>
+<main class="page"><div class="layout"><section id="news" class="col-news"><div class="section-heading"><h2>新闻情报</h2><span class="head-right">26 条 · 按阅读价值排序<a class="quick-jump" href="#business">直达商业观察</a></span></div><section class="feed">
+      <article class="story" data-news-title="GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项" data-news-url="https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078644&amp;idx=2&amp;sn=93564b678b50e517ed0b8e95b5057763" data-news-source="机器之心" data-news-time="12-06 17:03" data-news-summary="通用模型也要改写3D视觉领域了吗？">
+        <a class="story-title" href="https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078644&amp;idx=2&amp;sn=93564b678b50e517ed0b8e95b5057763" target="_blank" rel="noopener noreferrer">GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项</a>
+        <div class="story-meta">
+          <span class="topic">线下数字化</span>
+          <span class="lens">教程方法</span>
+          <span class="source">机器之心</span>
+          <span class="published">12-06 17:03</span>
+          <span class="confidence professional">AI 专业来源</span>
+        </div>
+        <p class="story-summary">通用模型也要改写3D视觉领域了吗？</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="造了 Gemini/chatgpt 网页版控制电脑的 mcp 桌面版轮子 怎么做社区冷启动 自信超过 github 的 9 成开源项目" data-news-url="https://www.v2ex.com/t/1263171#reply1" data-news-source="V2EX·技术" data-news-time="12-08 21:14" data-news-summary="解决之前很多人要用 Tailscale 或者 cf 的命令行的问题 点开始就能获取一个 可以让 agent 控制的 shell 和模拟键鼠 但是 x 发帖几乎没有流量怎么办 冷启动根本起不来 想要一些 star 和关注 但是不好做效果 github ssesweb/local-mcp 项目 支持中日英多语言 以及 mac 和 win，我很自信这个超过 github 的多数轮子 但真的不知道怎么推流 求大佬教我！！">
+        <a class="story-title" href="https://www.v2ex.com/t/1263171#reply1" target="_blank" rel="noopener noreferrer">造了 Gemini/chatgpt 网页版控制电脑的 mcp 桌面版轮子 怎么做社区冷启动 自信超过 github 的 9 成开源项目</a>
+        <div class="story-meta">
+          <span class="topic">MCP与地图接口</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-08 21:14</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">解决之前很多人要用 Tailscale 或者 cf 的命令行的问题 点开始就能获取一个 可以让 agent 控制的 shell 和模拟键鼠 但是 x 发帖几乎没有流量怎么办 冷启动根本起不来 想要一些 star 和关注 但是不好做效果 github ssesweb/local-mcp 项目 支持中日英多语言 以及 mac 和 win，我很自信这个超过 github 的多数轮子 但真的不知道怎么推流 求大佬教我！！</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="OpenAI 与微软联手出击，用最新 AI 模型成功化解 .NET 严重安全危机" data-news-url="https://www.ithome.com/1/038/954.htm" data-news-source="IT之家" data-news-time="12-09 06:38" data-news-summary="IT之家 12 月 9 日消息，OpenAI 昨日（12 月 8 日）发布博文， 介绍其在关键软件漏洞协调响应方面的做法。IT之家援引博文介绍，Searchlight Cyber 研究团队的 Adam Kues 借助 Codex 和 OpenAI 的 Daybreak 模型，在 Windows 平台的 .NET 中发现一个严重漏洞，代号 NemesIIS。">
+        <a class="story-title" href="https://www.ithome.com/1/038/954.htm" target="_blank" rel="noopener noreferrer">OpenAI 与微软联手出击，用最新 AI 模型成功化解 .NET 严重安全危机</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">案例复盘</span>
+          <span class="source">IT之家</span>
+          <span class="published">12-09 06:38</span>
+          <span class="confidence professional">科技资讯来源</span>
+        </div>
+        <p class="story-summary">IT之家 12 月 9 日消息，OpenAI 昨日（12 月 8 日）发布博文， 介绍其在关键软件漏洞协调响应方面的做法。IT之家援引博文介绍，Searchlight Cyber 研究团队的 Adam Kues 借助 Codex 和 OpenAI 的 Daybreak 模型，在 Windows 平台的 .NET 中发现一个严重漏洞，代号 NemesIIS。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。保存失败条件和解决办法，遇到同类问题时可直接查。</span></p>
+      </article>
+      <article class="story" data-news-title="如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南" data-news-url="https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&amp;utm_medium=article" data-news-source="InfoQ 中文" data-news-time="12-09 02:33" data-news-summary="如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南">
+        <a class="story-title" href="https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">教程方法</span>
+          <span class="source">InfoQ 中文</span>
+          <span class="published">12-09 02:33</span>
+          <span class="confidence professional">开发专业来源</span>
+        </div>
+        <p class="story-summary">如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停" data-news-url="https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/" data-news-source="小众软件" data-news-time="12-07 16:32" data-news-summary="近日，B 站两款可以自动跳过 UP 主恰饭广告的开源浏览器扩展，相继因合规问题删库、下架： 两款工具分别采用用户众包和 AI 自动识别的方式，实现了同一个功能：自动跳过 UP 主植入视频中的商业广告。B 站空降助手（BilibiliSponsorBlock） 小众软件介绍过这款插件：Bilibil">
+        <a class="story-title" href="https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/" target="_blank" rel="noopener noreferrer">B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停</a>
+        <div class="story-meta">
+          <span class="topic">Skill与插件</span>
+          <span class="lens">工具发布</span>
+          <span class="source">小众软件</span>
+          <span class="published">12-07 16:32</span>
+          <span class="confidence professional">工具体验来源</span>
+        </div>
+        <p class="story-summary">近日，B 站两款可以自动跳过 UP 主恰饭广告的开源浏览器扩展，相继因合规问题删库、下架： 两款工具分别采用用户众包和 AI 自动识别的方式，实现了同一个功能：自动跳过 UP 主植入视频中的商业广告。B 站空降助手（BilibiliSponsorBlock） 小众软件介绍过这款插件：Bilibil</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="145 亿美元！三星将收购散热巨头 Modexus，布局数据中心制冷领域" data-news-url="https://www.ithome.com/1/038/964.htm" data-news-source="IT之家" data-news-time="12-09 07:30" data-news-summary="IT之家 12 月 9 日消息，三星电子今天（9 日）上午宣布将收购全球领先的热管理技术及商用暖通空调解决方案企业 Modexus Solutions，以扩大在数据中心制冷领域的业务布局。三星与 Modexus 签署了最终收购协议，交易股权价值约 145 亿美元 （IT之家注：现汇率约合 968.56 亿元人民币） 。">
+        <a class="story-title" href="https://www.ithome.com/1/038/964.htm" target="_blank" rel="noopener noreferrer">145 亿美元！三星将收购散热巨头 Modexus，布局数据中心制冷领域</a>
+        <div class="story-meta">
+          <span class="topic">云服务器</span>
+          <span class="lens">科技资讯</span>
+          <span class="source">IT之家</span>
+          <span class="published">12-09 07:30</span>
+          <span class="confidence professional">科技资讯来源</span>
+        </div>
+        <p class="story-summary">IT之家 12 月 9 日消息，三星电子今天（9 日）上午宣布将收购全球领先的热管理技术及商用暖通空调解决方案企业 Modexus Solutions，以扩大在数据中心制冷领域的业务布局。三星与 Modexus 签署了最终收购协议，交易股权价值约 145 亿美元 （IT之家注：现汇率约合 968.56 亿元人民币） 。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较部署难度、月度成本和数据位置，优先试最小可运行方案。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="星奈 Sena Prompt Pet v2.2.1 发布：修复路由问题，五套皮肤回归，官方免费中转内置" data-news-url="https://www.oschina.net/news/504120" data-news-source="开源中国" data-news-time="12-08 00:59" data-news-summary="星奈 Sena Prompt Pet 发布 v2.2.1，修复了 v2.2.0 撤回的提示词自动角色路由问题（多模态/视频编辑任务不再被误判到文生视频）。本版更新： 修复自动角色路由误判；">
+        <a class="story-title" href="https://www.oschina.net/news/504120" target="_blank" rel="noopener noreferrer">星奈 Sena Prompt Pet v2.2.1 发布：修复路由问题，五套皮肤回归，官方免费中转内置</a>
+        <div class="story-meta">
+          <span class="topic">提示词</span>
+          <span class="lens">工具发布</span>
+          <span class="source">开源中国</span>
+          <span class="published">12-08 00:59</span>
+          <span class="confidence professional">开源社区来源</span>
+        </div>
+        <p class="story-summary">星奈 Sena Prompt Pet 发布 v2.2.1，修复了 v2.2.0 撤回的提示词自动角色路由问题（多模态/视频编辑任务不再被误判到文生视频）。本版更新： 修复自动角色路由误判；</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>保存可复用的提示结构，用同一输入做一次前后对比。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="做了个小框架 hui：用 HTML/CSS/JS 写桌面应用，GPUI 原生绘制，不内置浏览器（约 10 MB）" data-news-url="https://www.v2ex.com/t/1263143#reply2" data-news-source="V2EX·创造" data-news-time="12-08 18:38" data-news-summary="最近在折腾一个 Rust 小项目 hui（HTML UI），想试试不带 WebView、也不打包 Chromium，还能用 Web 技术写桌面应用。原理： 解析和布局：用 Blitz 处理 HTML/CSS。">
+        <a class="story-title" href="https://www.v2ex.com/t/1263143#reply2" target="_blank" rel="noopener noreferrer">做了个小框架 hui：用 HTML/CSS/JS 写桌面应用，GPUI 原生绘制，不内置浏览器（约 10 MB）</a>
+        <div class="story-meta">
+          <span class="topic">网页小游戏</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·创造</span>
+          <span class="published">12-08 18:38</span>
+          <span class="confidence signal">用户作品线索</span>
+        </div>
+        <p class="story-summary">最近在折腾一个 Rust 小项目 hui（HTML UI），想试试不带 WebView、也不打包 Chromium，还能用 Web 技术写桌面应用。原理： 解析和布局：用 Blitz 处理 HTML/CSS。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>可拆出一个界面、交互或游戏机制。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="科研人员实现量子纠缠结构高效检测与定量表征" data-news-url="http://paper.sciencenet.cn/htmlpaper/2026/12/2026123201229449158714.shtm?id=158714" data-news-source="科学网·数理科学" data-news-time="12-04 04:12" data-news-summary="12月1日，深圳国际量子研究院团队在《物理评论快报》发表研究，提出了量子纠缠结构高效测量与定量表征新方法。量子纠缠是量子计算、量子精密测量和量子信息处理的重要资源。">
+        <a class="story-title" href="http://paper.sciencenet.cn/htmlpaper/2026/12/2026123201229449158714.shtm?id=158714" target="_blank" rel="noopener noreferrer">科研人员实现量子纠缠结构高效检测与定量表征</a>
+        <div class="story-meta">
+          <span class="topic">数学物理</span>
+          <span class="lens">教程方法</span>
+          <span class="source">科学网·数理科学</span>
+          <span class="published">12-04 04:12</span>
+          <span class="confidence professional">学术专业来源</span>
+        </div>
+        <p class="story-summary">12月1日，深圳国际量子研究院团队在《物理评论快报》发表研究，提出了量子纠缠结构高效测量与定量表征新方法。量子纠缠是量子计算、量子精密测量和量子信息处理的重要资源。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="ISPRS IJGI特刊征稿丨空间数据科学与知识发现（第二卷）" data-news-url="http://paper.sciencenet.cn/htmlpaper/2026/12/2026122151424694158620.shtm?id=158620" data-news-source="科学网·数理科学" data-news-time="12-03 00:00" data-news-summary="期刊名：ISPRS IJGI 期刊主页：https://www.mdpi.com/journal/ijgi 空间数据科学与知识发现已成为应对城镇化、环境可持续性和资源管理等复杂挑战的...">
+        <a class="story-title" href="http://paper.sciencenet.cn/htmlpaper/2026/12/2026122151424694158620.shtm?id=158620" target="_blank" rel="noopener noreferrer">ISPRS IJGI特刊征稿丨空间数据科学与知识发现（第二卷）</a>
+        <div class="story-meta">
+          <span class="topic">数据空间</span>
+          <span class="lens">概念科普</span>
+          <span class="source">科学网·数理科学</span>
+          <span class="published">12-03 00:00</span>
+          <span class="confidence professional">学术专业来源</span>
+        </div>
+        <p class="story-summary">期刊名：ISPRS IJGI 期刊主页：https://www.mdpi.com/journal/ijgi 空间数据科学与知识发现已成为应对城镇化、环境可持续性和资源管理等复杂挑战的...</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents" data-news-url="https://www.infoq.cn/article/KwlDqLwzoZ5MhFhBcfy8?utm_source=rss&amp;utm_medium=article" data-news-source="InfoQ 中文" data-news-time="12-09 00:19" data-news-summary="基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents">
+        <a class="story-title" href="https://www.infoq.cn/article/KwlDqLwzoZ5MhFhBcfy8?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">教程方法</span>
+          <span class="source">InfoQ 中文</span>
+          <span class="published">12-09 00:19</span>
+          <span class="confidence professional">开发专业来源</span>
+        </div>
+        <p class="story-summary">基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京" data-news-url="https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&amp;utm_medium=article" data-news-source="InfoQ 中文" data-news-time="12-08 23:00" data-news-summary="AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京">
+        <a class="story-title" href="https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">教程方法</span>
+          <span class="source">InfoQ 中文</span>
+          <span class="published">12-08 23:00</span>
+          <span class="confidence professional">开发专业来源</span>
+        </div>
+        <p class="story-summary">AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="使用Amazon Bedrock AgentCore可观察性优化生产代理" data-news-url="https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&amp;utm_medium=article" data-news-source="InfoQ 中文" data-news-time="12-08 22:52" data-news-summary="使用Amazon Bedrock AgentCore可观察性优化生产代理">
+        <a class="story-title" href="https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">使用Amazon Bedrock AgentCore可观察性优化生产代理</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">案例复盘</span>
+          <span class="source">InfoQ 中文</span>
+          <span class="published">12-08 22:52</span>
+          <span class="confidence professional">开发专业来源</span>
+        </div>
+        <p class="story-summary">使用Amazon Bedrock AgentCore可观察性优化生产代理</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。保存失败条件和解决办法，遇到同类问题时可直接查。</span></p>
+      </article>
+      <article class="story" data-news-title="与deepseek对话——谁最合适主导大模型研发" data-news-url="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=403556&amp;do=blog&amp;id=1564254" data-news-source="科学网·科普" data-news-time="12-07 17:27" data-news-summary="与deepseek对话——谁最合适主导大模型研发">
+        <a class="story-title" href="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=403556&amp;do=blog&amp;id=1564254" target="_blank" rel="noopener noreferrer">与deepseek对话——谁最合适主导大模型研发</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">概念科普</span>
+          <span class="source">科学网·科普</span>
+          <span class="published">12-07 17:27</span>
+          <span class="confidence verified">科学科普来源</span>
+        </div>
+        <p class="story-summary">与deepseek对话——谁最合适主导大模型研发</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="苹果推出 FastFrames 实验模型，让 AI 生成视频支持低延迟实时交互" data-news-url="https://www.ithome.com/1/038/969.htm" data-news-source="IT之家" data-news-time="12-09 07:56" data-news-summary="IT之家 12 月 9 日消息，苹果研究人员开发了一个名为 FastFrames 的全新 AI 视频生成模型，旨在实现与 AI 生成视频的实时交互。如果你一直关注生成式 AI 与游戏领域的交叉发展，大概率对谷歌的 Project Genie 项目不陌生。">
+        <a class="story-title" href="https://www.ithome.com/1/038/969.htm" target="_blank" rel="noopener noreferrer">苹果推出 FastFrames 实验模型，让 AI 生成视频支持低延迟实时交互</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">教程方法</span>
+          <span class="source">IT之家</span>
+          <span class="published">12-09 07:56</span>
+          <span class="confidence professional">科技资讯来源</span>
+        </div>
+        <p class="story-summary">IT之家 12 月 9 日消息，苹果研究人员开发了一个名为 FastFrames 的全新 AI 视频生成模型，旨在实现与 AI 生成视频的实时交互。如果你一直关注生成式 AI 与游戏领域的交叉发展，大概率对谷歌的 Project Genie 项目不陌生。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座" data-news-url="https://www.qbitai.com/2026/12/515914.html" data-news-source="量子位" data-news-time="12-08 10:50" data-news-summary="OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide">
+        <a class="story-title" href="https://www.qbitai.com/2026/12/515914.html" target="_blank" rel="noopener noreferrer">OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">工具发布</span>
+          <span class="source">量子位</span>
+          <span class="published">12-08 10:50</span>
+          <span class="confidence professional">AI 专业来源</span>
+        </div>
+        <p class="story-summary">OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="IT之家对话 AMD 高管蒂库：云端 AI 算力不是唯一答案，本地能分担四成 Token，本地跑大模型拼的不只是带宽" data-news-url="https://www.ithome.com/1/038/899.htm" data-news-source="IT之家" data-news-time="12-08 21:10" data-news-summary="IT之家 12 月 8 日现场消息，AMD 客户端业务高级副总裁兼总经理 Rahul Tikoo（拉胡尔 · 蒂库）12 月 3 日在北京接受IT之家等媒体采访，谈到 AI 算力端云协同相关话题。拉胡尔 · 蒂库表示，进入到智能体 AI 时代，我们可以看到不管是算力还是词元的消耗量都有巨大的提升。">
+        <a class="story-title" href="https://www.ithome.com/1/038/899.htm" target="_blank" rel="noopener noreferrer">IT之家对话 AMD 高管蒂库：云端 AI 算力不是唯一答案，本地能分担四成 Token，本地跑大模型拼的不只是带宽</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">工具发布</span>
+          <span class="source">IT之家</span>
+          <span class="published">12-08 21:10</span>
+          <span class="confidence professional">科技资讯来源</span>
+        </div>
+        <p class="story-summary">IT之家 12 月 8 日现场消息，AMD 客户端业务高级副总裁兼总经理 Rahul Tikoo（拉胡尔 · 蒂库）12 月 3 日在北京接受IT之家等媒体采访，谈到 AI 算力端云协同相关话题。拉胡尔 · 蒂库表示，进入到智能体 AI 时代，我们可以看到不管是算力还是词元的消耗量都有巨大的提升。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="AI新时代 共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开" data-news-url="https://www.oschina.net/news/504146" data-news-source="开源中国" data-news-time="12-08 19:26" data-news-summary="Agentic AI时代，技术高速演进正在重塑开发范式，开源开放的软件成为驱动AI产业持续创新的关键动力。2026年12月12日，以“AI新时代 共建新生态”为主题的2026昇腾开源软件大会，将在北京中关村国际创新中心举办。">
+        <a class="story-title" href="https://www.oschina.net/news/504146" target="_blank" rel="noopener noreferrer">AI新时代 共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开</a>
+        <div class="story-meta">
+          <span class="topic">编程工具</span>
+          <span class="lens">工具发布</span>
+          <span class="source">开源中国</span>
+          <span class="published">12-08 19:26</span>
+          <span class="confidence professional">开源社区来源</span>
+        </div>
+        <p class="story-summary">Agentic AI时代，技术高速演进正在重塑开发范式，开源开放的软件成为驱动AI产业持续创新的关键动力。2026年12月12日，以“AI新时代 共建新生态”为主题的2026昇腾开源软件大会，将在北京中关村国际创新中心举办。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="全栈国产、模型开源、训练直播，一家央企的大模型新玩法" data-news-url="https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078644&amp;idx=1&amp;sn=c1c48be47234a1b1e51212aefe9f77a2" data-news-source="机器之心" data-news-time="12-06 17:03" data-news-summary="大模型是怎样炼成的？">
+        <a class="story-title" href="https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078644&amp;idx=1&amp;sn=c1c48be47234a1b1e51212aefe9f77a2" target="_blank" rel="noopener noreferrer">全栈国产、模型开源、训练直播，一家央企的大模型新玩法</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">教程方法</span>
+          <span class="source">机器之心</span>
+          <span class="published">12-06 17:03</span>
+          <span class="confidence professional">AI 专业来源</span>
+        </div>
+        <p class="story-summary">大模型是怎样炼成的？</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="Dudu: 基于 DSH 的多智能体(cc/codex/agy/pi/grok...)高效协作助手，原生 APP 支持" data-news-url="https://www.v2ex.com/t/1262776#reply0" data-news-source="V2EX·创造" data-news-time="12-07 14:50" data-news-summary="快速开始 桌面端: 在 DSH「添加插件」里输入 dsh-dudu 安装，手机连接: 嘟嘟/右上角设置/手机控制 IOS: App Store 搜索 Dudu-多智能体协作助手 安装，也可以通过 TestFlight 安装最新版 安卓: https://github.com/weiwenhao/dudu/releases https://github.com/weiwenhao/dudu 基于 MIT 开源，如果有用的话帮我点点 Star，谢谢～ 快速预览 DSH 插件 d…">
+        <a class="story-title" href="https://www.v2ex.com/t/1262776#reply0" target="_blank" rel="noopener noreferrer">Dudu: 基于 DSH 的多智能体(cc/codex/agy/pi/grok...)高效协作助手，原生 APP 支持</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">教程方法</span>
+          <span class="source">V2EX·创造</span>
+          <span class="published">12-07 14:50</span>
+          <span class="confidence signal">用户作品线索</span>
+        </div>
+        <p class="story-summary">快速开始 桌面端: 在 DSH「添加插件」里输入 dsh-dudu 安装，手机连接: 嘟嘟/右上角设置/手机控制 IOS: App Store 搜索 Dudu-多智能体协作助手 安装，也可以通过 TestFlight 安装最新版 安卓: https://github.com/weiwenhao/dudu/releases https://github.com/weiwenhao/dudu 基于 MIT 开源，如果有用的话帮我点点 Star，谢谢～ 快速预览 DSH 插件 d…</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了" data-news-url="https://www.appinn.com/openssh-post-quantum-mldsa87/" data-news-source="小众软件" data-news-time="12-07 13:01" data-news-summary="后量子算法的普及，终于动起来了。12 月 5 日，OpenSSH 在最近的开发版本代码提交中新增了一种更高安全等级的后量子混合数字签名算法：ML-DSA-87 + ECDSA P-384，以及对应的 SSH 证书类型。">
+        <a class="story-title" href="https://www.appinn.com/openssh-post-quantum-mldsa87/" target="_blank" rel="noopener noreferrer">OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了</a>
+        <div class="story-meta">
+          <span class="topic">数学物理</span>
+          <span class="lens">案例复盘</span>
+          <span class="source">小众软件</span>
+          <span class="published">12-07 13:01</span>
+          <span class="confidence professional">工具体验来源</span>
+        </div>
+        <p class="story-summary">后量子算法的普及，终于动起来了。12 月 5 日，OpenSSH 在最近的开发版本代码提交中新增了一种更高安全等级的后量子混合数字签名算法：ML-DSA-87 + ECDSA P-384，以及对应的 SSH 证书类型。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>它触及你正在使用的软件和代码边界。保存失败条件和解决办法，遇到同类问题时可直接查。</span></p>
+      </article>
+      <article class="story" data-news-title="活动预告 | 灵玑 OS 开源开发者线下沙龙将于 12 月 11 日举行" data-news-url="https://my.oschina.net/u/4806939/blog/19828603" data-news-source="开源中国" data-news-time="12-08 17:46" data-news-summary="12 月 11 日，2026 灵玑 OS 开源开发者线下沙龙将在京举行。现场将带来跨端记忆引擎、开源智能体基础框架两项技术分享，以及多 Agent 协同生态产业圆桌，集中呈现灵玑 OS 在智能体基础设施方面的技术探索。">
+        <a class="story-title" href="https://my.oschina.net/u/4806939/blog/19828603" target="_blank" rel="noopener noreferrer">活动预告 | 灵玑 OS 开源开发者线下沙龙将于 12 月 11 日举行</a>
+        <div class="story-meta">
+          <span class="topic">编程工具</span>
+          <span class="lens">工具发布</span>
+          <span class="source">开源中国</span>
+          <span class="published">12-08 17:46</span>
+          <span class="confidence professional">开源社区来源</span>
+        </div>
+        <p class="story-summary">12 月 11 日，2026 灵玑 OS 开源开发者线下沙龙将在京举行。现场将带来跨端记忆引擎、开源智能体基础框架两项技术分享，以及多 Agent 协同生态产业圆桌，集中呈现灵玑 OS 在智能体基础设施方面的技术探索。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="CausalODE：优化潜在介导因子动力学因果范围以推断基因调控网络" data-news-url="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=571917&amp;do=blog&amp;id=1564250" data-news-source="科学网·科普" data-news-time="12-07 16:30" data-news-summary="CausalODE：优化潜在介导因子动力学因果范围以推断基因调控网络">
+        <a class="story-title" href="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=571917&amp;do=blog&amp;id=1564250" target="_blank" rel="noopener noreferrer">CausalODE：优化潜在介导因子动力学因果范围以推断基因调控网络</a>
+        <div class="story-meta">
+          <span class="topic">数据空间</span>
+          <span class="lens">案例复盘</span>
+          <span class="source">科学网·科普</span>
+          <span class="published">12-07 16:30</span>
+          <span class="confidence verified">科学科普来源</span>
+        </div>
+        <p class="story-summary">CausalODE：优化潜在介导因子动力学因果范围以推断基因调控网络</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>可练习把位置、数据和模糊关系连接起来。保存失败条件和解决办法，遇到同类问题时可直接查。</span></p>
+      </article>
+      <article class="story" data-news-title="Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star" data-news-url="https://www.v2ex.com/t/1263198#reply0" data-news-source="V2EX·技术" data-news-time="12-08 23:51" data-news-summary="Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star 扩展列表： https://rpi.bigfisharc.cn/packages.html?lang=zh 如何收录: https://rpi.bigfisharc.cn/submit.html?">
+        <a class="story-title" href="https://www.v2ex.com/t/1263198#reply0" target="_blank" rel="noopener noreferrer">Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star</a>
+        <div class="story-meta">
+          <span class="topic">Skill与插件</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-08 23:51</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star 扩展列表： https://rpi.bigfisharc.cn/packages.html?lang=zh 如何收录: https://rpi.bigfisharc.cn/submit.html?</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="当算力狂奔，谁来调度数据中心的”算电热冷”？" data-news-url="https://www.qbitai.com/2026/12/515936.html" data-news-source="量子位" data-news-time="12-08 10:58" data-news-summary="光合智能物理 AI 引擎，重构算力基础设施“确定性”">
+        <a class="story-title" href="https://www.qbitai.com/2026/12/515936.html" target="_blank" rel="noopener noreferrer">当算力狂奔，谁来调度数据中心的”算电热冷”？</a>
+        <div class="story-meta">
+          <span class="topic">云服务器</span>
+          <span class="lens">专业报道</span>
+          <span class="source">量子位</span>
+          <span class="published">12-08 10:58</span>
+          <span class="confidence professional">AI 专业来源</span>
+        </div>
+        <p class="story-summary">光合智能物理 AI 引擎，重构算力基础设施“确定性”</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较部署难度、月度成本和数据位置，优先试最小可运行方案。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="【重庆交通大学主办，SPIE出版】第六届遥感与测绘国际学术会议（RSSM 2027）" data-news-url="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=3623968&amp;do=blog&amp;id=1564295" data-news-source="科学网·科普" data-news-time="12-08 17:52" data-news-summary="【重庆交通大学主办，SPIE出版】第六届遥感与测绘国际学术会议（RSSM 2027）">
+        <a class="story-title" href="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=3623968&amp;do=blog&amp;id=1564295" target="_blank" rel="noopener noreferrer">【重庆交通大学主办，SPIE出版】第六届遥感与测绘国际学术会议（RSSM 2027）</a>
+        <div class="story-meta">
+          <span class="topic">四川生活</span>
+          <span class="lens">概念科普</span>
+          <span class="source">科学网·科普</span>
+          <span class="published">12-08 17:52</span>
+          <span class="confidence verified">科学科普来源</span>
+        </div>
+        <p class="story-summary">【重庆交通大学主办，SPIE出版】第六届遥感与测绘国际学术会议（RSSM 2027）</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article></section><p class="archive-link"><a href="../archive/">查看往期简报</a></p></section><section id="v2ex" class="method-section"><div class="section-heading"><h2>V2EX 方法发现</h2><span>4 条 · 用户讨论与作品</span></div><section class="feed">
+      <article class="story" data-news-title="造了 Gemini/chatgpt 网页版控制电脑的 mcp 桌面版轮子 怎么做社区冷启动 自信超过 github 的 9 成开源项目" data-news-url="https://www.v2ex.com/t/1263171#reply1" data-news-source="V2EX·技术" data-news-time="12-08 21:14" data-news-summary="解决之前很多人要用 Tailscale 或者 cf 的命令行的问题 点开始就能获取一个 可以让 agent 控制的 shell 和模拟键鼠 但是 x 发帖几乎没有流量怎么办 冷启动根本起不来 想要一些 star 和关注 但是不好做效果 github ssesweb/local-mcp 项目 支持中日英多语言 以及 mac 和 win，我很自信这个超过 github 的多数轮子 但真的不知道怎么推流 求大佬教我！！">
+        <a class="story-title" href="https://www.v2ex.com/t/1263171#reply1" target="_blank" rel="noopener noreferrer">造了 Gemini/chatgpt 网页版控制电脑的 mcp 桌面版轮子 怎么做社区冷启动 自信超过 github 的 9 成开源项目</a>
+        <div class="story-meta">
+          <span class="topic">MCP与地图接口</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-08 21:14</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">解决之前很多人要用 Tailscale 或者 cf 的命令行的问题 点开始就能获取一个 可以让 agent 控制的 shell 和模拟键鼠 但是 x 发帖几乎没有流量怎么办 冷启动根本起不来 想要一些 star 和关注 但是不好做效果 github ssesweb/local-mcp 项目 支持中日英多语言 以及 mac 和 win，我很自信这个超过 github 的多数轮子 但真的不知道怎么推流 求大佬教我！！</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="做了个小框架 hui：用 HTML/CSS/JS 写桌面应用，GPUI 原生绘制，不内置浏览器（约 10 MB）" data-news-url="https://www.v2ex.com/t/1263143#reply2" data-news-source="V2EX·创造" data-news-time="12-08 18:38" data-news-summary="最近在折腾一个 Rust 小项目 hui（HTML UI），想试试不带 WebView、也不打包 Chromium，还能用 Web 技术写桌面应用。原理： 解析和布局：用 Blitz 处理 HTML/CSS。">
+        <a class="story-title" href="https://www.v2ex.com/t/1263143#reply2" target="_blank" rel="noopener noreferrer">做了个小框架 hui：用 HTML/CSS/JS 写桌面应用，GPUI 原生绘制，不内置浏览器（约 10 MB）</a>
+        <div class="story-meta">
+          <span class="topic">网页小游戏</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·创造</span>
+          <span class="published">12-08 18:38</span>
+          <span class="confidence signal">用户作品线索</span>
+        </div>
+        <p class="story-summary">最近在折腾一个 Rust 小项目 hui（HTML UI），想试试不带 WebView、也不打包 Chromium，还能用 Web 技术写桌面应用。原理： 解析和布局：用 Blitz 处理 HTML/CSS。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>可拆出一个界面、交互或游戏机制。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="Dudu: 基于 DSH 的多智能体(cc/codex/agy/pi/grok...)高效协作助手，原生 APP 支持" data-news-url="https://www.v2ex.com/t/1262776#reply0" data-news-source="V2EX·创造" data-news-time="12-07 14:50" data-news-summary="快速开始 桌面端: 在 DSH「添加插件」里输入 dsh-dudu 安装，手机连接: 嘟嘟/右上角设置/手机控制 IOS: App Store 搜索 Dudu-多智能体协作助手 安装，也可以通过 TestFlight 安装最新版 安卓: https://github.com/weiwenhao/dudu/releases https://github.com/weiwenhao/dudu 基于 MIT 开源，如果有用的话帮我点点 Star，谢谢～ 快速预览 DSH 插件 d…">
+        <a class="story-title" href="https://www.v2ex.com/t/1262776#reply0" target="_blank" rel="noopener noreferrer">Dudu: 基于 DSH 的多智能体(cc/codex/agy/pi/grok...)高效协作助手，原生 APP 支持</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">教程方法</span>
+          <span class="source">V2EX·创造</span>
+          <span class="published">12-07 14:50</span>
+          <span class="confidence signal">用户作品线索</span>
+        </div>
+        <p class="story-summary">快速开始 桌面端: 在 DSH「添加插件」里输入 dsh-dudu 安装，手机连接: 嘟嘟/右上角设置/手机控制 IOS: App Store 搜索 Dudu-多智能体协作助手 安装，也可以通过 TestFlight 安装最新版 安卓: https://github.com/weiwenhao/dudu/releases https://github.com/weiwenhao/dudu 基于 MIT 开源，如果有用的话帮我点点 Star，谢谢～ 快速预览 DSH 插件 d…</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star" data-news-url="https://www.v2ex.com/t/1263198#reply0" data-news-source="V2EX·技术" data-news-time="12-08 23:51" data-news-summary="Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star 扩展列表： https://rpi.bigfisharc.cn/packages.html?lang=zh 如何收录: https://rpi.bigfisharc.cn/submit.html?">
+        <a class="story-title" href="https://www.v2ex.com/t/1263198#reply0" target="_blank" rel="noopener noreferrer">Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star</a>
+        <div class="story-meta">
+          <span class="topic">Skill与插件</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-08 23:51</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star 扩展列表： https://rpi.bigfisharc.cn/packages.html?lang=zh 如何收录: https://rpi.bigfisharc.cn/submit.html?</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article></section></section><section id="prompt" class="method-section"><div class="section-heading"><h2>Prompt 推荐</h2><span>1 条 · 可复用提示方法</span></div><section class="feed">
+      <article class="story" data-news-title="星奈 Sena Prompt Pet v2.2.1 发布：修复路由问题，五套皮肤回归，官方免费中转内置" data-news-url="https://www.oschina.net/news/504120" data-news-source="开源中国" data-news-time="12-08 00:59" data-news-summary="星奈 Sena Prompt Pet 发布 v2.2.1，修复了 v2.2.0 撤回的提示词自动角色路由问题（多模态/视频编辑任务不再被误判到文生视频）。本版更新： 修复自动角色路由误判；">
+        <a class="story-title" href="https://www.oschina.net/news/504120" target="_blank" rel="noopener noreferrer">星奈 Sena Prompt Pet v2.2.1 发布：修复路由问题，五套皮肤回归，官方免费中转内置</a>
+        <div class="story-meta">
+          <span class="topic">提示词</span>
+          <span class="lens">工具发布</span>
+          <span class="source">开源中国</span>
+          <span class="published">12-08 00:59</span>
+          <span class="confidence professional">开源社区来源</span>
+        </div>
+        <p class="story-summary">星奈 Sena Prompt Pet 发布 v2.2.1，修复了 v2.2.0 撤回的提示词自动角色路由问题（多模态/视频编辑任务不再被误判到文生视频）。本版更新： 修复自动角色路由误判；</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>保存可复用的提示结构，用同一输入做一次前后对比。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article></section></section><section id="skill" class="method-section"><div class="section-heading"><h2>Skill 推荐</h2><span>2 条 · 工具与插件能力</span></div><section class="feed">
+      <article class="story" data-news-title="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停" data-news-url="https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/" data-news-source="小众软件" data-news-time="12-07 16:32" data-news-summary="近日，B 站两款可以自动跳过 UP 主恰饭广告的开源浏览器扩展，相继因合规问题删库、下架： 两款工具分别采用用户众包和 AI 自动识别的方式，实现了同一个功能：自动跳过 UP 主植入视频中的商业广告。B 站空降助手（BilibiliSponsorBlock） 小众软件介绍过这款插件：Bilibil">
+        <a class="story-title" href="https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/" target="_blank" rel="noopener noreferrer">B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停</a>
+        <div class="story-meta">
+          <span class="topic">Skill与插件</span>
+          <span class="lens">工具发布</span>
+          <span class="source">小众软件</span>
+          <span class="published">12-07 16:32</span>
+          <span class="confidence professional">工具体验来源</span>
+        </div>
+        <p class="story-summary">近日，B 站两款可以自动跳过 UP 主恰饭广告的开源浏览器扩展，相继因合规问题删库、下架： 两款工具分别采用用户众包和 AI 自动识别的方式，实现了同一个功能：自动跳过 UP 主植入视频中的商业广告。B 站空降助手（BilibiliSponsorBlock） 小众软件介绍过这款插件：Bilibil</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star" data-news-url="https://www.v2ex.com/t/1263198#reply0" data-news-source="V2EX·技术" data-news-time="12-08 23:51" data-news-summary="Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star 扩展列表： https://rpi.bigfisharc.cn/packages.html?lang=zh 如何收录: https://rpi.bigfisharc.cn/submit.html?">
+        <a class="story-title" href="https://www.v2ex.com/t/1263198#reply0" target="_blank" rel="noopener noreferrer">Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star</a>
+        <div class="story-meta">
+          <span class="topic">Skill与插件</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-08 23:51</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star 扩展列表： https://rpi.bigfisharc.cn/packages.html?lang=zh 如何收录: https://rpi.bigfisharc.cn/submit.html?</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article></section></section><section id="business" class="col-business"><div class="section-heading"><h2>商业建设观察</h2><span>空间智能与地图能力 · 可落地线索</span></div>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.11650v1" target="_blank" rel="noopener noreferrer">From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.11546v1" target="_blank" rel="noopener noreferrer">Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.11521v1" target="_blank" rel="noopener noreferrer">Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.11516v1" target="_blank" rel="noopener noreferrer">Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.11498v1" target="_blank" rel="noopener noreferrer">Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.11255v1" target="_blank" rel="noopener noreferrer">RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.11222v1" target="_blank" rel="noopener noreferrer">Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.11071v1" target="_blank" rel="noopener noreferrer">LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Inter</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.10940v1" target="_blank" rel="noopener noreferrer">OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.10864v1" target="_blank" rel="noopener noreferrer">DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.10824v1" target="_blank" rel="noopener noreferrer">PMVSplat: Pyramidal Multi-View Stereo-Based Generalizable 3D Gaussian Splatting</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.10655v1" target="_blank" rel="noopener noreferrer">SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatt</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-07<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://modelcontextprotocol.io/specification/2026-07-28/changelog" target="_blank" rel="noopener noreferrer">MCP 规范更新：Documentation Index</a></h3>
+        <p class="biz-meta">Model Context Protocol 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">MCP 官方规范 changelog，协议级变更对所有 MCP 服务端实现有影响。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://modelcontextprotocol.io/specification/2026-07-28/changelog" target="_blank" rel="noopener noreferrer">MCP 规范更新：&lt;button type=&quot;button&quot; aria-describedby=&quot;_R_3eehld74t9H1_&quot;&gt;&lt;svg aria-hidden=&quot;true</a></h3>
+        <p class="biz-meta">Model Context Protocol 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">MCP 官方规范 changelog，协议级变更对所有 MCP 服务端实现有影响。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://postgis.net/documentation/" target="_blank" rel="noopener noreferrer">PostGIS：Documentation</a></h3>
+        <p class="biz-meta">PostGIS 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">PostGIS 版本与功能更新，空间数据库底座跟踪。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://postgis.net/documentation/getting_started/" target="_blank" rel="noopener noreferrer">PostGIS：Getting Started</a></h3>
+        <p class="biz-meta">PostGIS 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">PostGIS 版本与功能更新，空间数据库底座跟踪。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://postgis.net/documentation/manual/" target="_blank" rel="noopener noreferrer">PostGIS：Official Manual</a></h3>
+        <p class="biz-meta">PostGIS 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">PostGIS 版本与功能更新，空间数据库底座跟踪。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://postgis.net/documentation/tips/" target="_blank" rel="noopener noreferrer">PostGIS：Tips &amp; Tricks</a></h3>
+        <p class="biz-meta">PostGIS 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">PostGIS 版本与功能更新，空间数据库底座跟踪。</p>
+      </article><p class="biz-note">本栏为人工整理的商业线索：只收录官方文档、产品更新、开源项目或可核实的报道，每条标注来源。</p></section></div></main>
+<footer><div class="footer-inner">兴趣发现：个人兴趣热榜筛选<br>专业来源：量子位、机器之心、InfoQ 中文、开源中国、少数派、小众软件、IT之家、Solidot、科学网·数理科学、科学网·科普、前端技术精选、阮一峰的网络日志、V2EX·技术、V2EX·创造<div class="footer-note">不使用 AI 大模型生成摘要。用户评价只作为体验线索；政治外交与泛国际冲突默认排除。商业建设观察为人工整理的商业线索，来源可追溯。</div></div></footer></body></html>
