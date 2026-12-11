@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11 14:55:15 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 7,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 3,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 16,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 2,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 15,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 11,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 1,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 1,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "qData 主数据平台（qData-mdm）开源版 v1.0.4 发布：新增文档直达入口，升级任务日志与模型管理",
+      "link": "https://www.oschina.net/news/504217",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "空间数据库",
+      "lens": "工具发布",
+      "published": "12-11 13:57",
+      "ts": 1796968672,
+      "summary": "qData 主数据平台开源版 v1.0.4 正式发布。本次更新重点完善「查看帮助文档」入口，实现操作页面直达文档中心，同时优化任务日志刷新、检索与下载方式，以及主数据模型信息展示。",
+      "why": "关注实体如何建立关系与去重：对齐规则、增量维护和规模下的性能，优先试能跑通的小数据。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 143.68,
+      "relevance": 12
+    },
+    {
+      "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+      "link": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "技术实践",
+      "published": "12-11 19:00",
+      "ts": 1796986800,
+      "summary": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 221.0,
+      "relevance": 27
+    },
+    {
+      "title": "【新版本】星极规则引擎 XJ-Rule 发布：确定性规则流与 LLM Agent 双核合体",
+      "link": "https://www.oschina.net/news/504200",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-11 00:21",
+      "ts": 1796919716,
+      "summary": "【新版本】星极规则引擎 XJ-Rule 发布：确定性规则流与 LLM Agent 双核合体 面向企业与开发者的开源规则引擎 星极 XJ-Rule（Apache 2.0）发布新版本。本次更新的核心，是把 能理解意图、自主调用工具的 LLM Agent 完整接入原有的可视化规则流平台：规则流负责必须精确、必须留痕的确定性执行，Agent 负责理解需求与决策—...",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 184.15,
+      "relevance": 21
+    },
+    {
+      "title": "BroExt: 你的浏览器插件展示橱窗",
+      "link": "https://www.v2ex.com/t/1263274#reply3",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-09 10:44",
+      "ts": 1796784284,
+      "summary": "做这个东西的初衷是为了给自己做的跨浏览器插件一个统一的展示页面，同时又不想专门做一个产品网站（前期）来宣传，所以就有了 BroExt。他也支持帮助发现是否有人抄袭或者借用产品名来获取用户，对于成长中的插件还是有点价值的。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 185,
+      "relevance": 25
+    },
+    {
+      "title": "赛博领鸡蛋：1年免费 .cv 顶级域名",
+      "link": "https://www.appinn.com/eggs-1year-cv-domain/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "实测评价",
+      "published": "12-11 10:42",
+      "ts": 1796956962,
+      "summary": "感谢 @千里猫 同学在论坛爆料：0 元拿下一年 .cv 顶级根域名（ola.cv），免信用卡实测可用且可托管 CF 刚实测成功，.cv 域名注册商 ola.cv 放了个首年立减 $10 的优惠码，正常 7 位以上的标准域名原价就是 $10，用码直接 $0.00 拿下。全程只需要一个邮箱，不绑卡、不实",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 148.6,
+      "relevance": 14
+    },
+    {
+      "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "link": "https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "技术实践",
+      "published": "12-10 21:00",
+      "ts": 1796907600,
+      "summary": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "why": "可拆出一个界面、交互或游戏机制。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 185.03,
+      "relevance": 21
+    },
+    {
+      "title": "科研人员实现量子纠缠结构高效检测与定量表征",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/2026123201229449158714.shtm?id=158714",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "教程方法",
+      "published": "12-04 04:12",
+      "ts": 1796328720,
+      "summary": "12月1日，深圳国际量子研究院团队在《物理评论快报》发表研究，提出了量子纠缠结构高效测量与定量表征新方法。量子纠缠是量子计算、量子精密测量和量子信息处理的重要资源。",
+      "why": "抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 190,
+      "relevance": 22
+    },
+    {
+      "title": "ISPRS IJGI特刊征稿丨空间数据科学与知识发现（第二卷）",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/2026122151424694158620.shtm?id=158620",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "概念科普",
+      "published": "12-03 00:00",
+      "ts": 1796227200,
+      "summary": "期刊名：ISPRS IJGI 期刊主页：https://www.mdpi.com/journal/ijgi 空间数据科学与知识发现已成为应对城镇化、环境可持续性和资源管理等复杂挑战的...",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 155,
+      "relevance": 15
+    },
+    {
+      "title": "模力方舟入选「2026 AI 引擎独角兽 TOP 50」：打通国产算力与开源模型服务",
+      "link": "https://www.oschina.net/news/504219",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-11 14:29",
+      "ts": 1796970570,
+      "summary": "2026 年 11 月 26 日，由杭州市良渚新城管理委员会指导，极新主办，触手 AI、致趣百川、北航杭研院概念验证中心、良渚芯云影视基地联合主办的「放量 · 2026 极新 AIGC 创新大会」在杭州良渚芯云影视基地举行。大会期间，「2026 AI 引擎独角兽 TOP50」「2026 AIGC 行业创新榜 TOP100」「2026 AI 出海 TOP50」和「2026 ...",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 203.86,
+      "relevance": 24
+    },
+    {
+      "title": "OpenAI 在华首家子公司“奥链”落地，布局供应链管理、软件开发等业务",
+      "link": "https://www.ithome.com/1/040/454.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-11 14:52",
+      "ts": 1796971922,
+      "summary": "IT之家 12 月 11 日消息，国家企业信用信息公示系统显示，“奥链（上海）供应链管理有限公司”（下称“奥链”）于 2026 年 10 月 12 日成立，由美国 OAI International, Inc.控股，认缴资本为 50 万元，其法定代表人、财务负责人兼董事为 Stephen Anthony Bonovich，即 OpenAI 税务与贸易事务副总裁。据《财经》报道，这是 OpenAI 在华落地的首家实体公司 。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 189.98,
+      "relevance": 24
+    },
+    {
+      "title": "新研究：仅十分之一大型企业用先进 AI 模型做网络安全防护",
+      "link": "https://www.ithome.com/1/040/431.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "案例复盘",
+      "published": "12-11 14:14",
+      "ts": 1796969649,
+      "summary": "IT之家 12 月 11 日消息，据路透社报道，当地时间 10 日，凯捷研究院发布的一项调查显示，尽管 82% 的大型企业认为 AI 增强了黑客的攻击能力， 但真正将最先进 AI 模型用于网络安全防护的企业仅占十分之一 。凯捷指出，在已经使用、测试或等待获得此类模型使用权限的企业中，71% 表示，如果受限模型不能广泛开放，他们会选择自行开发同等能力。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 189.77,
+      "relevance": 24
+    },
+    {
+      "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+      "link": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-10 20:00",
+      "ts": 1796904000,
+      "summary": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 184.7,
+      "relevance": 21
+    },
+    {
+      "title": "向 ChatGPT 提问一次耗费多少水和电？OpenAI 把两笔账算了一遍",
+      "link": "https://www.oschina.net/news/504198/how-much-water-and-electricity-does-ai-use",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-10 17:13",
+      "ts": 1796893984,
+      "summary": "关于 AI 有多耗水耗电，这几年流传的说法从「一封一百字的邮件相当于一瓶水」到「一次典型提问只耗五滴水」，差了三个数量级。OpenAI 12 月 9 日发了一份报告，想把这个问题的口径说清楚。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 181.77,
+      "relevance": 21
+    },
+    {
+      "title": "Kimi Work 接入超 30 款办公插件：含飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘等",
+      "link": "https://www.ithome.com/1/040/417.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-11 13:34",
+      "ts": 1796967275,
+      "summary": "IT之家 12 月 11 日消息，Kimi 官方今日宣布，Kimi Work 接入了 30+ 款办公插件， 飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、夸克网盘、Notion 等都可以让 Kimi 直接帮用户操作。连接并授权相关插件后，Kimi 就可以在授权范围内调用这些办公工具，协助用户完成跨软件的工作。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 164.55,
+      "relevance": 19
+    },
+    {
+      "title": "游戏《原子之心：The CUBE》首支实机预告片公布，主打多人合作探索玩法",
+      "link": "https://www.ithome.com/1/040/332.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "科技资讯",
+      "published": "12-11 10:52",
+      "ts": 1796957562,
+      "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，开发商 Mundfish 公布了《原子之心（Atomic Heart）》世界观新作《原子之心：The CUBE》首支实机预告片，展示了高速射击战斗、巨型头目战，以及一座能够随时改变内部结构和环境的神秘立方体。《原子之心：The CUBE》延续《原子之心》架空苏联未来世界观，本作最早于 2025 年夏日游戏节上与《原子之心 2》一同公布，主打多人合作探索玩法，预计登陆 PC、PS5 和 XBOX Ser…",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 158.65,
+      "relevance": 18
+    },
+    {
+      "title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+      "link": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-11 20:00",
+      "ts": 1796990400,
+      "summary": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 151.0,
+      "relevance": 13
+    },
+    {
+      "title": "[开源]写了个纯本地的模型路由池：按速度动态打分、防 Agent 断流重复调工具",
+      "link": "https://www.v2ex.com/t/1263862#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-11 12:35",
+      "ts": 1796963738,
+      "summary": "平时挂几个公益站和中转站跑 AI Agent，经常遇到首字等半天或者半路断流，用 One-API 在本地单机跑又觉得太重了。干脆自己用 Node.js 22 搓了个极简的本地路由池，无数据库也没上前端框架，只监听 127.0.0.1，刚以 MIT 协议丢上 GitHub 了： https://github.com/SSSSSFFFFF/local-model-route-pool 逻辑很简单，网关会记录每个站最近 50 次请求的成功率和 TTFT、总耗时，按 1 小时半衰期…",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 142.23,
+      "relevance": 15
+    },
+    {
+      "title": "粒子几何形态与运动矢量的内在关联 - 豆包 (doubao.com)",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=403556&do=blog&id=1564519",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-09 12:40",
+      "ts": 1796791245,
+      "summary": "粒子几何形态与运动矢量的内在关联 - 豆包 (doubao.com)",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 133,
+      "relevance": 12
+    },
+    {
+      "title": "【重庆交通大学主办，SPIE出版】第六届遥感与测绘国际学术会议（RSSM 2027）",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=3623968&do=blog&id=1564295",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "四川生活",
+      "lens": "概念科普",
+      "published": "12-08 17:52",
+      "ts": 1796723579,
+      "summary": "【重庆交通大学主办，SPIE出版】第六届遥感与测绘国际学术会议（RSSM 2027）",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 133,
+      "relevance": 12
+    },
+    {
+      "title": "年底了，不想手写年终总结，就做了个 Agent Skill：给它一个工作文件夹，它生成一份年度总结。",
+      "link": "https://www.v2ex.com/t/1263793#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-11 10:02",
+      "ts": 1796954542,
+      "summary": "它读什么 git 提交记录 Word / PPT / Excel / PDF 自带的属性：保存时间、保存次数、编辑时长 文件名里的版本痕迹，比如「v2」「最终版」「真的最终版」 它能做什么 一个单文件 H5，二十页左右，离线能开：全年日历画成一座亮灯的城，最晚的一次保存，改得最多的文件，最后一页抽个新年签 一个打码的分享版（文件名、提交信息、同事名字换成代号） 一份 Markdown 文字版，给领导看的那种，数据里看不出来的地方留空让你自己补 主要以写代码为主和办公文档为主…",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 131.38,
+      "relevance": 13
+    },
+    {
+      "title": "密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法",
+      "link": "https://www.appinn.com/chrome-post-quantum-signature-update/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "案例复盘",
+      "published": "12-09 20:52",
+      "ts": 1796820760,
+      "summary": "2026 年 12 月 2 日，OpenAI、Anthropic、Google、微软、苹果等八家科技公司联合发表声明，呼吁加速向后量子密码学迁移。而最近，开发者们发现了一件有意思的事情： 早在这份安全警告公开发布的 11 天前，Google 就已经紧急修改了 Chrome 的一项重要签名机制，引入",
+      "why": "它触及你正在使用的软件和代码边界。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 122,
+      "relevance": 10
+    },
+    {
+      "title": "Valve 更新 Steam 客户端支持后量子加密",
+      "link": "https://www.solidot.org/story?sid=86128",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "工具发布",
+      "published": "12-09 22:06",
+      "ts": 1796825179,
+      "summary": "Valve 公司对 NSA 以及 AI 公司发出的警告和建议迅速做出反应，它释出了 Steam 客户端的 Beta 版本，主要变化是更新了加密算法，在持久客户端连接中支持后量子 ML-KEM 密钥交换算法。这是进行中的 Steam 向后量子密码学过渡工作的一部分。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 121,
+      "relevance": 11
+    },
+    {
+      "title": "把 Qwen4-35B-A3B 和 Inkling 2 Mini 放进本地 Agent 跑了一遍：4090 D / M5 Ultra / 8G 笔记本实测",
+      "link": "https://www.v2ex.com/t/1263742#reply8",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "实测评价",
+      "published": "12-10 21:32",
+      "ts": 1796909575,
+      "summary": "Hi V 友们，最近 Qwen4-35B-A3B 和 Inkling 2 Mini 这批开源 MoE 模型出来后，大家在本地消费级电脑上跑大模型的热情高了很多。不过不少开发朋友反馈：真要在 8G 显卡或 16G Mac 上跑起来，往往要手动拼十几行 llama-server 参数、反复防 OOM，折腾半天 TPS 也就二三十，最后拿到的还是一个裸接口。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 120.21,
+      "relevance": 12
+    },
+    {
+      "title": "除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office",
+      "link": "https://www.appinn.com/ulet-office/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-08 11:24",
+      "ts": 1796700257,
+      "summary": "一款办公软件，文档、表格、PPT、PDF 和 Markdown 都能处理，支持 Windows 和 Mac，终身版只要 19.9 元，而且没有广告，你会愿意试试吗？这款软件叫 Ulet Office，像 Office 和 WPS 的办公功能都有，界面和操作方式也比较熟悉。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 117,
+      "relevance": 9
+    },
+    {
+      "title": "TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7",
+      "link": "https://www.appinn.com/teamviewer-cve-2026-125690/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "案例复盘",
+      "published": "12-07 21:49",
+      "ts": 1796651399,
+      "summary": "电脑上装了 TeamViewer 的同学，先看看版本。12 月 7 日，TeamViewer 公布了一条可导致远程代码执行的漏洞链，编号 CVE-2026-125690，CVSS 3.1 评分 10.0，满分。",
+      "why": "它触及你正在使用的软件和代码边界。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 102,
+      "relevance": 6
+    },
+    {
+      "title": "亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼",
+      "link": "https://www.solidot.org/story?sid=86120",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "社区观察",
+      "published": "12-09 16:09",
+      "ts": 1796803748,
+      "summary": "根据 IPinfo 的最新报告《State of the Internet 2026》：截至 2026 年 2 月亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼（T-Mobile 当月向亚马逊出售了 918 万个地址），到 2026 年 11 月 1 日这三大云计算巨头拥有 3.056 亿个 IPv4 地址，而五角大楼拥有 2.99 亿个地址；全球 65% 的 IPv4 路由地址空间已被网络路由验证机制覆盖，其中中国的比例从 3.7% 提升至 83.0%…",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 96,
+      "relevance": 6
+    }
+  ]
+}
