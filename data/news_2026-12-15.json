@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15 19:06:44 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 7,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 4,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 3,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 0,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 1,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "Solidigm 明年 2 月公布其首款 PLC 3D NAND 闪存：240 层堆叠、单颗容量 2.5Tb",
+      "link": "https://www.ithome.com/1/042/263.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "线下数字化",
+      "lens": "科技资讯",
+      "published": "12-15 17:19",
+      "ts": 1797326386,
+      "summary": "IT之家 12 月 15 日消息，Solidigm 昨日向外媒 Tom's Hardware 确认，该公司正在积极研发五级单元（PLC）3D NAND 产品。据介绍，Solidigm 将在明年 2 月举行的国际固态电路会议（IT之家注：ISSCC）上公布其 PLC 3D NAND 闪存。",
+      "why": "关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 129.41,
+      "relevance": 12
+    },
+    {
+      "title": "covo-agent 1.1.1 发布：完善 ACP/MCP 集成，加固运行安全与终端体验",
+      "link": "https://www.oschina.net/news/504262",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "MCP与地图接口",
+      "lens": "案例复盘",
+      "published": "12-13 21:38",
+      "ts": 1797169124,
+      "summary": "covo-agent 是一个运行在终端里的通用型 AI Agent，提供 general、code、cyber 三种工作模式，覆盖日常知识工作、软件开发、安全侦察与验证等场景。它带有交互式 TUI、工具调用、持久上下文和技能系统，并支持 MCP、ACP、LSP 等扩展集成，以 AGPL-3.0 协议开源。",
+      "why": "关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 231,
+      "relevance": 31
+    },
+    {
+      "title": "OpenAI 发布全新旗舰模型 GPT‑6.3 Astra，支持原生理解音视频",
+      "link": "https://www.oschina.net/news/504277/openai-gpt-6-3-astra",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-14 10:42",
+      "ts": 1797216177,
+      "summary": "12 月 11 日，OpenAI 发布新一代旗舰模型 GPT‑6.3 Astra，首次引入原生音视频感知能力和可连续工作 24 小时的持续模式，据称该模型比以往更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作方面树立了新的能力边界，官方给它的定义是「用来处理你最困难工作的新旗舰模型」。GPT‑6.3 Astra 在编程、视觉设计和...",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 256,
+      "relevance": 36
+    },
+    {
+      "title": "Casvisor 开源堡垒机新增 AI 智能体支持：Claude Code、Codex 经 MCP 操作服务器、数据库和 Kubernetes",
+      "link": "https://www.oschina.net/news/504295",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-14 22:45",
+      "ts": 1797259536,
+      "summary": "Casvisor 是一个以 Apache-2.0 协议开源的堡垒机，使用 Go 编写，支持在网页中访问 SSH、RDP、VNC、Telnet、数据库和 Kubernetes，提供命令规则、会话录像、系统账号托管、访问申请等功能。近日 Casvisor 新增了面向 AI 智能体的 MCP 服务，Claude Code、Codex 等智能体可以经 Casvisor 操作服务器、数据库和 Kubernet...",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 197.22,
+      "relevance": 24
+    },
+    {
+      "title": "给反重力桌面端做了个原生插件，深度重构了 UI/UX，欢迎反重力用户体验反馈",
+      "link": "https://www.v2ex.com/t/1264931#reply2",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "实测评价",
+      "published": "12-15 17:02",
+      "ts": 1797325322,
+      "summary": "Hakiaura 反重力原生插件 https://github.com/ffainy/Hakiaura 深度重构 UI/UX，精心打磨，确保长时间使用的舒适感 欢迎反重力用户体验和反馈 整体深林绿色调 特效动态首页 左栏鼠标靠近滑出 设置/自动化/插件按钮移到左栏底部 正文区域精修排版，优化中英文混排观感 用户头像+哈基米头像 哈基米头像联动模型和状态 模型切换使用元素周期表 输入栏右上角常驻哈基米宠物，哈基米宠物拥有完善丰富的状态响应对话状态 输入栏底部余额状态 整个界面…",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 162.31,
+      "relevance": 19
+    },
+    {
+      "title": "AWS 重新推出 Amplify：集成 Postgres、支持智能体部署的全栈平台",
+      "link": "https://www.infoq.cn/article/SwNNoNWJYP9vhbD8xSyW?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "教程方法",
+      "published": "12-15 21:00",
+      "ts": 1797339600,
+      "summary": "AWS 重新推出 Amplify：集成 Postgres、支持智能体部署的全栈平台",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 161.0,
+      "relevance": 15
+    },
+    {
+      "title": "做了个洗地毯解压小游戏 Rug Rush，想听听大家对节奏和手感的反馈",
+      "link": "https://www.v2ex.com/t/1264936#reply9",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "实测评价",
+      "published": "12-15 17:23",
+      "ts": 1797326628,
+      "summary": "大家好，分享一下最近做的浏览器小游戏 Rug Rush。起因是很喜欢看洗地毯视频里那种「一刮下去，脏污和泡沫一起消失」的反馈，就试着把这个过程做成可以玩的小游戏：从小牙刷开始，逐步解锁泡沫刷、高压水枪和宽刮水器，清理地毯时会露出底下的花纹。",
+      "why": "可拆出一个界面、交互或游戏机制。把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 132.43,
+      "relevance": 13
+    },
+    {
+      "title": "OpenAI 发布扩展黎曼猜想证明",
+      "link": "https://www.solidot.org/story?sid=86154",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-13 20:56",
+      "ts": 1797166570,
+      "summary": "OpenAI 发布了一系列新的数学论文手稿，其中包括 ABC 猜想和扩展黎曼猜想的证明。扩展黎曼猜想的证明代码已通过 Lean 的验证。",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 176,
+      "relevance": 22
+    },
+    {
+      "title": "受够了做旅行攻略要在地图、表格、聊天记录间切 5 个软件，我做了个支持“AI 先预演再写入”的协作行程工作台 Jourvay",
+      "link": "https://www.v2ex.com/t/1264846#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "工具发布",
+      "published": "12-15 14:27",
+      "ts": 1797316053,
+      "summary": "之前每次和朋友/家人一起自由行，分工到最后永远变成： 微信群里翻三天前发过的餐厅截图 地图软件里标了一堆点但不知道哪天顺路 Excel / 文档里排每日行程 分账表、酒店确认单各自散落一地 尤其是现在很多 AI 旅行工具，你让它“加两家餐厅”或“换一下顺序”，它直接把你手排好的两天行程覆写重排了，改完还得自己找半天哪里被删了。所以我做了一个团队协作 + 个人也能用的旅行工作台 Jourvay ： https://jourvay.com 核心做了几件实在的事： 地图选点 +…",
+      "why": "可练习把位置、数据和模糊关系连接起来。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 126.45,
+      "relevance": 12
+    },
+    {
+      "title": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+      "link": "https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "技术实践",
+      "published": "12-15 22:00",
+      "ts": 1797343200,
+      "summary": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 251.0,
+      "relevance": 33
+    },
+    {
+      "title": "OpenAI 宣布不追求完全 RSI，同日 DeepSeek 高调宣布迈向国产 RSI",
+      "link": "https://www.ithome.com/1/042/286.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "科技资讯",
+      "published": "12-15 17:33",
+      "ts": 1797327195,
+      "summary": "IT之家 12 月 15 日消息，OpenAI 和 DeepSeek 两大 AI 公司均在 12 月 14 日发文，对 AI 模型的 RSI（Recursive Self-Improvement，递归式自我改进）进行了表态。OpenAI 于 12 月 14 日发文《Preserving human understanding in the age of superintelligence（在超级智能时代保持人类的理解力）》， 表示打算在人类指导下维持模型的 RSI 。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 244.48,
+      "relevance": 35
+    },
+    {
+      "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+      "link": "https://www.oschina.net/news/504313/openai-skydive",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-15 17:44",
+      "ts": 1797327860,
+      "summary": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。先简单介绍一下 Skydive，它是 OpenAI 塞进 Mac 版 ChatGPT 桌面应用里的一个功能，不是独立软件。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 213.54,
+      "relevance": 26
+    },
+    {
+      "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+      "link": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-15 00:31",
+      "ts": 1797265913,
+      "summary": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 184.81,
+      "relevance": 21
+    },
+    {
+      "title": "从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京",
+      "link": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "技术实践",
+      "published": "12-14 23:00",
+      "ts": 1797260400,
+      "summary": "从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 184.3,
+      "relevance": 21
+    },
+    {
+      "title": "今年出现了很多 IDE、编辑器类开源项目，大家体验下来哪个更适合看代码",
+      "link": "https://www.v2ex.com/t/1264472#reply93",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-14 11:22",
+      "ts": 1797218556,
+      "summary": "本人目前使用场景就是过一遍 AI 写的代码，做到流程心里有数，偶尔改改配置文件和简单代码，git 操作都少 今年新出了 OpenIDEA、Lithe-IDEA、Winc、RSCode 等等，本人没有一一体验，用过 OpenIDEA 还是感觉太重了 想看下大家的使用反馈",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 178,
+      "relevance": 24
+    },
+    {
+      "title": "德州拟建数据中心项目大部分未找到客户",
+      "link": "https://www.solidot.org/story?sid=86153",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "社区观察",
+      "published": "12-13 00:55",
+      "ts": 1797094509,
+      "summary": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 156,
+      "relevance": 18
+    },
+    {
+      "title": "从被动工具到自主伙伴：人工智能体在生物信息学领域的崛起",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=571917&do=blog&id=1565051",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-14 17:19",
+      "ts": 1797239972,
+      "summary": "从被动工具到自主伙伴：人工智能体在生物信息学领域的崛起",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 148,
+      "relevance": 15
+    },
+    {
+      "title": "磁鞘高速流驱动磁场重联的全粒子模拟研究获进展",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/20261214232834905159098.shtm?id=159098",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-15 07:28",
+      "ts": 1797290880,
+      "summary": "近日，中国科学院国家空间科学中心联合中国科学技术大学等采用全粒子模拟方法，研究了平行激波下游高速流的形成及其驱动磁场重联的多尺度过程。无碰撞激波、磁重联和等离子体湍动...",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 144.12,
+      "relevance": 12
+    },
+    {
+      "title": "机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=3&sn=b11c2cb48c36d34918a39660b7191016",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "实测评价",
+      "published": "12-13 12:00",
+      "ts": 1797134400,
+      "summary": "从执行任务的机器人出发，梳理四项功能、19项代表性评测基准和四个未来方向。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 139,
+      "relevance": 12
+    },
+    {
+      "title": "自动化项目交付完后竟然接到了订单管理系统，聊聊最近接单的一些思考",
+      "link": "https://www.v2ex.com/t/1264869#reply1",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-15 14:57",
+      "ts": 1797317820,
+      "summary": "之前做的客户邮件 AI 自动化项目终于告一段落了，本来想着休息两天，整理一下这段时间的开发经验，没想到居然有客户来找我开发一套订单管理系统 从开始筹备工作室到现在，之前一直把精力放在 AI 自动化项目上，这次也算是换了一个开发方向。相比之前的 AI 自动化项目，订单管理系统更偏向传统的软件定制开发。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 119.61,
+      "relevance": 11
+    },
+    {
+      "title": "，我的开源项目被阮一峰老师的科技爱好者周刊选中了！",
+      "link": "https://www.v2ex.com/t/1264805#reply0",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-15 12:12",
+      "ts": 1797307945,
+      "summary": "周刊地址： https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html 项目地址： https://github.com/zwyyy456/gitstride GitStride（迹程） 是一款开源（MIT）的原生 GitHub Projects 客户端，基于 Swift 6 与 Apple 原生框架开发，支持 macOS 14+ 和 iOS 17+。感兴趣的可以看看，觉得有用的话，欢迎点个。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 118.7,
+      "relevance": 11
+    },
+    {
+      "title": "PlantPAN 5.0：整合多组学证据并探索植物多层转录调控网络更新数据",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=571917&do=blog&id=1565050",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "工具发布",
+      "published": "12-14 17:17",
+      "ts": 1797239831,
+      "summary": "PlantPAN 5.0：整合多组学证据并探索植物多层转录调控网络更新数据",
+      "why": "可练习把位置、数据和模糊关系连接起来。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 118,
+      "relevance": 9
+    },
+    {
+      "title": "发现频道：9款大家发现的好评软件[2026年第50期]",
+      "link": "https://www.appinn.com/faxian-top10-2650/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "概念科普",
+      "published": "12-14 09:00",
+      "ts": 1797210037,
+      "summary": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 月兔音乐（Lekis Music） Rust 内核驱动的开源无损音乐播放器：10 万首歌 0.3 秒冷启动，免搭服务端直连 NAS（SMB/WebDAV/NFS/SFTP），自带 WASAPI 独占、免 Key",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 117,
+      "relevance": 9
+    },
+    {
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "link": "https://www.qbitai.com/2026/12/517350.html",
+      "source": "量子位",
+      "signals": [
+        "量子位"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "教程方法",
+      "published": "12-15 16:49",
+      "ts": 1797324561,
+      "summary": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "why": "抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 115.24,
+      "relevance": 6
+    },
+    {
+      "title": "iPhone“地震预警”来了：苹果 iOS 27.3 新增中国公共预警系统的警报推送，含地震、台风等",
+      "link": "https://www.ithome.com/1/042/204.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "四川生活",
+      "lens": "工具发布",
+      "published": "12-15 16:30",
+      "ts": 1797323440,
+      "summary": "IT之家 12 月 15 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3 更新（内部版本号：24C69），本次更新距离上次发布正式版间隔 35 天。此次 iOS 27.3 的“关于本更新”中提到， 新版本支持中国公共预警系统的警报推送，例如地震和台风 。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 114.13,
+      "relevance": 9
+    },
+    {
+      "title": "微软 Azure 云储存服务宕机 11 小时",
+      "link": "https://www.solidot.org/story?sid=86157",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "案例复盘",
+      "published": "12-14 15:19",
+      "ts": 1797232779,
+      "summary": "微软云服务再次发生大规模宕机事故。微软称，多个区域的 Azure Storage 云储存基础设施发生问题，导致部分部分存储资源不可用，用户访问这些资源时会报错。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 111,
+      "relevance": 9
+    }
+  ]
+}
