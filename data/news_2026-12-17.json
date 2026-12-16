@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17 05:59:36 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 8,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 1,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 16,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 3,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 0,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 1,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "Sculta – 不会 3D 建模？让 AI 帮你做！仅 1.7MB，比 Blender 小 500 多倍",
+      "link": "https://www.appinn.com/sculta/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "线下数字化",
+      "lens": "使用体验",
+      "published": "12-16 12:34",
+      "ts": 1797395685,
+      "summary": "想玩 3D 打印，没有 3D 打印机？有了 3D 打印机，不会自己设计模型？",
+      "why": "关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 149.2,
+      "relevance": 15
+    },
+    {
+      "title": "财报CT 发布 Python 零依赖 SDK 与远程免 Key MCP 服务：支持 5,580+ 家 A 股法定财报硬红线核查",
+      "link": "https://www.oschina.net/news/504322",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "MCP与地图接口",
+      "lens": "工具发布",
+      "published": "12-16 12:18",
+      "ts": 1797394681,
+      "summary": "财报CT（CaibaoCT）是一套面向 A 股上市公司公开财务报告的分析与核查工具。近日，财报CT 发布了 9.0.0 版本，提供基于 Python 标准库的 SDK 和远程 MCP 服务，支持财务风险筛查、同业指标对比及现金流分析等功能。",
+      "why": "关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 173.1,
+      "relevance": 19
+    },
+    {
+      "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+      "link": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "实测评价",
+      "published": "12-16 21:00",
+      "ts": 1797426000,
+      "summary": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 218.0,
+      "relevance": 27
+    },
+    {
+      "title": "Casvisor 开源堡垒机新增 AI 智能体支持：Claude Code、Codex 经 MCP 操作服务器、数据库和 Kubernetes",
+      "link": "https://www.oschina.net/news/504295",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-14 22:45",
+      "ts": 1797259536,
+      "summary": "Casvisor 是一个以 Apache-2.0 协议开源的堡垒机，使用 Go 编写，支持在网页中访问 SSH、RDP、VNC、Telnet、数据库和 Kubernetes，提供命令规则、会话录像、系统账号托管、访问申请等功能。近日 Casvisor 新增了面向 AI 智能体的 MCP 服务，Claude Code、Codex 等智能体可以经 Casvisor 操作服务器、数据库和 Kubernet...",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 196,
+      "relevance": 24
+    },
+    {
+      "title": "微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能",
+      "link": "https://www.appinn.com/pwa-cross-site-install/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "教程方法",
+      "published": "12-13 21:19",
+      "ts": 1797167964,
+      "summary": "2026 年 12 月 10 日，微软发文介绍了与谷歌合作开发的 Web Install API。从桌面版 Chrome 158、Edge 158 开始，第三方网站也可以直接发起 PWA 应用的安装。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 102,
+      "relevance": 6
+    },
+    {
+      "title": "又搞了一个域名 json5.cn",
+      "link": "https://www.v2ex.com/t/1265281#reply5",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "用户作品",
+      "published": "12-16 20:25",
+      "ts": 1797423917,
+      "summary": "用了 100RMB 的 deepseek 造了一个车轮。看了那么多 json 格式化，这次重点加了 多标签。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 94.81,
+      "relevance": 6
+    },
+    {
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+      "link": "https://sspai.com/post/118379",
+      "source": "少数派",
+      "signals": [
+        "少数派"
+      ],
+      "category": "今日信息流",
+      "topic": "提示词",
+      "lens": "案例复盘",
+      "published": "12-16 11:08",
+      "ts": 1797390503,
+      "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文",
+      "why": "保存可复用的提示结构，用同一输入做一次前后对比。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "数字生活来源",
+      "confidence_class": "professional",
+      "score": 136.72,
+      "relevance": 13
+    },
+    {
+      "title": "做了个 Daily Games 目录，收录了 4000 多款网页小游戏",
+      "link": "https://www.v2ex.com/t/1265275#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "用户作品",
+      "published": "12-16 20:04",
+      "ts": 1797422681,
+      "summary": "玩完今天的 Wordle，还想再找一题。我做了个叫 Daily Games 的网站，把单词、地理、逻辑、冷知识这类网页小游戏放在一起，方便按玩法找。",
+      "why": "可拆出一个界面、交互或游戏机制。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 139.7,
+      "relevance": 15
+    },
+    {
+      "title": "山东研究发现数学性别刻板印象与数学学习焦虑正相关",
+      "link": "https://www.solidot.org/story?sid=86173",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-15 21:05",
+      "ts": 1797339919,
+      "summary": "对山东临沂一所公立中学一群平均年龄 13.5 岁、女生占 55% 的 469 名初一和初二学生的调查发现，数学性别刻板印象与数学学习焦虑正相关。数学性别刻板印象程度越高，其数学焦虑感越强，数学学习投入水平越低。",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 171,
+      "relevance": 21
+    },
+    {
+      "title": "Remote Sensing：欧洲空间局一个公开的Sentinel-1未压缩SAR数据集及FDBAQ压缩性能基准",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/20261211145347560159015.shtm?id=159015",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "概念科普",
+      "published": "12-11 23:29",
+      "ts": 1797002940,
+      "summary": "论文标题：An Open Sentinel-1 Uncompressed SAR Dataset with FDBAQ Compression Performance Benchmarks...",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 110,
+      "relevance": 6
+    },
+    {
+      "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+      "link": "https://www.oschina.net/news/504313/openai-skydive",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-15 17:44",
+      "ts": 1797327860,
+      "summary": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。先简单介绍一下 Skydive，它是 OpenAI 为 Mac 版 ChatGPT 桌面应用新增的功能，不是独立软件。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 206,
+      "relevance": 26
+    },
+    {
+      "title": "phimint：Rust 写的终端 AI 编程 agent — v0.17.0 发布：没装 Python 也能跑代码、工具面按场景选、上下文轮转自动化",
+      "link": "https://www.oschina.net/news/504286",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-14 14:47",
+      "ts": 1797230828,
+      "summary": "phimint v0.17.0 已发布（2026-12-13）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 201,
+      "relevance": 25
+    },
+    {
+      "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案",
+      "link": "https://www.ithome.com/1/043/130.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-16 20:22",
+      "ts": 1797423760,
+      "summary": "IT之家 12 月 16 日消息，华为昇腾官方今日宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案。该方案在一台搭载 8 张昇腾 950DT 加速卡的服务器上部署 DeepSeek-V4.1-Flash 大模型，面向单用户单请求提供推理服务。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 196.8,
+      "relevance": 26
+    },
+    {
+      "title": "构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/csClJCxLQQba7FeLymTO?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "教程方法",
+      "published": "12-16 19:30",
+      "ts": 1797420600,
+      "summary": "构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 187.5,
+      "relevance": 21
+    },
+    {
+      "title": "JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划",
+      "link": "https://www.ithome.com/1/043/131.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-16 20:27",
+      "ts": 1797424052,
+      "summary": "IT之家 12 月 16 日消息，JetBrains 于当地时间 12 月 15 日发布博客，宣布将重新定义传统集成开发环境（IDE），逐步转向以 AI 编程智能体为核心的软件开发模式，并推出全新开发环境 JetBrains Focus。JetBrains 表示，未来 IDE 不再只是集成代码编辑器、编译器和调试器的桌面软件，而是将开发者、AI 智能体和代码智能能力整合在一起，让开发者能够在不同环境中管理和审查智能体的工作。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 186.82,
+      "relevance": 24
+    },
+    {
+      "title": "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
+      "link": "https://www.ithome.com/1/043/119.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-16 20:10",
+      "ts": 1797423052,
+      "summary": "IT之家 12 月 16 日消息，据 Axios 今日报道，美国四名州检察长联合提起联邦诉讼，指控多家 AI 企业明知其正在开发的产品存在安全隐患，仍持续推进相关技术研发，并要求法院暂时叫停新一代 AI 模型的训练和开发工作。此次诉讼由两名共和党籍和两名民主党籍州检察长共同发起，分别是罗得岛州检察长彼得・内罗尼亚（Peter Neronha）、新墨西哥州检察长劳尔・托雷斯（Raúl Torrez）、肯塔基州检察长拉塞尔・科尔曼（Russell Coleman）以及新罕布什尔…",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 186.73,
+      "relevance": 24
+    },
+    {
+      "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "教程方法",
+      "published": "12-16 03:30",
+      "ts": 1797363000,
+      "summary": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 183,
+      "relevance": 21
+    },
+    {
+      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+      "link": "https://www.ithome.com/1/043/183.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "案例复盘",
+      "published": "12-17 00:16",
+      "ts": 1797437762,
+      "summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium ，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 178.09,
+      "relevance": 22
+    },
+    {
+      "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+      "link": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-16 22:17",
+      "ts": 1797430657,
+      "summary": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 158.44,
+      "relevance": 15
+    },
+    {
+      "title": "[开源] Kong-Htop Starter：Hugo Module + GitHub Actions 一键博客模板，带本地搜索、热力图和 3D 蜘蛛桌宠",
+      "link": "https://www.v2ex.com/t/1265241#reply0",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-16 17:28",
+      "ts": 1797413313,
+      "summary": "之前写了个基于 Poison 深度改造的 Hugo 主题 Kong-Htop ，结果发现不少朋友想搭博客时，卡在 git submodule 、本地装环境、或者部署到 .github.io/blog/ 子路径时静态资源 404 这些琐事上。干脆整理了一个官方一键模板仓库 Kong-Htop Starter ，主打在 GitHub 网页上点 3 下就能上线，不需要在本地折腾环境： 点右上角 Use this template 复制仓库（建 .gith…",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 151.83,
+      "relevance": 18
+    },
+    {
+      "title": "磁鞘高速流驱动磁场重联的全粒子模拟研究获进展",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/20261214232834905159098.shtm?id=159098",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-15 07:28",
+      "ts": 1797290880,
+      "summary": "近日，中国科学院国家空间科学中心联合中国科学技术大学等采用全粒子模拟方法，研究了平行激波下游高速流的形成及其驱动磁场重联的多尺度过程。无碰撞激波、磁重联和等离子体湍动...",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 140,
+      "relevance": 12
+    },
+    {
+      "title": "有关后量子加密，你值得了解的这些事",
+      "link": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+      "source": "少数派",
+      "signals": [
+        "少数派"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "实测评价",
+      "published": "12-16 15:23",
+      "ts": 1797405781,
+      "summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "why": "把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "数字生活来源",
+      "confidence_class": "professional",
+      "score": 123.13,
+      "relevance": 10
+    },
+    {
+      "title": "发现频道：9款大家发现的好评软件[2026年第50期]",
+      "link": "https://www.appinn.com/faxian-top10-2650/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "概念科普",
+      "published": "12-14 09:00",
+      "ts": 1797210037,
+      "summary": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 月兔音乐（Lekis Music） Rust 内核驱动的开源无损音乐播放器：10 万首歌 0.3 秒冷启动，免搭服务端直连 NAS（SMB/WebDAV/NFS/SFTP），自带 WASAPI 独占、免 Key",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 117,
+      "relevance": 9
+    },
+    {
+      "title": "Bencra: 面向 AI 编程 CLI 的原生 macOS 多项目开发工作台 [赠码]",
+      "link": "https://www.v2ex.com/t/1265222#reply9",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-16 16:44",
+      "ts": 1797410641,
+      "summary": "https://bencra.com/zh/ Apple Silicon（M 系列芯片）+ macOS 14+ 这个项目一开始是自己写着自己用的，没想到一步步迭代，感觉可以迭代出一个产品来，于是就有了 Bencra : 将终端上使用 cli 工具，和主流项目自动识别一键运行，以及 git 提交 等全流程结合起来的多项目开发平台。本人平时维护和开发多个不同类型的项目，iOS、安卓、Flutter、鸿蒙、小程序、前端、还有一些 Go 等后端，AI 编程替代古法编程以后，是方便不…",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 113.58,
+      "relevance": 10
+    },
+    {
+      "title": "年末特惠，正版软件大促 6 折起！Fences 7、Start11 v3、Unfold 等多款软件",
+      "link": "https://www.appinn.com/lizhi-2612122/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-14 11:10",
+      "ts": 1797217804,
+      "summary": "数码荔枝双 12 年终特惠现已开启，本次活动精选了数十款软件，涵盖桌面整理、系统美化、文件预览和搜索等实用功能。其中，Fences 和 Start11 刚刚迎来大版本更新，现在入手新版还能享受折扣优惠。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 107,
+      "relevance": 7
+    },
+    {
+      "title": "【广东财经大学主办，IEEE出版】第十届大数据与应用统计国际学术研讨会（ISBDAS 2027）",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=3623968&do=blog&id=1565347",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-16 17:56",
+      "ts": 1797414986,
+      "summary": "【广东财经大学主办，IEEE出版】第十届大数据与应用统计国际学术研讨会（ISBDAS 2027）",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 106.98,
+      "relevance": 6
+    }
+  ]
+}
