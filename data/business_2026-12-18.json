@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "title": "GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.27041v1",
+      "published_at": "2026-12-16",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "Ω-GS: Learned Directional Culling for 3D Gaussian Splatting",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.26984v1",
+      "published_at": "2026-12-16",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.26839v1",
+      "published_at": "2026-12-16",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.26760v1",
+      "published_at": "2026-12-16",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse ",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.26194v1",
+      "published_at": "2026-12-16",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.26152v1",
+      "published_at": "2026-12-16",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "Perception First or Language First? A Sample-Complexity Theory of Visually Grounded Language Learning",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.25935v1",
+      "published_at": "2026-12-16",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.25836v1",
+      "published_at": "2026-12-16",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "MAPER: Multipath-driven Active Propagation Environment Reconstruction for Wireless Spatial Intelligence",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.25798v1",
+      "published_at": "2026-12-16",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "Do Words Outweigh Visual Evidence? Probing Inside Pathology VLMs",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.25499v1",
+      "published_at": "2026-12-15",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.25372v1",
+      "published_at": "2026-12-15",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.24920v1",
+      "published_at": "2026-12-15",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "MCP 规范更新：Documentation Index",
+      "source_name": "Model Context Protocol 官方",
+      "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+      "published_at": "",
+      "scenario": "MCP 官方规范 changelog，协议级变更对所有 MCP 服务端实现有影响。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "MCP 规范更新：<button type=\"button\" aria-describedby=\"_R_3eehld74t9H1_\"><svg aria-hidden=\"true",
+      "source_name": "Model Context Protocol 官方",
+      "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+      "published_at": "",
+      "scenario": "MCP 官方规范 changelog，协议级变更对所有 MCP 服务端实现有影响。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "PostGIS：Documentation",
+      "source_name": "PostGIS 官方",
+      "source_url": "https://postgis.net/documentation/",
+      "published_at": "",
+      "scenario": "PostGIS 版本与功能更新，空间数据库底座跟踪。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "PostGIS：Getting Started",
+      "source_name": "PostGIS 官方",
+      "source_url": "https://postgis.net/documentation/getting_started/",
+      "published_at": "",
+      "scenario": "PostGIS 版本与功能更新，空间数据库底座跟踪。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "PostGIS：Official Manual",
+      "source_name": "PostGIS 官方",
+      "source_url": "https://postgis.net/documentation/manual/",
+      "published_at": "",
+      "scenario": "PostGIS 版本与功能更新，空间数据库底座跟踪。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "PostGIS：Tips & Tricks",
+      "source_name": "PostGIS 官方",
+      "source_url": "https://postgis.net/documentation/tips/",
+      "published_at": "",
+      "scenario": "PostGIS 版本与功能更新，空间数据库底座跟踪。",
+      "verify_status": "待核实"
+    }
+  ]
+}
