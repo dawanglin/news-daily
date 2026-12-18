@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19 02:34:20 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 4,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 17,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 2,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 4,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 0,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 0,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "「百年前的今天」十天迭代：换了本地 PaddleOCR-VL 后识别字数翻了十倍，补齐了全报结构化检索，也把社会民生与老广告整理成了小红书",
+      "link": "https://www.v2ex.com/t/1265751#reply3",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "线下数字化",
+      "lens": "用户作品",
+      "published": "12-18 17:00",
+      "ts": 1797584409,
+      "summary": "前段时间发过一次「百年前的今天」（ bainian.today ，上一帖 t/1263012 ），每天 00:00 翻开一百年前同月同日的《申报》《大公报》《益世报》《晨报》等民国老报纸。当时收到很多 V 友的建议：老报淡字看不清、想多看些社会民生和老广告而不只是军政大事、希望开放源码。",
+      "why": "关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 94.81,
+      "relevance": 6
+    },
+    {
+      "title": "把个人卡片笔记通过官方 MCP + Agent Skill 接入 Claude Code / Codex：语义检索与「只写闪念」的安全设计",
+      "link": "https://www.v2ex.com/t/1265783#reply1",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "MCP与地图接口",
+      "lens": "案例复盘",
+      "published": "12-18 18:06",
+      "ts": 1797588391,
+      "summary": "日常用 Claude Code、Claude Desktop、Codex 或 Antigravity 写方案、排 Bug 时，一个很真实的痛点是：AI 很聪明，但它不知道你过去几年自己踩过的坑、读过的书、做过的架构决策，每次都要手动翻笔记复制粘贴。我们给自己的本地优先 AI 卡片笔记 reminds 做了官方开源 MCP Server（ reminds-mcp ）和 Agent Skill（ reminds-skills ），分享一下接入方式和一个比较克制的安全边界设计，欢…",
+      "why": "关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 250.18,
+      "relevance": 37
+    },
+    {
+      "title": "RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s",
+      "link": "https://www.ithome.com/1/044/304.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "专家观点",
+      "published": "12-18 20:07",
+      "ts": 1797595674,
+      "summary": "IT之家 12 月 18 日消息，据 Wccftech 今日报道，加州大学伯克利分校（UC Berkeley）研究团队推出了一种开源 AI 推理系统 FreeToken。该系统能够在单张工作站 GPU 上运行拥有 7530 亿参数的 MoE 大模型 GLM-5.2，同时还能让仅配备 8GB 显存的 RTX 4060 运行 350 亿参数的 MoE 模型，生成速度达 39.3 Token/s。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 227.86,
+      "relevance": 32
+    },
+    {
+      "title": "开源了一个无向量库、单文件 SQLite 的 AI Agent 长期记忆 MCP 引擎 HaroMemory（Rust / 支持 iCloud 多机同步）",
+      "link": "https://www.v2ex.com/t/1265833#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-18 23:15",
+      "ts": 1797606907,
+      "summary": "受够了每次新开对话、换台电脑，Claude Code / Cursor / Codex 就彻底失忆，而且市面上常见的 Agent 记忆方案动不动就要起 Docker + 向量库 + Embedding 服务（甚至还要图数据库），对本地和端侧实在太重了。所以最近用纯 Rust 从零写了一个长期记忆引擎 HaroMemory （名字来自高达里人手一个的小球机器人 Haro），Apache-2.0 协议，刚刚正式开源： GitHub： https://github.com/har…",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 201.9,
+      "relevance": 27
+    },
+    {
+      "title": "朋友圈年鉴 skills--把一年的朋友圈，变成一次年终回忆的展示",
+      "link": "https://www.v2ex.com/t/1265817#reply0",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-18 21:11",
+      "ts": 1797599487,
+      "summary": "先贴仓库地址： https://github.com/rogerzhu/wx-pyq-yearbook-skills 把一年的微信朋友圈变成「年终回忆四件套」： 叙事式 Markdown 总结 · 一月一屏「回忆播放」HTML · 朋友圈可发长图 + 九宫格 · 回忆播放视频。一到年底，就能看到各大 App 扎堆给用户生成总结报告，我就想：朋友圈能不能也来一份年终总结？",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 144.21,
+      "relevance": 16
+    },
+    {
+      "title": "【AI 智能运维平台】本周更新：AI 智能体支持通过自然语言管理监控策略",
+      "link": "https://www.oschina.net/news/504394",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "工具发布",
+      "published": "12-18 16:57",
+      "ts": 1797584238,
+      "summary": "Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点，为运维管理员提供日常运维中的必备工具。:hammer_and_wrench: 系统管理 • 企业微信等外部同步用户支持追加本地组织，后续同步时保留手动分配的组织 • 登录过期机制调整为空闲超时，避免持续操作期间因达到配置时...",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 160.8,
+      "relevance": 16
+    },
+    {
+      "title": "agent 开发就跟最开始的提示词工程一样搞笑",
+      "link": "https://www.v2ex.com/t/1265837#reply2",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "提示词",
+      "lens": "用户讨论",
+      "published": "12-19 00:59",
+      "ts": 1797613198,
+      "summary": "RT,大模型发展这么快这种快餐职业真的能长久吗",
+      "why": "保存可复用的提示结构，用同一输入做一次前后对比。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 130.48,
+      "relevance": 13
+    },
+    {
+      "title": "支付宝回应短剧业务传闻：没有进军短剧行业的计划，“乐布丁”小程序去年就已存在",
+      "link": "https://www.ithome.com/1/044/308.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "工具发布",
+      "published": "12-18 20:21",
+      "ts": 1797596476,
+      "summary": "IT之家 12 月 18 日消息，据读佳昨日报道， 支付宝 App 上线乐布丁短剧入口 ，主打免费看短剧。用户完成签到、看剧任务积攒布丁币，可兑换生活、出行、影音等各类权益。",
+      "why": "可拆出一个界面、交互或游戏机制。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 87.93,
+      "relevance": 4
+    },
+    {
+      "title": "磁鞘高速流驱动磁场重联的全粒子模拟研究获进展",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/20261214232834905159098.shtm?id=159098",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-15 07:28",
+      "ts": 1797290880,
+      "summary": "近日，中国科学院国家空间科学中心联合中国科学技术大学等采用全粒子模拟方法，研究了平行激波下游高速流的形成及其驱动磁场重联的多尺度过程。无碰撞激波、磁重联和等离子体湍动...",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 140,
+      "relevance": 12
+    },
+    {
+      "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
+      "link": "https://www.appinn.com/dearmob-iphone-manager-26/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "使用体验",
+      "published": "12-18 18:53",
+      "ts": 1797591192,
+      "summary": "先说一个很多人都经历过的场景：iPhone手机弹出”存储空间不足”，你打开设置一看，照片和视频占了大头。想清理，舍不得删；",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 122.44,
+      "relevance": 9
+    },
+    {
+      "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+      "link": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "技术实践",
+      "published": "12-17 21:00",
+      "ts": 1797512400,
+      "summary": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 213,
+      "relevance": 27
+    },
+    {
+      "title": "deepseek 豆包 kimi 千问多久能追上 gpt6.3？",
+      "link": "https://www.v2ex.com/t/1265579#reply36",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "用户讨论",
+      "published": "12-18 01:34",
+      "ts": 1797528844,
+      "summary": "gpt6.3 这么火，deepseek 豆包 kimi 千问多久能追上?",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 193,
+      "relevance": 27
+    },
+    {
+      "title": "开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展",
+      "link": "https://www.oschina.net/news/504390",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-18 15:42",
+      "ts": 1797579721,
+      "summary": "uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 30+ 种协议与 50+ 种数据库，安装包仅 20MB；",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 190.38,
+      "relevance": 22
+    },
+    {
+      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+      "link": "https://www.ithome.com/1/044/345.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-19 00:46",
+      "ts": 1797612378,
+      "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 Tokens 7.5 美元 （现汇率约合 50.3 元人民币） Gemini Helium 拥有 100 万 Tokens 的上下文窗口。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 189.4,
+      "relevance": 24
+    },
+    {
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-18 07:39",
+      "ts": 1797550787,
+      "summary": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 184.7,
+      "relevance": 21
+    },
+    {
+      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "link": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "技术实践",
+      "published": "12-18 04:23",
+      "ts": 1797538998,
+      "summary": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 183.61,
+      "relevance": 21
+    },
+    {
+      "title": "火山引擎亮出Managed Agents！一个API搞定Agent托管",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081103&idx=1&sn=e8fb054b654d0b4080d73bd880194be8",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-16 21:43",
+      "ts": 1797428580,
+      "summary": "大模型时代的云生意，在Agent身上再做一遍。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 169,
+      "relevance": 18
+    },
+    {
+      "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "link": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "工具发布",
+      "published": "12-18 19:00",
+      "ts": 1797591600,
+      "summary": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 158.48,
+      "relevance": 15
+    },
+    {
+      "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%",
+      "link": "https://www.ithome.com/1/044/343.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-19 00:01",
+      "ts": 1797609663,
+      "summary": "IT之家 12 月 19 日消息，华为开发者官网昨日更新了存量设备 API 版本使用数量参考（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）。截至 2026 年 12 月 16 日，HarmonyOS 设备各 API 版本使用量占比如下： HarmonyOS 版本 API 版本 设备量占比 7.0.0 包含 26.0.0 及 26.0.1 90.19% 6.1.0 6.1.1(24) 5.61% 6.1.0 6.1.0(23) 2.…",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 154.15,
+      "relevance": 17
+    },
+    {
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "link": "https://www.qbitai.com/2026/12/517876.html",
+      "source": "量子位",
+      "signals": [
+        "量子位"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "专业报道",
+      "published": "12-18 17:38",
+      "ts": 1797586707,
+      "summary": "Livo要做仿生大脑。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 143.02,
+      "relevance": 12
+    },
+    {
+      "title": "与豆包对话——从MM实验仪器与实验结果推导运动及运动垂直方向的收缩系数",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=403556&do=blog&id=1565669",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-18 19:43",
+      "ts": 1797594238,
+      "summary": "与豆包对话——从MM实验仪器与实验结果推导运动及运动垂直方向的收缩系数",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 138.72,
+      "relevance": 12
+    },
+    {
+      "title": "Jync v2.7.5 · IoTDB 接入、ETL 工作流与 CDC 加固",
+      "link": "https://www.oschina.net/news/504379",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "教程方法",
+      "published": "12-18 09:26",
+      "ts": 1797557184,
+      "summary": "Jync v2.7.5 · IoTDB 接入、ETL 工作流与 CDC 加固 本版概要 本版新增 IoTDB 源库与 ETL 目标、ETL 工作流 API 节点，并加固 MySQL / PG / 金仓 / 达梦 CDC。新增 Apache IoTDB 源与 ETL 目标：支持 2.0 表模型作为实时同步源、ETL 源和仅 APPEND 的 ETL 目标，目标表须预先创建。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 138.29,
+      "relevance": 12
+    },
+    {
+      "title": "从切木棍说起： 原子和分子怎样\"搭\"出了化学",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=272017&do=blog&id=1565501",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-17 19:00",
+      "ts": 1797505212,
+      "summary": "从切木棍说起： 原子和分子怎样\"搭\"出了化学",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 133,
+      "relevance": 12
+    },
+    {
+      "title": "Go 1.28 构建速度将提升 20%",
+      "link": "https://www.oschina.net/news/504386/golang-1-28-release-notes",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "教程方法",
+      "published": "12-18 12:10",
+      "ts": 1797567054,
+      "summary": "Go 1.28 近日公开了发布说明，里面出现了一句在以往版本中不会出现的话：make Go faster, leaner, safer, and easier to use for humans and agents alike。最后那个词是 agents，一个语言编译器团队在发布公告里把 agent 列为用户之一，谷歌对 AI 可真是其心灼灼啊。",
+      "why": "抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 124.21,
+      "relevance": 9
+    },
+    {
+      "title": "Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星",
+      "link": "https://www.appinn.com/immich/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-18 23:25",
+      "ts": 1797607542,
+      "summary": "2026年12月18日，就在刚刚，开源、自托管照片管理工具 Immich 迎来了 4.0 大版本更新。距离 3.0 发布刚刚过去5个月。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 123.95,
+      "relevance": 9
+    },
+    {
+      "title": "科学、技术和工程的关系",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=39013&do=blog&id=1565485",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "概念科普",
+      "published": "12-17 17:50",
+      "ts": 1797501011,
+      "summary": "科学、技术和工程的关系",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 118,
+      "relevance": 9
+    }
+  ]
+}

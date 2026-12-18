@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f4ee"><meta name="description" content="每日情报简报：筛掉政治造势，留下能理解、能尝试、能落地的信息。"><title>每日情报简报 - 2026-12-19</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f6f4ee;
+  --panel: #fbfaf6;
+  --ink: #24313c;
+  --body: #38454f;
+  --muted: #6c7984;
+  --line: #dfe4e6;
+  --news: #2f7d66;
+  --news-soft: #e2eee9;
+  --biz: #a5672f;
+  --biz-soft: #f3eadb;
+  --focus: #2f7d66;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Micro Hei", sans-serif;
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: var(--news); color: #fff; }
+a { color: inherit; }
+.mast { padding: 34px 40px 22px; border-bottom: 1px solid var(--line); }
+.mast-inner, .page, .footer-inner { width: min(100% - 64px, 1200px); margin-inline: auto; }
+.mast-top { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.mast-links { display: inline-flex; align-items: center; gap: 22px; font-size: 14px; }
+.mast-links a { text-decoration: none; color: var(--muted); padding: 6px 2px; border-bottom: 2px solid transparent; }
+.mast-links a:hover { color: var(--ink); border-bottom-color: var(--news); }
+.mast h1 { margin: 26px 0 4px; font-size: 34px; line-height: 1.15; letter-spacing: -.01em; }
+.mast .subtitle { margin: 0 0 12px; font-size: 17px; color: var(--body); }
+.mast .meta { margin: 0; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.mast .direction { margin: 18px 0 0; color: var(--body); font-size: 14px; border-left: 3px solid var(--news); padding-left: 12px; }
+.layout { display: block; padding: 30px 0 20px; }
+.section-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 18px; padding: 0 0 12px; border-bottom: 1px solid var(--line); margin-bottom: 6px; }
+.section-heading h2 { margin: 0; font-size: 18px; line-height: 1.3; letter-spacing: -.01em; }
+.section-heading > span { color: var(--muted); font-size: 12px; }
+.head-right { display: inline-flex; align-items: baseline; gap: 14px; }
+.quick-jump { color: var(--biz); font-weight: 650; text-decoration: none; }
+.quick-jump:hover { text-decoration: underline; }
+.story { padding: 20px 0 22px; border-bottom: 1px solid var(--line); }
+.story-title { display: block; font-size: 19px; font-weight: 680; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
+.story-title:hover { color: var(--news); }
+.story-title::after { content: "↗"; display: inline-block; margin-left: .3em; color: var(--news); font-size: .72em; font-weight: 500; transform: translateY(-.05em); }
+.story-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.55; }
+.story-meta .topic { padding: 1px 8px; border-radius: 999px; background: var(--news-soft); color: #1f5c4a; font-weight: 600; }
+.story-meta .lens { color: var(--news); font-weight: 600; }
+.story-meta .source, .story-meta .published { font-variant-numeric: tabular-nums; }
+.confidence { color: var(--muted); }
+.confidence.verified { color: var(--news); }
+.confidence.signal { color: var(--biz); }
+.story-summary { margin: 11px 0 0; color: var(--body); font-size: 15px; line-height: 1.82; overflow-wrap: anywhere; }
+.story-why { display: grid; grid-template-columns: auto 1fr; gap: 10px; margin: 13px 0 0; color: var(--body); font-size: 13px; line-height: 1.7; overflow-wrap: anywhere; }
+.story-why strong { align-self: start; color: var(--news); font-size: 12px; font-weight: 650; white-space: nowrap; }
+.archive-link { margin-top: 22px; }
+.archive-link a { color: var(--news); font-size: 13px; }
+.col-business { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); }
+.method-section { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); }
+.col-business .section-heading { border-bottom-color: #e6dcc9; }
+.col-business h2 { color: var(--biz); }
+.biz { margin: 0 0 22px; padding: 20px 0 22px; border-bottom: 1px solid var(--line); }
+.biz-title { margin: 0; font-size: 19px; font-weight: 680; line-height: 1.5; }
+.biz-title a { text-decoration: none; }
+.biz-title a::after { content: "↗"; display: inline-block; margin-left: .3em; color: var(--biz); font-size: .72em; font-weight: 500; transform: translateY(-.05em); }
+.biz-title a:hover { color: var(--biz); }
+.biz-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.55; font-variant-numeric: tabular-nums; }
+.biz-status { margin-left: 8px; padding: 1px 6px; border-radius: 999px; background: var(--news-soft); color: #1f5c4a; font-size: 11px; }
+.biz-status.pending { background: var(--biz-soft); color: #7c4c24; }
+.biz-summary { margin: 11px 0 0; color: var(--body); font-size: 15px; line-height: 1.82; overflow-wrap: anywhere; }
+.biz-empty, .biz-note { color: var(--muted); font-size: 13px; line-height: 1.7; }
+.biz-note { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line); }
+footer { padding: 26px 40px 40px; border-top: 1px solid var(--line); background: var(--panel); color: var(--muted); font-size: 12px; line-height: 1.8; }
+.footer-note { margin-top: 9px; }
+.archive-panel h2 { margin: 20px 0 8px; font-size: 21px; }
+.archive-intro { margin: 0 0 8px; color: var(--muted); font-size: 13px; }
+.archive-list { list-style: none; padding: 0; margin: 0; }
+.archive-list li { padding: 20px 0; border-top: 1px solid var(--line); }
+.archive-list a { display: block; min-height: 44px; text-decoration: none; font-size: 16px; line-height: 1.65; }
+.archive-list .issue { display: block; margin-bottom: 3px; color: var(--news); font-weight: 700; font-variant-numeric: tabular-nums; }
+.edition-meta { display: block; margin-top: 5px; color: var(--muted); font-size: 12px; }
+.back { display: inline-block; margin: 20px 0 8px; color: var(--news); text-decoration: none; font-size: 14px; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 3px; }
+html { scroll-behavior: smooth; }
+@media (hover: hover) { .mast-links a:hover, .story-title:hover, .biz-title a:hover { color: var(--news); } }
+@media (max-width: 960px) { .mast, footer { padding-left: 22px; padding-right: 22px; } .mast-inner, .page, .footer-inner { width: min(100% - 32px, 1200px); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style></head><body>
+<header class="mast"><div class="mast-inner"><div class="mast-top"><nav class="mast-links" aria-label="栏目导航"><a href="../">效率导航</a><a href="#news">新闻</a><a href="#v2ex">V2EX</a><a href="#prompt">Prompt</a><a href="#skill">Skill</a><a href="#business">商业观察</a><a href="../archive/">历史</a></nav></div><h1>每日情报简报</h1><p class="subtitle">今日动态与可落地线索</p><p class="meta">2026年12月19日 星期六 · 共 26 条</p><p class="direction">筛掉政治造势，留下能理解、能尝试、能落地的信息。</p></div></header>
+<main class="page"><div class="layout"><section id="news" class="col-news"><div class="section-heading"><h2>新闻情报</h2><span class="head-right">26 条 · 按阅读价值排序<a class="quick-jump" href="#business">直达商业观察</a></span></div><section class="feed">
+      <article class="story" data-news-title="「百年前的今天」十天迭代：换了本地 PaddleOCR-VL 后识别字数翻了十倍，补齐了全报结构化检索，也把社会民生与老广告整理成了小红书" data-news-url="https://www.v2ex.com/t/1265751#reply3" data-news-source="V2EX·创造" data-news-time="12-18 17:00" data-news-summary="前段时间发过一次「百年前的今天」（ bainian.today ，上一帖 t/1263012 ），每天 00:00 翻开一百年前同月同日的《申报》《大公报》《益世报》《晨报》等民国老报纸。当时收到很多 V 友的建议：老报淡字看不清、想多看些社会民生和老广告而不只是军政大事、希望开放源码。">
+        <a class="story-title" href="https://www.v2ex.com/t/1265751#reply3" target="_blank" rel="noopener noreferrer">「百年前的今天」十天迭代：换了本地 PaddleOCR-VL 后识别字数翻了十倍，补齐了全报结构化检索，也把社会民生与老广告整理成了小红书</a>
+        <div class="story-meta">
+          <span class="topic">线下数字化</span>
+          <span class="lens">用户作品</span>
+          <span class="source">V2EX·创造</span>
+          <span class="published">12-18 17:00</span>
+          <span class="confidence signal">用户作品线索</span>
+        </div>
+        <p class="story-summary">前段时间发过一次「百年前的今天」（ bainian.today ，上一帖 t/1263012 ），每天 00:00 翻开一百年前同月同日的《申报》《大公报》《益世报》《晨报》等民国老报纸。当时收到很多 V 友的建议：老报淡字看不清、想多看些社会民生和老广告而不只是军政大事、希望开放源码。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="把个人卡片笔记通过官方 MCP + Agent Skill 接入 Claude Code / Codex：语义检索与「只写闪念」的安全设计" data-news-url="https://www.v2ex.com/t/1265783#reply1" data-news-source="V2EX·创造" data-news-time="12-18 18:06" data-news-summary="日常用 Claude Code、Claude Desktop、Codex 或 Antigravity 写方案、排 Bug 时，一个很真实的痛点是：AI 很聪明，但它不知道你过去几年自己踩过的坑、读过的书、做过的架构决策，每次都要手动翻笔记复制粘贴。我们给自己的本地优先 AI 卡片笔记 reminds 做了官方开源 MCP Server（ reminds-mcp ）和 Agent Skill（ reminds-skills ），分享一下接入方式和一个比较克制的安全边界设计，欢…">
+        <a class="story-title" href="https://www.v2ex.com/t/1265783#reply1" target="_blank" rel="noopener noreferrer">把个人卡片笔记通过官方 MCP + Agent Skill 接入 Claude Code / Codex：语义检索与「只写闪念」的安全设计</a>
+        <div class="story-meta">
+          <span class="topic">MCP与地图接口</span>
+          <span class="lens">案例复盘</span>
+          <span class="source">V2EX·创造</span>
+          <span class="published">12-18 18:06</span>
+          <span class="confidence signal">用户作品线索</span>
+        </div>
+        <p class="story-summary">日常用 Claude Code、Claude Desktop、Codex 或 Antigravity 写方案、排 Bug 时，一个很真实的痛点是：AI 很聪明，但它不知道你过去几年自己踩过的坑、读过的书、做过的架构决策，每次都要手动翻笔记复制粘贴。我们给自己的本地优先 AI 卡片笔记 reminds 做了官方开源 MCP Server（ reminds-mcp ）和 Agent Skill（ reminds-skills ），分享一下接入方式和一个比较克制的安全边界设计，欢…</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。保存失败条件和解决办法，遇到同类问题时可直接查。</span></p>
+      </article>
+      <article class="story" data-news-title="RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s" data-news-url="https://www.ithome.com/1/044/304.htm" data-news-source="IT之家" data-news-time="12-18 20:07" data-news-summary="IT之家 12 月 18 日消息，据 Wccftech 今日报道，加州大学伯克利分校（UC Berkeley）研究团队推出了一种开源 AI 推理系统 FreeToken。该系统能够在单张工作站 GPU 上运行拥有 7530 亿参数的 MoE 大模型 GLM-5.2，同时还能让仅配备 8GB 显存的 RTX 4060 运行 350 亿参数的 MoE 模型，生成速度达 39.3 Token/s。">
+        <a class="story-title" href="https://www.ithome.com/1/044/304.htm" target="_blank" rel="noopener noreferrer">RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">专家观点</span>
+          <span class="source">IT之家</span>
+          <span class="published">12-18 20:07</span>
+          <span class="confidence professional">科技资讯来源</span>
+        </div>
+        <p class="story-summary">IT之家 12 月 18 日消息，据 Wccftech 今日报道，加州大学伯克利分校（UC Berkeley）研究团队推出了一种开源 AI 推理系统 FreeToken。该系统能够在单张工作站 GPU 上运行拥有 7530 亿参数的 MoE 大模型 GLM-5.2，同时还能让仅配备 8GB 显存的 RTX 4060 运行 350 亿参数的 MoE 模型，生成速度达 39.3 Token/s。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。分开看结论、证据和预测，再和自己的实际使用对照。</span></p>
+      </article>
+      <article class="story" data-news-title="开源了一个无向量库、单文件 SQLite 的 AI Agent 长期记忆 MCP 引擎 HaroMemory（Rust / 支持 iCloud 多机同步）" data-news-url="https://www.v2ex.com/t/1265833#reply0" data-news-source="V2EX·创造" data-news-time="12-18 23:15" data-news-summary="受够了每次新开对话、换台电脑，Claude Code / Cursor / Codex 就彻底失忆，而且市面上常见的 Agent 记忆方案动不动就要起 Docker + 向量库 + Embedding 服务（甚至还要图数据库），对本地和端侧实在太重了。所以最近用纯 Rust 从零写了一个长期记忆引擎 HaroMemory （名字来自高达里人手一个的小球机器人 Haro），Apache-2.0 协议，刚刚正式开源： GitHub： https://github.com/har…">
+        <a class="story-title" href="https://www.v2ex.com/t/1265833#reply0" target="_blank" rel="noopener noreferrer">开源了一个无向量库、单文件 SQLite 的 AI Agent 长期记忆 MCP 引擎 HaroMemory（Rust / 支持 iCloud 多机同步）</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·创造</span>
+          <span class="published">12-18 23:15</span>
+          <span class="confidence signal">用户作品线索</span>
+        </div>
+        <p class="story-summary">受够了每次新开对话、换台电脑，Claude Code / Cursor / Codex 就彻底失忆，而且市面上常见的 Agent 记忆方案动不动就要起 Docker + 向量库 + Embedding 服务（甚至还要图数据库），对本地和端侧实在太重了。所以最近用纯 Rust 从零写了一个长期记忆引擎 HaroMemory （名字来自高达里人手一个的小球机器人 Haro），Apache-2.0 协议，刚刚正式开源： GitHub： https://github.com/har…</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="朋友圈年鉴 skills--把一年的朋友圈，变成一次年终回忆的展示" data-news-url="https://www.v2ex.com/t/1265817#reply0" data-news-source="V2EX·技术" data-news-time="12-18 21:11" data-news-summary="先贴仓库地址： https://github.com/rogerzhu/wx-pyq-yearbook-skills 把一年的微信朋友圈变成「年终回忆四件套」： 叙事式 Markdown 总结 · 一月一屏「回忆播放」HTML · 朋友圈可发长图 + 九宫格 · 回忆播放视频。一到年底，就能看到各大 App 扎堆给用户生成总结报告，我就想：朋友圈能不能也来一份年终总结？">
+        <a class="story-title" href="https://www.v2ex.com/t/1265817#reply0" target="_blank" rel="noopener noreferrer">朋友圈年鉴 skills--把一年的朋友圈，变成一次年终回忆的展示</a>
+        <div class="story-meta">
+          <span class="topic">Skill与插件</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-18 21:11</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">先贴仓库地址： https://github.com/rogerzhu/wx-pyq-yearbook-skills 把一年的微信朋友圈变成「年终回忆四件套」： 叙事式 Markdown 总结 · 一月一屏「回忆播放」HTML · 朋友圈可发长图 + 九宫格 · 回忆播放视频。一到年底，就能看到各大 App 扎堆给用户生成总结报告，我就想：朋友圈能不能也来一份年终总结？</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="【AI 智能运维平台】本周更新：AI 智能体支持通过自然语言管理监控策略" data-news-url="https://www.oschina.net/news/504394" data-news-source="开源中国" data-news-time="12-18 16:57" data-news-summary="Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点，为运维管理员提供日常运维中的必备工具。:hammer_and_wrench: 系统管理 • 企业微信等外部同步用户支持追加本地组织，后续同步时保留手动分配的组织 • 登录过期机制调整为空闲超时，避免持续操作期间因达到配置时...">
+        <a class="story-title" href="https://www.oschina.net/news/504394" target="_blank" rel="noopener noreferrer">【AI 智能运维平台】本周更新：AI 智能体支持通过自然语言管理监控策略</a>
+        <div class="story-meta">
+          <span class="topic">云服务器</span>
+          <span class="lens">工具发布</span>
+          <span class="source">开源中国</span>
+          <span class="published">12-18 16:57</span>
+          <span class="confidence professional">开源社区来源</span>
+        </div>
+        <p class="story-summary">Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点，为运维管理员提供日常运维中的必备工具。:hammer_and_wrench: 系统管理 • 企业微信等外部同步用户支持追加本地组织，后续同步时保留手动分配的组织 • 登录过期机制调整为空闲超时，避免持续操作期间因达到配置时...</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较部署难度、月度成本和数据位置，优先试最小可运行方案。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="agent 开发就跟最开始的提示词工程一样搞笑" data-news-url="https://www.v2ex.com/t/1265837#reply2" data-news-source="V2EX·技术" data-news-time="12-19 00:59" data-news-summary="RT,大模型发展这么快这种快餐职业真的能长久吗">
+        <a class="story-title" href="https://www.v2ex.com/t/1265837#reply2" target="_blank" rel="noopener noreferrer">agent 开发就跟最开始的提示词工程一样搞笑</a>
+        <div class="story-meta">
+          <span class="topic">提示词</span>
+          <span class="lens">用户讨论</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-19 00:59</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">RT,大模型发展这么快这种快餐职业真的能长久吗</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>保存可复用的提示结构，用同一输入做一次前后对比。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="支付宝回应短剧业务传闻：没有进军短剧行业的计划，“乐布丁”小程序去年就已存在" data-news-url="https://www.ithome.com/1/044/308.htm" data-news-source="IT之家" data-news-time="12-18 20:21" data-news-summary="IT之家 12 月 18 日消息，据读佳昨日报道， 支付宝 App 上线乐布丁短剧入口 ，主打免费看短剧。用户完成签到、看剧任务积攒布丁币，可兑换生活、出行、影音等各类权益。">
+        <a class="story-title" href="https://www.ithome.com/1/044/308.htm" target="_blank" rel="noopener noreferrer">支付宝回应短剧业务传闻：没有进军短剧行业的计划，“乐布丁”小程序去年就已存在</a>
+        <div class="story-meta">
+          <span class="topic">网页小游戏</span>
+          <span class="lens">工具发布</span>
+          <span class="source">IT之家</span>
+          <span class="published">12-18 20:21</span>
+          <span class="confidence professional">科技资讯来源</span>
+        </div>
+        <p class="story-summary">IT之家 12 月 18 日消息，据读佳昨日报道， 支付宝 App 上线乐布丁短剧入口 ，主打免费看短剧。用户完成签到、看剧任务积攒布丁币，可兑换生活、出行、影音等各类权益。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>可拆出一个界面、交互或游戏机制。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="磁鞘高速流驱动磁场重联的全粒子模拟研究获进展" data-news-url="http://paper.sciencenet.cn/htmlpaper/2026/12/20261214232834905159098.shtm?id=159098" data-news-source="科学网·数理科学" data-news-time="12-15 07:28" data-news-summary="近日，中国科学院国家空间科学中心联合中国科学技术大学等采用全粒子模拟方法，研究了平行激波下游高速流的形成及其驱动磁场重联的多尺度过程。无碰撞激波、磁重联和等离子体湍动...">
+        <a class="story-title" href="http://paper.sciencenet.cn/htmlpaper/2026/12/20261214232834905159098.shtm?id=159098" target="_blank" rel="noopener noreferrer">磁鞘高速流驱动磁场重联的全粒子模拟研究获进展</a>
+        <div class="story-meta">
+          <span class="topic">数学物理</span>
+          <span class="lens">概念科普</span>
+          <span class="source">科学网·数理科学</span>
+          <span class="published">12-15 07:28</span>
+          <span class="confidence professional">学术专业来源</span>
+        </div>
+        <p class="story-summary">近日，中国科学院国家空间科学中心联合中国科学技术大学等采用全粒子模拟方法，研究了平行激波下游高速流的形成及其驱动磁场重联的多尺度过程。无碰撞激波、磁重联和等离子体湍动...</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】" data-news-url="https://www.appinn.com/dearmob-iphone-manager-26/" data-news-source="小众软件" data-news-time="12-18 18:53" data-news-summary="先说一个很多人都经历过的场景：iPhone手机弹出”存储空间不足”，你打开设置一看，照片和视频占了大头。想清理，舍不得删；">
+        <a class="story-title" href="https://www.appinn.com/dearmob-iphone-manager-26/" target="_blank" rel="noopener noreferrer">圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】</a>
+        <div class="story-meta">
+          <span class="topic">数据空间</span>
+          <span class="lens">使用体验</span>
+          <span class="source">小众软件</span>
+          <span class="published">12-18 18:53</span>
+          <span class="confidence professional">工具体验来源</span>
+        </div>
+        <p class="story-summary">先说一个很多人都经历过的场景：iPhone手机弹出”存储空间不足”，你打开设置一看，照片和视频占了大头。想清理，舍不得删；</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="继 OpenAI 之后，Google 也押注决策型 AI 模型" data-news-url="https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&amp;utm_medium=article" data-news-source="InfoQ 中文" data-news-time="12-17 21:00" data-news-summary="继 OpenAI 之后，Google 也押注决策型 AI 模型">
+        <a class="story-title" href="https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">继 OpenAI 之后，Google 也押注决策型 AI 模型</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">技术实践</span>
+          <span class="source">InfoQ 中文</span>
+          <span class="published">12-17 21:00</span>
+          <span class="confidence professional">开发专业来源</span>
+        </div>
+        <p class="story-summary">继 OpenAI 之后，Google 也押注决策型 AI 模型</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="deepseek 豆包 kimi 千问多久能追上 gpt6.3？" data-news-url="https://www.v2ex.com/t/1265579#reply36" data-news-source="V2EX·技术" data-news-time="12-18 01:34" data-news-summary="gpt6.3 这么火，deepseek 豆包 kimi 千问多久能追上?">
+        <a class="story-title" href="https://www.v2ex.com/t/1265579#reply36" target="_blank" rel="noopener noreferrer">deepseek 豆包 kimi 千问多久能追上 gpt6.3？</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">用户讨论</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-18 01:34</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">gpt6.3 这么火，deepseek 豆包 kimi 千问多久能追上?</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展" data-news-url="https://www.oschina.net/news/504390" data-news-source="开源中国" data-news-time="12-18 15:42" data-news-summary="uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 30+ 种协议与 50+ 种数据库，安装包仅 20MB；">
+        <a class="story-title" href="https://www.oschina.net/news/504390" target="_blank" rel="noopener noreferrer">开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展</a>
+        <div class="story-meta">
+          <span class="topic">编程工具</span>
+          <span class="lens">工具发布</span>
+          <span class="source">开源中国</span>
+          <span class="published">12-18 15:42</span>
+          <span class="confidence professional">开源社区来源</span>
+        </div>
+        <p class="story-summary">uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 30+ 种协议与 50+ 种数据库，安装包仅 20MB；</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍" data-news-url="https://www.ithome.com/1/044/345.htm" data-news-source="IT之家" data-news-time="12-19 00:46" data-news-summary="IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 Tokens 7.5 美元 （现汇率约合 50.3 元人民币） Gemini Helium 拥有 100 万 Tokens 的上下文窗口。">
+        <a class="story-title" href="https://www.ithome.com/1/044/345.htm" target="_blank" rel="noopener noreferrer">谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">工具发布</span>
+          <span class="source">IT之家</span>
+          <span class="published">12-19 00:46</span>
+          <span class="confidence professional">科技资讯来源</span>
+        </div>
+        <p class="story-summary">IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 Tokens 7.5 美元 （现汇率约合 50.3 元人民币） Gemini Helium 拥有 100 万 Tokens 的上下文窗口。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说" data-news-url="https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article" data-news-source="InfoQ 中文" data-news-time="12-18 07:39" data-news-summary="谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说">
+        <a class="story-title" href="https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">教程方法</span>
+          <span class="source">InfoQ 中文</span>
+          <span class="published">12-18 07:39</span>
+          <span class="confidence professional">开发专业来源</span>
+        </div>
+        <p class="story-summary">谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法" data-news-url="https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&amp;utm_medium=article" data-news-source="InfoQ 中文" data-news-time="12-18 04:23" data-news-summary="从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法">
+        <a class="story-title" href="https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">技术实践</span>
+          <span class="source">InfoQ 中文</span>
+          <span class="published">12-18 04:23</span>
+          <span class="confidence professional">开发专业来源</span>
+        </div>
+        <p class="story-summary">从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="火山引擎亮出Managed Agents！一个API搞定Agent托管" data-news-url="https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081103&amp;idx=1&amp;sn=e8fb054b654d0b4080d73bd880194be8" data-news-source="机器之心" data-news-time="12-16 21:43" data-news-summary="大模型时代的云生意，在Agent身上再做一遍。">
+        <a class="story-title" href="https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081103&amp;idx=1&amp;sn=e8fb054b654d0b4080d73bd880194be8" target="_blank" rel="noopener noreferrer">火山引擎亮出Managed Agents！一个API搞定Agent托管</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">工具发布</span>
+          <span class="source">机器之心</span>
+          <span class="published">12-16 21:43</span>
+          <span class="confidence professional">AI 专业来源</span>
+        </div>
+        <p class="story-summary">大模型时代的云生意，在Agent身上再做一遍。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型" data-news-url="https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&amp;utm_medium=article" data-news-source="InfoQ 中文" data-news-time="12-18 19:00" data-news-summary="Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型">
+        <a class="story-title" href="https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型</a>
+        <div class="story-meta">
+          <span class="topic">云服务器</span>
+          <span class="lens">工具发布</span>
+          <span class="source">InfoQ 中文</span>
+          <span class="published">12-18 19:00</span>
+          <span class="confidence professional">开发专业来源</span>
+        </div>
+        <p class="story-summary">Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较部署难度、月度成本和数据位置，优先试最小可运行方案。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%" data-news-url="https://www.ithome.com/1/044/343.htm" data-news-source="IT之家" data-news-time="12-19 00:01" data-news-summary="IT之家 12 月 19 日消息，华为开发者官网昨日更新了存量设备 API 版本使用数量参考（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）。截至 2026 年 12 月 16 日，HarmonyOS 设备各 API 版本使用量占比如下： HarmonyOS 版本 API 版本 设备量占比 7.0.0 包含 26.0.0 及 26.0.1 90.19% 6.1.0 6.1.1(24) 5.61% 6.1.0 6.1.0(23) 2.…">
+        <a class="story-title" href="https://www.ithome.com/1/044/343.htm" target="_blank" rel="noopener noreferrer">华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%</a>
+        <div class="story-meta">
+          <span class="topic">编程工具</span>
+          <span class="lens">工具发布</span>
+          <span class="source">IT之家</span>
+          <span class="published">12-19 00:01</span>
+          <span class="confidence professional">科技资讯来源</span>
+        </div>
+        <p class="story-summary">IT之家 12 月 19 日消息，华为开发者官网昨日更新了存量设备 API 版本使用数量参考（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）。截至 2026 年 12 月 16 日，HarmonyOS 设备各 API 版本使用量占比如下： HarmonyOS 版本 API 版本 设备量占比 7.0.0 包含 26.0.0 及 26.0.1 90.19% 6.1.0 6.1.1(24) 5.61% 6.1.0 6.1.0(23) 2.…</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="对话陈安妮：搞破产了都要做仿生Agent" data-news-url="https://www.qbitai.com/2026/12/517876.html" data-news-source="量子位" data-news-time="12-18 17:38" data-news-summary="Livo要做仿生大脑。">
+        <a class="story-title" href="https://www.qbitai.com/2026/12/517876.html" target="_blank" rel="noopener noreferrer">对话陈安妮：搞破产了都要做仿生Agent</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">专业报道</span>
+          <span class="source">量子位</span>
+          <span class="published">12-18 17:38</span>
+          <span class="confidence professional">AI 专业来源</span>
+        </div>
+        <p class="story-summary">Livo要做仿生大脑。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="与豆包对话——从MM实验仪器与实验结果推导运动及运动垂直方向的收缩系数" data-news-url="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=403556&amp;do=blog&amp;id=1565669" data-news-source="科学网·科普" data-news-time="12-18 19:43" data-news-summary="与豆包对话——从MM实验仪器与实验结果推导运动及运动垂直方向的收缩系数">
+        <a class="story-title" href="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=403556&amp;do=blog&amp;id=1565669" target="_blank" rel="noopener noreferrer">与豆包对话——从MM实验仪器与实验结果推导运动及运动垂直方向的收缩系数</a>
+        <div class="story-meta">
+          <span class="topic">数学物理</span>
+          <span class="lens">概念科普</span>
+          <span class="source">科学网·科普</span>
+          <span class="published">12-18 19:43</span>
+          <span class="confidence verified">科学科普来源</span>
+        </div>
+        <p class="story-summary">与豆包对话——从MM实验仪器与实验结果推导运动及运动垂直方向的收缩系数</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="Jync v2.7.5 · IoTDB 接入、ETL 工作流与 CDC 加固" data-news-url="https://www.oschina.net/news/504379" data-news-source="开源中国" data-news-time="12-18 09:26" data-news-summary="Jync v2.7.5 · IoTDB 接入、ETL 工作流与 CDC 加固 本版概要 本版新增 IoTDB 源库与 ETL 目标、ETL 工作流 API 节点，并加固 MySQL / PG / 金仓 / 达梦 CDC。新增 Apache IoTDB 源与 ETL 目标：支持 2.0 表模型作为实时同步源、ETL 源和仅 APPEND 的 ETL 目标，目标表须预先创建。">
+        <a class="story-title" href="https://www.oschina.net/news/504379" target="_blank" rel="noopener noreferrer">Jync v2.7.5 · IoTDB 接入、ETL 工作流与 CDC 加固</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">教程方法</span>
+          <span class="source">开源中国</span>
+          <span class="published">12-18 09:26</span>
+          <span class="confidence professional">开源社区来源</span>
+        </div>
+        <p class="story-summary">Jync v2.7.5 · IoTDB 接入、ETL 工作流与 CDC 加固 本版概要 本版新增 IoTDB 源库与 ETL 目标、ETL 工作流 API 节点，并加固 MySQL / PG / 金仓 / 达梦 CDC。新增 Apache IoTDB 源与 ETL 目标：支持 2.0 表模型作为实时同步源、ETL 源和仅 APPEND 的 ETL 目标，目标表须预先创建。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="从切木棍说起： 原子和分子怎样&quot;搭&quot;出了化学" data-news-url="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=272017&amp;do=blog&amp;id=1565501" data-news-source="科学网·科普" data-news-time="12-17 19:00" data-news-summary="从切木棍说起： 原子和分子怎样&quot;搭&quot;出了化学">
+        <a class="story-title" href="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=272017&amp;do=blog&amp;id=1565501" target="_blank" rel="noopener noreferrer">从切木棍说起： 原子和分子怎样&quot;搭&quot;出了化学</a>
+        <div class="story-meta">
+          <span class="topic">数学物理</span>
+          <span class="lens">概念科普</span>
+          <span class="source">科学网·科普</span>
+          <span class="published">12-17 19:00</span>
+          <span class="confidence verified">科学科普来源</span>
+        </div>
+        <p class="story-summary">从切木棍说起： 原子和分子怎样&quot;搭&quot;出了化学</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="Go 1.28 构建速度将提升 20%" data-news-url="https://www.oschina.net/news/504386/golang-1-28-release-notes" data-news-source="开源中国" data-news-time="12-18 12:10" data-news-summary="Go 1.28 近日公开了发布说明，里面出现了一句在以往版本中不会出现的话：make Go faster, leaner, safer, and easier to use for humans and agents alike。最后那个词是 agents，一个语言编译器团队在发布公告里把 agent 列为用户之一，谷歌对 AI 可真是其心灼灼啊。">
+        <a class="story-title" href="https://www.oschina.net/news/504386/golang-1-28-release-notes" target="_blank" rel="noopener noreferrer">Go 1.28 构建速度将提升 20%</a>
+        <div class="story-meta">
+          <span class="topic">编程工具</span>
+          <span class="lens">教程方法</span>
+          <span class="source">开源中国</span>
+          <span class="published">12-18 12:10</span>
+          <span class="confidence professional">开源社区来源</span>
+        </div>
+        <p class="story-summary">Go 1.28 近日公开了发布说明，里面出现了一句在以往版本中不会出现的话：make Go faster, leaner, safer, and easier to use for humans and agents alike。最后那个词是 agents，一个语言编译器团队在发布公告里把 agent 列为用户之一，谷歌对 AI 可真是其心灼灼啊。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>抽出最小可复现步骤，亲手做一遍，再记录卡点。</span></p>
+      </article>
+      <article class="story" data-news-title="Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星" data-news-url="https://www.appinn.com/immich/" data-news-source="小众软件" data-news-time="12-18 23:25" data-news-summary="2026年12月18日，就在刚刚，开源、自托管照片管理工具 Immich 迎来了 4.0 大版本更新。距离 3.0 发布刚刚过去5个月。">
+        <a class="story-title" href="https://www.appinn.com/immich/" target="_blank" rel="noopener noreferrer">Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星</a>
+        <div class="story-meta">
+          <span class="topic">编程工具</span>
+          <span class="lens">工具发布</span>
+          <span class="source">小众软件</span>
+          <span class="published">12-18 23:25</span>
+          <span class="confidence professional">工具体验来源</span>
+        </div>
+        <p class="story-summary">2026年12月18日，就在刚刚，开源、自托管照片管理工具 Immich 迎来了 4.0 大版本更新。距离 3.0 发布刚刚过去5个月。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="科学、技术和工程的关系" data-news-url="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=39013&amp;do=blog&amp;id=1565485" data-news-source="科学网·科普" data-news-time="12-17 17:50" data-news-summary="科学、技术和工程的关系">
+        <a class="story-title" href="http://blog.sciencenet.cn/home.php?mod=space&amp;uid=39013&amp;do=blog&amp;id=1565485" target="_blank" rel="noopener noreferrer">科学、技术和工程的关系</a>
+        <div class="story-meta">
+          <span class="topic">数据空间</span>
+          <span class="lens">概念科普</span>
+          <span class="source">科学网·科普</span>
+          <span class="published">12-17 17:50</span>
+          <span class="confidence verified">科学科普来源</span>
+        </div>
+        <p class="story-summary">科学、技术和工程的关系</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article></section><p class="archive-link"><a href="../archive/">查看往期简报</a></p></section><section id="v2ex" class="method-section"><div class="section-heading"><h2>V2EX 方法发现</h2><span>6 条 · 用户讨论与作品</span></div><section class="feed">
+      <article class="story" data-news-title="「百年前的今天」十天迭代：换了本地 PaddleOCR-VL 后识别字数翻了十倍，补齐了全报结构化检索，也把社会民生与老广告整理成了小红书" data-news-url="https://www.v2ex.com/t/1265751#reply3" data-news-source="V2EX·创造" data-news-time="12-18 17:00" data-news-summary="前段时间发过一次「百年前的今天」（ bainian.today ，上一帖 t/1263012 ），每天 00:00 翻开一百年前同月同日的《申报》《大公报》《益世报》《晨报》等民国老报纸。当时收到很多 V 友的建议：老报淡字看不清、想多看些社会民生和老广告而不只是军政大事、希望开放源码。">
+        <a class="story-title" href="https://www.v2ex.com/t/1265751#reply3" target="_blank" rel="noopener noreferrer">「百年前的今天」十天迭代：换了本地 PaddleOCR-VL 后识别字数翻了十倍，补齐了全报结构化检索，也把社会民生与老广告整理成了小红书</a>
+        <div class="story-meta">
+          <span class="topic">线下数字化</span>
+          <span class="lens">用户作品</span>
+          <span class="source">V2EX·创造</span>
+          <span class="published">12-18 17:00</span>
+          <span class="confidence signal">用户作品线索</span>
+        </div>
+        <p class="story-summary">前段时间发过一次「百年前的今天」（ bainian.today ，上一帖 t/1263012 ），每天 00:00 翻开一百年前同月同日的《申报》《大公报》《益世报》《晨报》等民国老报纸。当时收到很多 V 友的建议：老报淡字看不清、想多看些社会民生和老广告而不只是军政大事、希望开放源码。</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="把个人卡片笔记通过官方 MCP + Agent Skill 接入 Claude Code / Codex：语义检索与「只写闪念」的安全设计" data-news-url="https://www.v2ex.com/t/1265783#reply1" data-news-source="V2EX·创造" data-news-time="12-18 18:06" data-news-summary="日常用 Claude Code、Claude Desktop、Codex 或 Antigravity 写方案、排 Bug 时，一个很真实的痛点是：AI 很聪明，但它不知道你过去几年自己踩过的坑、读过的书、做过的架构决策，每次都要手动翻笔记复制粘贴。我们给自己的本地优先 AI 卡片笔记 reminds 做了官方开源 MCP Server（ reminds-mcp ）和 Agent Skill（ reminds-skills ），分享一下接入方式和一个比较克制的安全边界设计，欢…">
+        <a class="story-title" href="https://www.v2ex.com/t/1265783#reply1" target="_blank" rel="noopener noreferrer">把个人卡片笔记通过官方 MCP + Agent Skill 接入 Claude Code / Codex：语义检索与「只写闪念」的安全设计</a>
+        <div class="story-meta">
+          <span class="topic">MCP与地图接口</span>
+          <span class="lens">案例复盘</span>
+          <span class="source">V2EX·创造</span>
+          <span class="published">12-18 18:06</span>
+          <span class="confidence signal">用户作品线索</span>
+        </div>
+        <p class="story-summary">日常用 Claude Code、Claude Desktop、Codex 或 Antigravity 写方案、排 Bug 时，一个很真实的痛点是：AI 很聪明，但它不知道你过去几年自己踩过的坑、读过的书、做过的架构决策，每次都要手动翻笔记复制粘贴。我们给自己的本地优先 AI 卡片笔记 reminds 做了官方开源 MCP Server（ reminds-mcp ）和 Agent Skill（ reminds-skills ），分享一下接入方式和一个比较克制的安全边界设计，欢…</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。保存失败条件和解决办法，遇到同类问题时可直接查。</span></p>
+      </article>
+      <article class="story" data-news-title="开源了一个无向量库、单文件 SQLite 的 AI Agent 长期记忆 MCP 引擎 HaroMemory（Rust / 支持 iCloud 多机同步）" data-news-url="https://www.v2ex.com/t/1265833#reply0" data-news-source="V2EX·创造" data-news-time="12-18 23:15" data-news-summary="受够了每次新开对话、换台电脑，Claude Code / Cursor / Codex 就彻底失忆，而且市面上常见的 Agent 记忆方案动不动就要起 Docker + 向量库 + Embedding 服务（甚至还要图数据库），对本地和端侧实在太重了。所以最近用纯 Rust 从零写了一个长期记忆引擎 HaroMemory （名字来自高达里人手一个的小球机器人 Haro），Apache-2.0 协议，刚刚正式开源： GitHub： https://github.com/har…">
+        <a class="story-title" href="https://www.v2ex.com/t/1265833#reply0" target="_blank" rel="noopener noreferrer">开源了一个无向量库、单文件 SQLite 的 AI Agent 长期记忆 MCP 引擎 HaroMemory（Rust / 支持 iCloud 多机同步）</a>
+        <div class="story-meta">
+          <span class="topic">Agent</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·创造</span>
+          <span class="published">12-18 23:15</span>
+          <span class="confidence signal">用户作品线索</span>
+        </div>
+        <p class="story-summary">受够了每次新开对话、换台电脑，Claude Code / Cursor / Codex 就彻底失忆，而且市面上常见的 Agent 记忆方案动不动就要起 Docker + 向量库 + Embedding 服务（甚至还要图数据库），对本地和端侧实在太重了。所以最近用纯 Rust 从零写了一个长期记忆引擎 HaroMemory （名字来自高达里人手一个的小球机器人 Haro），Apache-2.0 协议，刚刚正式开源： GitHub： https://github.com/har…</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="朋友圈年鉴 skills--把一年的朋友圈，变成一次年终回忆的展示" data-news-url="https://www.v2ex.com/t/1265817#reply0" data-news-source="V2EX·技术" data-news-time="12-18 21:11" data-news-summary="先贴仓库地址： https://github.com/rogerzhu/wx-pyq-yearbook-skills 把一年的微信朋友圈变成「年终回忆四件套」： 叙事式 Markdown 总结 · 一月一屏「回忆播放」HTML · 朋友圈可发长图 + 九宫格 · 回忆播放视频。一到年底，就能看到各大 App 扎堆给用户生成总结报告，我就想：朋友圈能不能也来一份年终总结？">
+        <a class="story-title" href="https://www.v2ex.com/t/1265817#reply0" target="_blank" rel="noopener noreferrer">朋友圈年鉴 skills--把一年的朋友圈，变成一次年终回忆的展示</a>
+        <div class="story-meta">
+          <span class="topic">Skill与插件</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-18 21:11</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">先贴仓库地址： https://github.com/rogerzhu/wx-pyq-yearbook-skills 把一年的微信朋友圈变成「年终回忆四件套」： 叙事式 Markdown 总结 · 一月一屏「回忆播放」HTML · 朋友圈可发长图 + 九宫格 · 回忆播放视频。一到年底，就能看到各大 App 扎堆给用户生成总结报告，我就想：朋友圈能不能也来一份年终总结？</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article>
+      <article class="story" data-news-title="agent 开发就跟最开始的提示词工程一样搞笑" data-news-url="https://www.v2ex.com/t/1265837#reply2" data-news-source="V2EX·技术" data-news-time="12-19 00:59" data-news-summary="RT,大模型发展这么快这种快餐职业真的能长久吗">
+        <a class="story-title" href="https://www.v2ex.com/t/1265837#reply2" target="_blank" rel="noopener noreferrer">agent 开发就跟最开始的提示词工程一样搞笑</a>
+        <div class="story-meta">
+          <span class="topic">提示词</span>
+          <span class="lens">用户讨论</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-19 00:59</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">RT,大模型发展这么快这种快餐职业真的能长久吗</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>保存可复用的提示结构，用同一输入做一次前后对比。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article>
+      <article class="story" data-news-title="deepseek 豆包 kimi 千问多久能追上 gpt6.3？" data-news-url="https://www.v2ex.com/t/1265579#reply36" data-news-source="V2EX·技术" data-news-time="12-18 01:34" data-news-summary="gpt6.3 这么火，deepseek 豆包 kimi 千问多久能追上?">
+        <a class="story-title" href="https://www.v2ex.com/t/1265579#reply36" target="_blank" rel="noopener noreferrer">deepseek 豆包 kimi 千问多久能追上 gpt6.3？</a>
+        <div class="story-meta">
+          <span class="topic">AI模型</span>
+          <span class="lens">用户讨论</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-18 01:34</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">gpt6.3 这么火，deepseek 豆包 kimi 千问多久能追上?</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article></section></section><section id="prompt" class="method-section"><div class="section-heading"><h2>Prompt 推荐</h2><span>1 条 · 可复用提示方法</span></div><section class="feed">
+      <article class="story" data-news-title="agent 开发就跟最开始的提示词工程一样搞笑" data-news-url="https://www.v2ex.com/t/1265837#reply2" data-news-source="V2EX·技术" data-news-time="12-19 00:59" data-news-summary="RT,大模型发展这么快这种快餐职业真的能长久吗">
+        <a class="story-title" href="https://www.v2ex.com/t/1265837#reply2" target="_blank" rel="noopener noreferrer">agent 开发就跟最开始的提示词工程一样搞笑</a>
+        <div class="story-meta">
+          <span class="topic">提示词</span>
+          <span class="lens">用户讨论</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-19 00:59</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">RT,大模型发展这么快这种快餐职业真的能长久吗</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>保存可复用的提示结构，用同一输入做一次前后对比。先弄清核心概念和适用边界，再找一个小例子验证。</span></p>
+      </article></section></section><section id="skill" class="method-section"><div class="section-heading"><h2>Skill 推荐</h2><span>1 条 · 工具与插件能力</span></div><section class="feed">
+      <article class="story" data-news-title="朋友圈年鉴 skills--把一年的朋友圈，变成一次年终回忆的展示" data-news-url="https://www.v2ex.com/t/1265817#reply0" data-news-source="V2EX·技术" data-news-time="12-18 21:11" data-news-summary="先贴仓库地址： https://github.com/rogerzhu/wx-pyq-yearbook-skills 把一年的微信朋友圈变成「年终回忆四件套」： 叙事式 Markdown 总结 · 一月一屏「回忆播放」HTML · 朋友圈可发长图 + 九宫格 · 回忆播放视频。一到年底，就能看到各大 App 扎堆给用户生成总结报告，我就想：朋友圈能不能也来一份年终总结？">
+        <a class="story-title" href="https://www.v2ex.com/t/1265817#reply0" target="_blank" rel="noopener noreferrer">朋友圈年鉴 skills--把一年的朋友圈，变成一次年终回忆的展示</a>
+        <div class="story-meta">
+          <span class="topic">Skill与插件</span>
+          <span class="lens">工具发布</span>
+          <span class="source">V2EX·技术</span>
+          <span class="published">12-18 21:11</span>
+          <span class="confidence signal">用户讨论线索</span>
+        </div>
+        <p class="story-summary">先贴仓库地址： https://github.com/rogerzhu/wx-pyq-yearbook-skills 把一年的微信朋友圈变成「年终回忆四件套」： 叙事式 Markdown 总结 · 一月一屏「回忆播放」HTML · 朋友圈可发长图 + 九宫格 · 回忆播放视频。一到年底，就能看到各大 App 扎堆给用户生成总结报告，我就想：朋友圈能不能也来一份年终总结？</p>
+        <p class="story-why"><strong>可以怎么用</strong><span>确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。</span></p>
+      </article></section></section><section id="business" class="col-business"><div class="section-heading"><h2>商业建设观察</h2><span>空间智能与地图能力 · 可落地线索</span></div>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.29421v1" target="_blank" rel="noopener noreferrer">Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-17<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.29009v1" target="_blank" rel="noopener noreferrer">Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-17<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.28965v1" target="_blank" rel="noopener noreferrer">Faster, lighter, better: compressed earth observation foundation models</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-17<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.28897v1" target="_blank" rel="noopener noreferrer">UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-17<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.28734v1" target="_blank" rel="noopener noreferrer">Street to Earth: Image Geo-localization with Earth Embedding Fields</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-17<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.28343v1" target="_blank" rel="noopener noreferrer">Unsupervised Representation Learning for Precipitation-Driven Insurance Risk</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-17<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.28181v1" target="_blank" rel="noopener noreferrer">Graft: Scaling Gaussian Splatting Training through Gradient Factorization</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-17<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.27792v1" target="_blank" rel="noopener noreferrer">TerriFi: Territory Fields of the Earth</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-17<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.27441v1" target="_blank" rel="noopener noreferrer">Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmiss</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-16<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.27421v1" target="_blank" rel="noopener noreferrer">Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-16<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.27420v1" target="_blank" rel="noopener noreferrer">VLM-Guided Cross-Encoders for Scalable Search Relevance</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-16<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="http://arxiv.org/abs/2612.27330v1" target="_blank" rel="noopener noreferrer">SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents</a></h3>
+        <p class="biz-meta">arXiv（论文） · 2026-12-16<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://modelcontextprotocol.io/specification/2026-07-28/changelog" target="_blank" rel="noopener noreferrer">MCP 规范更新：Documentation Index</a></h3>
+        <p class="biz-meta">Model Context Protocol 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">MCP 官方规范 changelog，协议级变更对所有 MCP 服务端实现有影响。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://modelcontextprotocol.io/specification/2026-07-28/changelog" target="_blank" rel="noopener noreferrer">MCP 规范更新：&lt;button type=&quot;button&quot; aria-describedby=&quot;_R_3eehld74t9H1_&quot;&gt;&lt;svg aria-hidden=&quot;true</a></h3>
+        <p class="biz-meta">Model Context Protocol 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">MCP 官方规范 changelog，协议级变更对所有 MCP 服务端实现有影响。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://postgis.net/documentation/" target="_blank" rel="noopener noreferrer">PostGIS：Documentation</a></h3>
+        <p class="biz-meta">PostGIS 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">PostGIS 版本与功能更新，空间数据库底座跟踪。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://postgis.net/documentation/getting_started/" target="_blank" rel="noopener noreferrer">PostGIS：Getting Started</a></h3>
+        <p class="biz-meta">PostGIS 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">PostGIS 版本与功能更新，空间数据库底座跟踪。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://postgis.net/documentation/manual/" target="_blank" rel="noopener noreferrer">PostGIS：Official Manual</a></h3>
+        <p class="biz-meta">PostGIS 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">PostGIS 版本与功能更新，空间数据库底座跟踪。</p>
+      </article>
+      <article class="biz">
+        <h3 class="biz-title"><a href="https://postgis.net/documentation/tips/" target="_blank" rel="noopener noreferrer">PostGIS：Tips &amp; Tricks</a></h3>
+        <p class="biz-meta">PostGIS 官方<span class="biz-status pending">待核实</span></p>
+        <p class="biz-summary">PostGIS 版本与功能更新，空间数据库底座跟踪。</p>
+      </article><p class="biz-note">本栏为人工整理的商业线索：只收录官方文档、产品更新、开源项目或可核实的报道，每条标注来源。</p></section></div></main>
+<footer><div class="footer-inner">兴趣发现：个人兴趣热榜筛选<br>专业来源：量子位、机器之心、InfoQ 中文、开源中国、少数派、小众软件、IT之家、Solidot、科学网·数理科学、科学网·科普、前端技术精选、阮一峰的网络日志、V2EX·技术、V2EX·创造<div class="footer-note">不使用 AI 大模型生成摘要。用户评价只作为体验线索；政治外交与泛国际冲突默认排除。商业建设观察为人工整理的商业线索，来源可追溯。</div></div></footer></body></html>
