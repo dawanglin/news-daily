@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20 02:00:34 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 4,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 4,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 15,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 17,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 2,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 4,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 0,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 0,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "zblogMCP服务管家发布，让 AI 读懂你的网站",
+      "link": "https://www.oschina.net/news/504404",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "MCP与地图接口",
+      "lens": "工具发布",
+      "published": "12-19 21:07",
+      "ts": 1797685650,
+      "summary": "MCP（Model Context Protocol）让 AI 客户端可以连接外部系统。开发者 @玄火 基于这一协议做了 zblogMCP服务管家：装上它，支持 MCP 的 AI 客户端就能在 ApiKey 授权范围内读写博客的文章、分类、标签、媒体和评论。",
+      "why": "关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 292.37,
+      "relevance": 42
+    },
+    {
+      "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
+      "link": "https://www.ithome.com/1/044/589.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "案例复盘",
+      "published": "12-19 19:01",
+      "ts": 1797678060,
+      "summary": "IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。OpenAI 的 GPT-6.3 Astra 在该测试中以 73596 美元的平均企业估值位居榜首，相当于第二名 Claude Fable 5.2 的 5.7 倍。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 237.67,
+      "relevance": 34
+    },
+    {
+      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "link": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "技术实践",
+      "published": "12-19 23:54",
+      "ts": 1797695685,
+      "summary": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 160.3,
+      "relevance": 15
+    },
+    {
+      "title": "开源一个设计 Skills 精选仓库：LinklyAI/awesome-ai-design-skills",
+      "link": "https://www.v2ex.com/t/1265498#reply6",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-17 16:35",
+      "ts": 1797496536,
+      "summary": "你有没有苦恼自己的作品长得不好看？最近一直在研究怎么优化我自己的设计 Skills，尤其是视频制作、logo、插画设计，于是想看看市面上最流行的设计类 Skills，方便参考和学习。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 170,
+      "relevance": 22
+    },
+    {
+      "title": "【AI 智能运维平台】本周更新：AI 智能体支持通过自然语言管理监控策略",
+      "link": "https://www.oschina.net/news/504394",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "工具发布",
+      "published": "12-18 16:57",
+      "ts": 1797584238,
+      "summary": "Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点，为运维管理员提供日常运维中的必备工具。:hammer_and_wrench: 系统管理 • 企业微信等外部同步用户支持追加本地组织，后续同步时保留手动分配的组织 • 登录过期机制调整为空闲超时，避免持续操作期间因达到配置时...",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 156,
+      "relevance": 16
+    },
+    {
+      "title": "agent 开发就跟最开始的提示词工程一样搞笑",
+      "link": "https://www.v2ex.com/t/1265837#reply15",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "提示词",
+      "lens": "用户讨论",
+      "published": "12-19 00:59",
+      "ts": 1797613198,
+      "summary": "RT,大模型发展这么快这种快餐职业真的能长久吗",
+      "why": "保存可复用的提示结构，用同一输入做一次前后对比。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 123,
+      "relevance": 13
+    },
+    {
+      "title": "做了个英文小游戏攻略站：把原版游戏嵌进来，配了 1–10 关的摆法和剪法",
+      "link": "https://www.v2ex.com/t/1265954#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "专家观点",
+      "published": "12-19 19:48",
+      "ts": 1797680938,
+      "summary": "最近有个网页小游戏 block puzzle torture 突然火起来，韩国的作者 Hyeomgyu Arcade 做的，玩法是把固定形状的方块拖进木托盘铺满，剩下的扔进垃圾桶，后面关卡给几把剪刀，只能剪有限次数，方块不能旋转。找了一圈发现解法都在 YouTube 视频里，没有一个能一行看完的图文，就自己做了个站：把原版游戏嵌进来（标明作者、写明是粉丝页、不是官方），配了 1–10 关每一关的摆法顺序和剪法图，另外自己设计了一个每日题的玩法。",
+      "why": "可拆出一个界面、交互或游戏机制。分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 115.94,
+      "relevance": 10
+    },
+    {
+      "title": "磁鞘高速流驱动磁场重联的全粒子模拟研究获进展",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/20261214232834905159098.shtm?id=159098",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-15 07:28",
+      "ts": 1797290880,
+      "summary": "近日，中国科学院国家空间科学中心联合中国科学技术大学等采用全粒子模拟方法，研究了平行激波下游高速流的形成及其驱动磁场重联的多尺度过程。无碰撞激波、磁重联和等离子体湍动...",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 140,
+      "relevance": 12
+    },
+    {
+      "title": "我国长六改火箭成功发射遥感五十号 05 星：500 公里太阳同步轨道，运载能力不低于 6.5 吨",
+      "link": "https://www.ithome.com/1/044/541.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "科技资讯",
+      "published": "12-19 17:26",
+      "ts": 1797672405,
+      "summary": "IT之家 12 月 19 日消息，据中国航天科技集团，12 月 19 日 01 时 12 分，长征六号改运载火箭在太原卫星发射中心点火起飞，随后成功将遥感五十号 05 星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。IT之家查询获悉，遥感五十号 05 星由中国航天科技集团有限公司八院抓总研制，主要用于 国土普查、农作物估产和防灾减灾 等领域。",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 127.15,
+      "relevance": 12
+    },
+    {
+      "title": "开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展",
+      "link": "https://www.oschina.net/news/504390",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-18 15:42",
+      "ts": 1797579721,
+      "summary": "uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 30+ 种协议与 50+ 种数据库，安装包仅 20MB；",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 186,
+      "relevance": 22
+    },
+    {
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-18 07:39",
+      "ts": 1797550787,
+      "summary": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 183,
+      "relevance": 21
+    },
+    {
+      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "link": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "技术实践",
+      "published": "12-18 04:23",
+      "ts": 1797538998,
+      "summary": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 183,
+      "relevance": 21
+    },
+    {
+      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "link": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-18 04:16",
+      "ts": 1797538582,
+      "summary": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 183,
+      "relevance": 21
+    },
+    {
+      "title": "Google 将允许美国学校退出 AI Mode",
+      "link": "https://www.solidot.org/story?sid=86191",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "社区观察",
+      "published": "12-17 14:41",
+      "ts": 1797489666,
+      "summary": "一个半月前，Google 负责教育的高管 Chris Phillips 表示搜索和 AI 高度集成，无法分离，美国学校如果想要禁止 AI 那么搜索功能也将会同时被禁止。现在 Google 与 FTC 就 Children's Online Privacy Protection Act 指控达成和解，它已同意支付 10 亿美元，同时允许家长和学校禁用搜索功能中的 AI Mode 和 AI Overviews，家长同时也将有权禁用其 AI 聊天机器人 Gemini。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 176,
+      "relevance": 22
+    },
+    {
+      "title": "微信拒绝与 OpenAI Skydive 共存，若观测到就强制退出登录",
+      "link": "https://www.oschina.net/news/504363",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-17 11:35",
+      "ts": 1797478537,
+      "summary": "ChatGPT 新功能 Skydive 上线两天，撞上了第一个硬钉子：微信。12 月 14 日 OpenAI 发布 Skydive，Mac 版 ChatGPT 的新交互界面，通过语音或文字指令让 AI 直接操作电脑桌面，支持点击、打字、跨应用切换，官方称响应速度最高达旧版的 26 倍。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 176,
+      "relevance": 20
+    },
+    {
+      "title": "替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI",
+      "link": "https://www.appinn.com/motrix-2-7-1/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-19 21:53",
+      "ts": 1797688405,
+      "summary": "今年 8 月，在时隔三年后，老牌开源下载工具 Motrix 发布了 2.0 测试版。带来了重构的界面，还加入了 Server、CLI、插件系统，以及跨设备任务管理能力。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 158.63,
+      "relevance": 16
+    },
+    {
+      "title": "支持 AI Agent 管理网盘：夸克 SVIP 年末 8.5 元 / 月低过 11.11",
+      "link": "https://www.ithome.com/1/044/467.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "科技资讯",
+      "published": "12-19 12:56",
+      "ts": 1797656204,
+      "summary": "夸克 SVIP 年卡官方定价 300 元，日常大促价 158 元 / 年、25 元 / 月。今日双年卡 + 15 天卡仅需 208 元 ，折合 8.5 元 / 月 ，每年仅需 101.9 元 ： 天猫 夸克网盘 SVIP 超级会员 2 年卡 赠 15 天卡 折后 208 元 直达链接 夸克目前已经支持 AI Agent 管理网盘，接入后，直接在你的 AI 助手（比如千问、Codex 等）对话框里下指令就行。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 140.65,
+      "relevance": 15
+    },
+    {
+      "title": "[开源] 跨端原生 Rust 启动器 Lumen 发了 v0.13.0（60s 演示片）：双击 Ctrl、局域网模型、剪贴板多选连贴",
+      "link": "https://www.v2ex.com/t/1265948#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-19 18:45",
+      "ts": 1797677113,
+      "summary": "业余时间用 Rust + 原生系统壳（macOS AppKit / Windows Win32 + WebView2）写的开源启动器 Lumen（MIT，完全免费无订阅）正式发了 v0.13.0（build 85），顺手做了一支 60 秒中英双语宣传片串了一遍核心用法： B 站中文横屏： https://www.bilibili.com/video/BV1F8ULzUENy/ GitHub 仓库： https://github.com/Surfire/Lumen 交代两个透…",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 140.58,
+      "relevance": 15
+    },
+    {
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "link": "https://www.qbitai.com/2026/12/517876.html",
+      "source": "量子位",
+      "signals": [
+        "量子位"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "专业报道",
+      "published": "12-18 17:38",
+      "ts": 1797586707,
+      "summary": "Livo要做仿生大脑。",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 138,
+      "relevance": 12
+    },
+    {
+      "title": "与豆包对话——盲人摸象与物理实验对比",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=403556&do=blog&id=1565833",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "实测评价",
+      "published": "12-19 12:34",
+      "ts": 1797654882,
+      "summary": "与豆包对话——盲人摸象与物理实验对比",
+      "why": "把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 136.53,
+      "relevance": 12
+    },
+    {
+      "title": "与豆包对话——从MM实验仪器与实验结果推导运动及运动垂直方向的收缩系数",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=403556&do=blog&id=1565669",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-18 19:43",
+      "ts": 1797594238,
+      "summary": "与豆包对话——从MM实验仪器与实验结果推导运动及运动垂直方向的收缩系数",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 133,
+      "relevance": 12
+    },
+    {
+      "title": "Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星",
+      "link": "https://www.appinn.com/immich/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-18 23:25",
+      "ts": 1797607542,
+      "summary": "2026年12月18日，就在刚刚，开源、自托管照片管理工具 Immich 迎来了 4.0 大版本更新。距离 3.0 发布刚刚过去5个月。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 117,
+      "relevance": 9
+    },
+    {
+      "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
+      "link": "https://www.appinn.com/dearmob-iphone-manager-26/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "使用体验",
+      "published": "12-18 18:53",
+      "ts": 1797591192,
+      "summary": "先说一个很多人都经历过的场景：iPhone手机弹出”存储空间不足”，你打开设置一看，照片和视频占了大头。想清理，舍不得删；",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 117,
+      "relevance": 9
+    },
+    {
+      "title": "虚拟偶像粉丝圈网暴背后：央视揭秘“网络开盒”黑产链条，涉案信息达 6 亿余组",
+      "link": "https://www.ithome.com/1/044/564.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "案例复盘",
+      "published": "12-19 18:28",
+      "ts": 1797676110,
+      "summary": "IT之家 12 月 19 日消息，央视《今日说法》披露了一起粉丝圈网暴背后的“网络开盒”黑产链条。在这一案例中，演员小雨（化名）因粉丝站队纷争被“开盒”，个人信息遭公开传播，涉案人员最终被全链条打击。",
+      "why": "可练习把位置、数据和模糊关系连接起来。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 112.49,
+      "relevance": 9
+    },
+    {
+      "title": "自建相册 Immich 紧急安全更新：上传图片可能触发远程代码执行漏洞",
+      "link": "https://www.appinn.com/immich-3-4-3-rce-security-update/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-17 17:36",
+      "ts": 1797500214,
+      "summary": "2026 年 12 月 16 日，开源、自托管照片管理工具 Immich 发布了 v3.4.3 版本，修复了一个严重的远程代码执行（RCE）漏洞。开发者在更新公告中明确敦促用户尽快升级。",
+      "why": "它触及你正在使用的软件和代码边界。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 112,
+      "relevance": 8
+    },
+    {
+      "title": "「您的 Google 账号已遭停用」的解封方法",
+      "link": "https://www.v2ex.com/t/1265922#reply0",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "教程方法",
+      "published": "12-19 16:50",
+      "ts": 1797670221,
+      "summary": "1.使用非万骑的线路登录 Google 2.进行人机身份验证 3.提示使用您的手机扫描二维码，点击「试试其他方法」 或 刷新页面，就会出现「请输入电话号码，以便通过短信接收验证码。」 4.输入能够接收短信的电话号码（实测：移动⭕️、联通⭕️，电信，三号码均已开通国际长途、国际短信、国际漫游） 5.输入手机上收到的 G-开头的验证码 6.填写申诉理由 7.留个接收申诉动态消息的邮箱 8.Google 会在 1 天内给出审核结果 9.收到「申诉已获批准」的邮件后尽快登录并验证…",
+      "why": "抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 107.95,
+      "relevance": 9
+    }
+  ]
+}
