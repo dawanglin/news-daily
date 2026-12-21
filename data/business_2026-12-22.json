@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.31362v1",
+      "published_at": "2026-12-18",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "Tracing Semantic Table Annotations at Scale with MammoTab 2026",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.31350v1",
+      "published_at": "2026-12-18",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.30683v1",
+      "published_at": "2026-12-18",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.30578v1",
+      "published_at": "2026-12-18",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.30187v1",
+      "published_at": "2026-12-18",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "ODADi: Online Detection and Attribution of Forest Disturbances",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.29827v1",
+      "published_at": "2026-12-18",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.29801v1",
+      "published_at": "2026-12-18",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.29510v1",
+      "published_at": "2026-12-17",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.29421v1",
+      "published_at": "2026-12-17",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.29009v1",
+      "published_at": "2026-12-17",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "Faster, lighter, better: compressed earth observation foundation models",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.28965v1",
+      "published_at": "2026-12-17",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+      "source_name": "arXiv（论文）",
+      "source_url": "http://arxiv.org/abs/2612.28897v1",
+      "published_at": "2026-12-17",
+      "scenario": "arXiv 新论文（空间智能/GIS 方向），标题与摘要需人工复核后收录。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "MCP 规范更新：Documentation Index",
+      "source_name": "Model Context Protocol 官方",
+      "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+      "published_at": "",
+      "scenario": "MCP 官方规范 changelog，协议级变更对所有 MCP 服务端实现有影响。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "MCP 规范更新：<button type=\"button\" aria-describedby=\"_R_dqehld74t9H1_\"><svg aria-hidden=\"true",
+      "source_name": "Model Context Protocol 官方",
+      "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+      "published_at": "",
+      "scenario": "MCP 官方规范 changelog，协议级变更对所有 MCP 服务端实现有影响。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "PostGIS：Documentation",
+      "source_name": "PostGIS 官方",
+      "source_url": "https://postgis.net/documentation/",
+      "published_at": "",
+      "scenario": "PostGIS 版本与功能更新，空间数据库底座跟踪。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "PostGIS：Getting Started",
+      "source_name": "PostGIS 官方",
+      "source_url": "https://postgis.net/documentation/getting_started/",
+      "published_at": "",
+      "scenario": "PostGIS 版本与功能更新，空间数据库底座跟踪。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "PostGIS：Official Manual",
+      "source_name": "PostGIS 官方",
+      "source_url": "https://postgis.net/documentation/manual/",
+      "published_at": "",
+      "scenario": "PostGIS 版本与功能更新，空间数据库底座跟踪。",
+      "verify_status": "待核实"
+    },
+    {
+      "title": "PostGIS：Tips & Tricks",
+      "source_name": "PostGIS 官方",
+      "source_url": "https://postgis.net/documentation/tips/",
+      "published_at": "",
+      "scenario": "PostGIS 版本与功能更新，空间数据库底座跟踪。",
+      "verify_status": "待核实"
+    }
+  ]
+}

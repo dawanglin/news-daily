@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 05:55:37 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 13,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 9,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 13,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 2,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 6,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 0,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 0,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "刚刚，OpenAI发布GPT-Ada，正式吞掉具身",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082050&idx=1&sn=aa401049881c13c73b09d6cf8aac6e64",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-21 23:48",
+      "ts": 1797868080,
+      "summary": "继 GPT-6.3 Astra 和 Skydive 之后，OpenAI 又放大招了。刚刚，OpenAI 正式推出全新计划 OpenAI Voyager（旅行者），并公布了该计划的首个前沿模型——GPT-Ada。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 269.96,
+      "relevance": 37
+    },
+    {
+      "title": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
+      "link": "https://www.infoq.cn/article/rgtQHz6pDNcaW2rNQPFh?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "工具发布",
+      "published": "12-22 01:19",
+      "ts": 1797873543,
+      "summary": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 159.47,
+      "relevance": 15
+    },
+    {
+      "title": "开源一个设计 Skills 精选仓库：LinklyAI/awesome-ai-design-skills",
+      "link": "https://www.v2ex.com/t/1265498#reply7",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-17 16:35",
+      "ts": 1797496536,
+      "summary": "你有没有苦恼自己的作品长得不好看？最近一直在研究怎么优化我自己的设计 Skills，尤其是视频制作、logo、插画设计，于是想看看市面上最流行的设计类 Skills，方便参考和学习。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 170,
+      "relevance": 22
+    },
+    {
+      "title": "[开源] Nagi 一个开源自托管容器管理平台",
+      "link": "https://www.v2ex.com/t/1266437#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "工具发布",
+      "published": "12-21 21:31",
+      "ts": 1797859893,
+      "summary": "前记 很早以前就尝试过 Coolify，Dokploy 这种开源的自托管 PaaS，但是感觉还是少了点什么， 节点容器间互联，面板 UI，易用性，都感觉怪怪的，后面又尝试了 k3s，更复杂了。对于个人自托管，多个 VPS 管理，部署自己的小项目，好像没有一个好用简单的项目。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 165.2,
+      "relevance": 20
+    },
+    {
+      "title": "6.3 astra 这样算降智吗?",
+      "link": "https://www.v2ex.com/t/1266352#reply12",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "提示词",
+      "lens": "用户讨论",
+      "published": "12-21 16:11",
+      "ts": 1797840677,
+      "summary": "6.3 astra 出的鹈鹕骑车,这样应该不算降智吧,我感觉挺不错的. prompt: 创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制。",
+      "why": "保存可复用的提示结构，用同一输入做一次前后对比。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 86.42,
+      "relevance": 5
+    },
+    {
+      "title": "做了个纯网页文字武侠聊天室「天涯客栈」：Go+React，刚上线半即时肉鸽 MUD 副本，老板键一键切 CLI 并冻结战斗",
+      "link": "https://www.v2ex.com/t/1266085#reply5",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "工具发布",
+      "published": "12-20 19:22",
+      "ts": 1797765756,
+      "summary": "先放地址： https://tianyainn.com （纯网页打开即可围观大堂，无需下载客户端，无广告，无数值付费） 一直很喜欢早年网页江湖聊天室那种「挂着泡点、公屏吹水、互相点穴切磋」的低压力陪伴感，也挺喜欢 FishPi 这种偏极客的社区氛围，于是业余用 Go + React 自己磨了一个现代版文字江湖小站—— 天涯客栈（TianyaInn） 。最近一口气迭代了一波大版本，把最重头的半即时文字肉鸽 MUD、打造工坊、根骨心法和活动系统都接通了，发来 V 站分享一下，顺…",
+      "why": "可拆出一个界面、交互或游戏机制。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 140,
+      "relevance": 16
+    },
+    {
+      "title": "欢迎澄衷中学老师们参观同济大学小飞机实验室",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=39356&do=blog&id=1566081",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "概念科普",
+      "published": "12-21 12:09",
+      "ts": 1797826161,
+      "summary": "欢迎澄衷中学老师们参观同济大学小飞机实验室",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 105.08,
+      "relevance": 6
+    },
+    {
+      "title": "Bsin-PaaS 4.1 发布，一站式企业数据价值空间",
+      "link": "https://www.oschina.net/news/504416",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "工具发布",
+      "published": "12-21 10:25",
+      "ts": 1797819951,
+      "summary": "项目介绍 Bsin-PaaS（毕昇） 是 LinkLifeVerse OS 的产业 PaaS 工程底座，承载 DVS（分布式可信产业生态数据价值空间） 能力，帮助产业生态在合规前提下完成数据确权、授权流通、空间词元治理与价值分配，与 BDCM 价值体系（BADP 计分、商户让利托底的生态共建、SE 通证、BCAP 权益）协同，实现「消费创造数据 → 数据沉...",
+      "why": "可练习把位置、数据和模糊关系连接起来。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 137.5,
+      "relevance": 12
+    },
+    {
+      "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元",
+      "link": "https://www.ithome.com/1/045/392.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-21 22:00",
+      "ts": 1797861649,
+      "summary": "IT之家 12 月 21 日消息，据 Axios 援引知情人士报道，OpenAI 和 Anthropic 已向潜在合作伙伴提议付费开放未公开发布的前沿 AI 模型访问权限， 部分拟议合作的交易金额涉及九位数（即数亿美元） ，具体交易结构为定制化，会因合作伙伴与使用量而异。报道称，部分企业将这些提议视为具有胁迫性， 也有客户担心这标志着广泛、开放式前沿模型发布的终结 。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 247.37,
+      "relevance": 36
+    },
+    {
+      "title": "OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向",
+      "link": "https://www.ithome.com/1/045/391.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-21 22:00",
+      "ts": 1797861628,
+      "summary": "IT之家 12 月 21 日消息，据 OpenAI 官网 12 月 21 日发布的公告，该公司推出名为 Voyager 的全新定向合作计划，面向全球经过筛选的少数企业与研究机构提供尚未广泛开放的前沿 AI 能力；计划下首个可用模型为 GPT-Ada 。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 232.36,
+      "relevance": 33
+    },
+    {
+      "title": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=2&sn=40889a8b21bd1af8504642af250c0237",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "专业报道",
+      "published": "12-19 14:30",
+      "ts": 1797661800,
+      "summary": "OpenAI 也搞不清自家 AI 做了什么",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 199,
+      "relevance": 24
+    },
+    {
+      "title": "XXL-AI v2.1.0 发布｜AI应用开发平台（多模态支持、性能增强、工具整合/Token压缩）",
+      "link": "https://www.oschina.net/news/504409",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-20 14:34",
+      "ts": 1797748472,
+      "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【多模态】模型会话支持图片：模型会话需要传递文件给LLM时，当会话模型支持多模态时，图片直接传递给LLM处理；其他情况下仅传递给LLM的相关文件路径，LLM借助工具处理；",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 196,
+      "relevance": 24
+    },
+    {
+      "title": "GPT-Live-1.2 上线：支持全双工视频，能同时听、说、看的全新语音模型",
+      "link": "https://www.oschina.net/news/504439/openai-gpt-live-1-2",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-21 19:03",
+      "ts": 1797851020,
+      "summary": "上一代语音模型做到的是「边听边说」，GPT-Live-1.2 把这件事升级到了「边听、边说、边看」——摄像头一直开着，GPT 边看你边回答。12 月 18 日，OpenAI 发布 GPT-Live-1.2。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 195.38,
+      "relevance": 23
+    },
+    {
+      "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+      "link": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-22 01:50",
+      "ts": 1797875448,
+      "summary": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 174.64,
+      "relevance": 18
+    },
+    {
+      "title": "Anthropic 开源“类 Rust”新编程语言 Rattle，希望实现代码的端到端验证",
+      "link": "https://www.oschina.net/news/504419/anthropics-rattle",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-21 12:05",
+      "ts": 1797825957,
+      "summary": "先说一个已经发生的事，它比任何技术名词都更能解释 Rattle 为什么存在。11 月 25 日，Anthropic 工程团队发了一篇复盘，讲他们把核心的 Messages API 从 Python 重写成 Rust 的过程。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 163.06,
+      "relevance": 17
+    },
+    {
+      "title": "MIT 研究显示能从太空监视 AI 数据中心的污染排放",
+      "link": "https://www.solidot.org/story?sid=86218",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "概念科普",
+      "published": "12-21 16:30",
+      "ts": 1797841833,
+      "summary": "MIT 研究人员利用 NASA TEMPO 卫星，测量了位于田纳西州孟菲斯附近 SpaceX Colossus 2 数据中心所产生的氮氧化物污染。这项研究首次利用卫星观测数据量化了 AI 数据中心的排放量。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 159.53,
+      "relevance": 18
+    },
+    {
+      "title": "当 Agent 成为研发主体，淘宝如何重构企业级生产体系？",
+      "link": "https://www.infoq.cn/article/Ayev066zCxWVVyIE3NI7?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "教程方法",
+      "published": "12-22 01:06",
+      "ts": 1797872813,
+      "summary": "当 Agent 成为研发主体，淘宝如何重构企业级生产体系？",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 159.4,
+      "relevance": 15
+    },
+    {
+      "title": "Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态",
+      "link": "https://www.infoq.cn/article/cXyFbd5xZdo8QQX9ex86?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "教程方法",
+      "published": "12-22 00:47",
+      "ts": 1797871628,
+      "summary": "Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 159.29,
+      "relevance": 15
+    },
+    {
+      "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+      "link": "https://www.qbitai.com/2026/12/518289.html",
+      "source": "量子位",
+      "signals": [
+        "量子位"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "实测评价",
+      "published": "12-21 14:39",
+      "ts": 1797835161,
+      "summary": "把“人机共生社会”装进一个手机App",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。把它当作真实使用信号，重点核对测试条件、评论分歧和长期成本。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 155.91,
+      "relevance": 15
+    },
+    {
+      "title": "Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=1&sn=d6a365108a60ae9c5afb2474b144314f",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "专业报道",
+      "published": "12-19 14:30",
+      "ts": 1797661800,
+      "summary": "成为专业剪辑师，Agent 还缺什么？",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 154,
+      "relevance": 15
+    },
+    {
+      "title": "替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI",
+      "link": "https://www.appinn.com/motrix-2-7-1/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-19 21:53",
+      "ts": 1797688405,
+      "summary": "今年 8 月，在时隔三年后，老牌开源下载工具 Motrix 发布了 2.0 测试版。带来了重构的界面，还加入了 Server、CLI、插件系统，以及跨设备任务管理能力。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 152,
+      "relevance": 16
+    },
+    {
+      "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
+      "link": "https://www.ithome.com/1/045/412.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "工具发布",
+      "published": "12-21 23:27",
+      "ts": 1797866879,
+      "summary": "IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下 ；联席 CEO Clay Magouyrk 多次向管理层表示，云计算业务 500 人甚至更少 即可运营。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 147.85,
+      "relevance": 16
+    },
+    {
+      "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
+      "link": "https://www.ithome.com/1/045/400.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "专家观点",
+      "published": "12-21 22:37",
+      "ts": 1797863870,
+      "summary": "IT之家 12 月 21 日消息，当地时间 12 月 21 日，据彭博社报道，全球各大科技巨头正竞相招募能源与天然气领域的专家，以在争夺电力资源的激烈角逐中占据先机。最近几周， 英伟达、甲骨文、Anthropic、OpenAI、谷歌母公司 Alphabet、亚马逊以及微软纷纷发布了招聘信息 ，寻求能源交易员、合同谈判专家和工程师等人才。",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 127.57,
+      "relevance": 12
+    },
+    {
+      "title": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备",
+      "link": "https://www.solidot.org/story?sid=86221",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "专家观点",
+      "published": "12-21 20:40",
+      "ts": 1797856815,
+      "summary": "密码管理器 1Password 的一名开发者遭遇了假求职面试。对方自称在为一家欧洲大型金融科技公司招聘后端工程师，这名开发者于 11 月 14 日在个人 PC 上运行了含有恶意代码的编程测试。",
+      "why": "分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 120.92,
+      "relevance": 10
+    },
+    {
+      "title": "【青岛科技大学数据科学学院支持，ACM出版】第二届计算机技术与可持续发展国际学术会议（CTSD 2027）",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=3623968&do=blog&id=1566048",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "概念科普",
+      "published": "12-21 10:37",
+      "ts": 1797820673,
+      "summary": "【青岛科技大学数据科学学院支持，ACM出版】第二届计算机技术与可持续发展国际学术会议（CTSD 2027）",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 119.57,
+      "relevance": 9
+    },
+    {
+      "title": "TISCH3：肿瘤微环境单细胞和空间转录组学的扩展资源",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=571917&do=blog&id=1565895",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "概念科普",
+      "published": "12-20 20:03",
+      "ts": 1797768194,
+      "summary": "TISCH3：肿瘤微环境单细胞和空间转录组学的扩展资源",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 118,
+      "relevance": 9
+    }
+  ]
+}
