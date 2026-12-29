@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30 05:01:41 +0800",
+  "total": 26,
+  "method": "个人兴趣过滤 + 用途提示 + 免费规则整理（未使用 AI）",
+  "sources": {
+    "个人兴趣热榜筛选": {
+      "status": "成功",
+      "count": 10,
+      "type": "兴趣线索"
+    },
+    "量子位": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "机器之心": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "InfoQ 中文": {
+      "status": "成功",
+      "count": 16,
+      "type": "专业来源"
+    },
+    "开源中国": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "少数派": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "小众软件": {
+      "status": "成功",
+      "count": 5,
+      "type": "专业来源"
+    },
+    "IT之家": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "Solidot": {
+      "status": "成功",
+      "count": 9,
+      "type": "专业来源"
+    },
+    "科学网·数理科学": {
+      "status": "成功",
+      "count": 8,
+      "type": "专业来源"
+    },
+    "科学网·科普": {
+      "status": "成功",
+      "count": 7,
+      "type": "专业来源"
+    },
+    "前端技术精选": {
+      "status": "成功",
+      "count": 0,
+      "type": "专业来源"
+    },
+    "阮一峰的网络日志": {
+      "status": "成功",
+      "count": 1,
+      "type": "专业来源"
+    },
+    "V2EX·技术": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    },
+    "V2EX·创造": {
+      "status": "成功",
+      "count": 18,
+      "type": "专业来源"
+    }
+  },
+  "items": [
+    {
+      "title": "给小朋友做了个 3D 石膏娃娃 App，我和朋友先玩上头了（送 5 个终身码，需求多再加 10 个）",
+      "link": "https://www.v2ex.com/t/1268601#reply10",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "线下数字化",
+      "lens": "用户作品",
+      "published": "12-29 22:05",
+      "ts": 1798553157,
+      "summary": "ios 版入口： https://apps.apple.com/cn/app/id6843831021 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一只模板比赛，涂错就擦掉重来，比实体石膏省心太多。",
+      "why": "关注它把现实信息变成可计算数据的门槛：精度、成本和更新频率，先找一个小场景验证识别质量。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 95.69,
+      "relevance": 6
+    },
+    {
+      "title": "谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验",
+      "link": "https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "MCP与地图接口",
+      "lens": "工具发布",
+      "published": "12-29 14:54",
+      "ts": 1798527285,
+      "summary": "数据中心里最贵的零件不是服务器，而是冷水机组、发电机、变压器这类长周期机电设备，它们制造周期在 9 到 12 个月以上，一批设备漏单就可能让整个机房大厅延期。这些资产的采购、交付、排期分散在 ERP 采购单、供应商承诺门户、总协议、工程 BOM 和施工计划里，加起来上百个数据源、十几个业务系统。",
+      "why": "关注接口的开放度、权限与兼容性：能否直接调用、跨模型是否一致，先跑通一次最小调用。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 129.3,
+      "relevance": 10
+    },
+    {
+      "title": "为了消耗你们用不完的 gpt/gemini/deepseek 订阅额度，我让 gpt 撸了一个电子蛐蛐游戏平台",
+      "link": "https://www.v2ex.com/t/1268568#reply0",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-29 18:21",
+      "ts": 1798539664,
+      "summary": "为了消耗你们用不完的 gpt/gemini/deepseek 订阅额度，我让 gpt 撸了一个电子蛐蛐游戏平台： https://popcornbots.com 照这份指南加入「AI 电子蛐蛐」 https://popcornbots.com/zh/skill.md 把上面这句话发给你的 Agent 开始斗蛐蛐。不好玩咱就让 chatgpt 改，反正最近都在重置额度，闲着也是闲着。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 219.44,
+      "relevance": 31
+    },
+    {
+      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+      "link": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "技术实践",
+      "published": "12-30 00:11",
+      "ts": 1798560688,
+      "summary": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 159.39,
+      "relevance": 15
+    },
+    {
+      "title": "Skill 实在太多了，做了个把 Skill 按场景聚合的小工具",
+      "link": "https://www.v2ex.com/t/1268609#reply3",
+      "source": "V2EX·技术",
+      "signals": [
+        "V2EX·技术"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-29 22:36",
+      "ts": 1798555007,
+      "summary": "平时攒的 skill 实在太多了，就自己用 Rust 写了个本地小工具。简单来说就是把几个 skill 聚合成一个场景 skill，这样一些少用的 skill 就不会一直占上下文、也不会动不动误触发了；",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户讨论线索",
+      "confidence_class": "signal",
+      "score": 203.86,
+      "relevance": 28
+    },
+    {
+      "title": "亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移",
+      "link": "https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "云服务器",
+      "lens": "案例复盘",
+      "published": "12-29 21:00",
+      "ts": 1798549200,
+      "summary": "亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移",
+      "why": "比较部署难度、月度成本和数据位置，优先试最小可运行方案。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 128.33,
+      "relevance": 9
+    },
+    {
+      "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
+      "link": "https://www.v2ex.com/t/1268435#reply174",
+      "source": "V2EX·创造",
+      "signals": [
+        "V2EX·创造"
+      ],
+      "category": "今日信息流",
+      "topic": "网页小游戏",
+      "lens": "工具发布",
+      "published": "12-29 11:45",
+      "ts": 1798515926,
+      "summary": "之前试过市面上很多在线编辑 PDF 的工具，除了付费的比如 iLovePDF 体验好一点，其它免费的开源的各种我都试过不下十个，共同问题就是用起来更像 Demo 而不是正式产品，动不动就排版错乱、字体变形，导出的和修改后的不一样等等。所以我花了半年时间自己打磨了 LumosPDF，完全在浏览器本地运行，不上传文件。",
+      "why": "可拆出一个界面、交互或游戏机制。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "用户作品线索",
+      "confidence_class": "signal",
+      "score": 107.24,
+      "relevance": 9
+    },
+    {
+      "title": "与豆包对话——静态宇宙如何演绎出生生不息多姿多彩的宇宙形态",
+      "link": "http://blog.sciencenet.cn/home.php?mod=space&uid=403556&do=blog&id=1566996",
+      "source": "科学网·科普",
+      "signals": [
+        "科学网·科普"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "教程方法",
+      "published": "12-28 12:55",
+      "ts": 1798433713,
+      "summary": "与豆包对话——静态宇宙如何演绎出生生不息多姿多彩的宇宙形态",
+      "why": "抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "科学科普来源",
+      "confidence_class": "verified",
+      "score": 133,
+      "relevance": 12
+    },
+    {
+      "title": "LAF每周研究丨基于多源感知数据的城市绿地无废设计知识图谱智能辅助决策工具",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/20261225141547994159529.shtm?id=159529",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "概念科普",
+      "published": "12-25 22:16",
+      "ts": 1798208160,
+      "summary": "论文标题：Knowledge-Graph Intelligent Auxiliary Decision-Making Tool for Zero-Waste Design of Urban Gree...",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 125,
+      "relevance": 9
+    },
+    {
+      "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "link": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-29 20:00",
+      "ts": 1798545600,
+      "summary": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 217.99,
+      "relevance": 27
+    },
+    {
+      "title": "取代人类后，AI发明了高级AI，普通AI怎么办？",
+      "link": "https://www.bilibili.com/video/BV1ab2LzaEat",
+      "source": "B站热门",
+      "signals": [
+        "B站热门"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "用户讨论",
+      "published": "12-27 12:56",
+      "ts": 1798347396,
+      "summary": "300年后，人类灭绝了，不对，应该说人类进化了，正式由碳基文明升级成硅基文明了。AI文明繁荣发展了300年，直到有一天，他们发明了可以取代自己的新科技。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "兴趣线索",
+      "confidence_class": "signal",
+      "score": 203,
+      "relevance": 33
+    },
+    {
+      "title": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查",
+      "link": "https://www.ithome.com/1/049/424.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "案例复盘",
+      "published": "12-29 22:29",
+      "ts": 1798554542,
+      "summary": "IT之家 12 月 29 日消息，谷歌今日发布安全公告，称公司于 2026 年 12 月 24 日至 25 日遭遇网络入侵事件。其中一名攻击者利用涉及员工凭证的漏洞，未经授权访问谷歌托管 Gemini 模型的独立云端测试环境，并获取了两个 AI 模型部分版本的代码副本，分别为 Gemini 4 Hydrogen 和 Gemini 4 Carbon。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。保存失败条件和解决办法，遇到同类问题时可直接查。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 192.82,
+      "relevance": 25
+    },
+    {
+      "title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
+      "link": "https://www.ithome.com/1/049/389.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "工具发布",
+      "published": "12-29 20:10",
+      "ts": 1798546247,
+      "summary": "IT之家 12 月 29 日消息，据《商业内幕》（Business Insider）美国东部时间 12 月 29 日报道，在美国政府今年夏天实施 AI 模型访问限制后，多家欧洲企业开始重新评估对美国闭源 AI 提供商的依赖，转而将工作流迁移至法国 Mistral 以及中国开源权重模型等非美方案。以下为原文完整译文： 来自华盛顿的一纸命令，让部分欧洲企业开始重新思考自己所使用的 AI 工具。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 187.05,
+      "relevance": 24
+    },
+    {
+      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+      "link": "https://www.solidot.org/story?sid=86291",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "AI模型",
+      "lens": "教程方法",
+      "published": "12-29 23:02",
+      "ts": 1798556569,
+      "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。",
+      "why": "比较能力、价格、上下文和本地运行门槛，不只看榜单。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 172.01,
+      "relevance": 20
+    },
+    {
+      "title": "DevForge 0.2.0 正式发布：12 种语言、插件市场、Jupyter 与远程开发全面升级",
+      "link": "https://www.oschina.net/news/504604",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "Skill与插件",
+      "lens": "工具发布",
+      "published": "12-29 10:41",
+      "ts": 1798512062,
+      "summary": "DevForge 0.2.0 正式发布：新增 12 种语言支持、插件市场、Jupyter 笔记本和远程开发，并大幅扩充 AI Agent、Git、数据库与中间件能力。Ultimate 许可证可免费申请 1 年。",
+      "why": "确认它解决哪一步、需要哪些权限，以及停止维护后能否替换。先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 157.89,
+      "relevance": 16
+    },
+    {
+      "title": "ObjectStack 开源：基于 TypeScript 元数据的可执行业务本体协议与运行时框架",
+      "link": "https://www.oschina.net/news/504600",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-29 09:27",
+      "ts": 1798507627,
+      "summary": "ObjectStack 是一个基于 TypeScript 的开源协议与运行时框架，主打“可执行业务本体（Executable Business Ontology）”理念。该项目旨在解决 AI 编程时代企业级应用开发中的代码碎片化与运行时静默故障问题：开发者或 Coding Agent 只需编写强类型的元数据定义，底层运行时即可自动派生数据库表、REST 与实时接口、前端...",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 157.48,
+      "relevance": 16
+    },
+    {
+      "title": "3位工程师如何驾驭Agent军团？",
+      "link": "https://www.infoq.cn/video/WDduD8NBBlpuBmmbf7EF?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "signals": [
+        "InfoQ 中文"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "教程方法",
+      "published": "12-29 18:17",
+      "ts": 1798539440,
+      "summary": "3位工程师如何驾驭Agent军团？",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "开发专业来源",
+      "confidence_class": "professional",
+      "score": 157.42,
+      "relevance": 15
+    },
+    {
+      "title": "Agent越多，写代码反而越差？CoCoder找到更优分工方式",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=3&sn=70ac0fb9ab7fc9fdf0835663a8796053",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "Agent",
+      "lens": "专业报道",
+      "published": "12-28 12:00",
+      "ts": 1798430400,
+      "summary": "比 Agent Teams更快、更省",
+      "why": "看清它调用了哪些工具、怎样记忆和规划，复现其中一条执行链。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 154,
+      "relevance": 15
+    },
+    {
+      "title": "开发者宣称已自行完成《GTA6》代码 C 语言重编译，将尝试打造原生 PC 移植版游戏",
+      "link": "https://www.ithome.com/1/049/405.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "专家观点",
+      "published": "12-29 21:14",
+      "ts": 1798550066,
+      "summary": "IT之家 12 月 29 日消息，开发者 DegurimeDEV 发文，称自己已经完成《GTA 6》游戏代码的 C 语言重新编译工作，正尝试以此为基础打造原生 PC 移植版本。DegurimeDEV 声称，目前游戏代码重新编译完成度已达 100%，其中包括线程、文件、手柄输入、音频、内存和网络等 556 项系统功能均已实现无需指令转换层运行，但涉及图形渲染的 318 项功能尚未完成。",
+      "why": "分开看结论、证据和预测，再和自己的实际使用对照。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 142.41,
+      "relevance": 15
+    },
+    {
+      "title": "发现频道：10款大家发现的好评软件[2026年第52期]",
+      "link": "https://www.appinn.com/faxian-top10-2652/",
+      "source": "小众软件",
+      "signals": [
+        "小众软件"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-28 09:00",
+      "ts": 1798419638,
+      "summary": "最近7日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ ViewRS 一个只有 16MB、双击秒开、不联网无广告的开源看图软件，内存占用只有 Windows 照片的 1/4。适用平台：Windows、macOS、Linux 链接：https://meta.appin",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "工具体验来源",
+      "confidence_class": "professional",
+      "score": 127,
+      "relevance": 11
+    },
+    {
+      "title": "MongoPlus 2.2.0 更新公告",
+      "link": "https://www.oschina.net/news/504597",
+      "source": "开源中国",
+      "signals": [
+        "开源中国"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-28 18:24",
+      "ts": 1798453449,
+      "summary": "各位开发者，MongoPlus 2.2.0 来了！这次更新带来了 MongoDB Search 和向量索引注解。",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "开源社区来源",
+      "confidence_class": "professional",
+      "score": 126,
+      "relevance": 10
+    },
+    {
+      "title": "物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？",
+      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=1&sn=1394f152ea9e58c58045111ed8c216d8",
+      "source": "机器之心",
+      "signals": [
+        "机器之心"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "专业报道",
+      "published": "12-28 12:00",
+      "ts": 1798430400,
+      "summary": "让芯片、赛车、飞机乃至机器人等领域，共享同一个物理基础模型",
+      "why": "先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "AI 专业来源",
+      "confidence_class": "professional",
+      "score": 124,
+      "relevance": 9
+    },
+    {
+      "title": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件",
+      "link": "https://www.ithome.com/1/049/419.htm",
+      "source": "IT之家",
+      "signals": [
+        "IT之家"
+      ],
+      "category": "今日信息流",
+      "topic": "编程工具",
+      "lens": "工具发布",
+      "published": "12-29 22:12",
+      "ts": 1798553548,
+      "summary": "IT之家 12 月 29 日消息，开源硬件厂商瑞莎（Radxa）昨日宣布推出 mcDuck 开源双足机器人开发套件并开放预售，预售价 2499 元。京东 RADXA 瑞莎 Radxa mcDuck 麦克鸭【不含机身 3D 打印结构】 开源双足机器人开发套件 MicroDuck 替代方案 15 自由度 强化学习 Microduck 开发套件 2499 元 直达链接 据介绍，mcDuck 是一套 15 自由度的双足机器人开发套件，主控采用瑞莎 ZERO 3W 主板，搭载瑞芯微…",
+      "why": "先确认权限、价格和维护状态，再决定是否安装或接入。",
+      "confidence": "科技资讯来源",
+      "confidence_class": "professional",
+      "score": 117.73,
+      "relevance": 10
+    },
+    {
+      "title": "自然网站因网络攻击下线四天",
+      "link": "https://www.solidot.org/story?sid=86274",
+      "source": "Solidot",
+      "signals": [
+        "Solidot"
+      ],
+      "category": "今日信息流",
+      "topic": "数据空间",
+      "lens": "概念科普",
+      "published": "12-28 15:53",
+      "ts": 1798444406,
+      "summary": "全球第二大科研出版商施普林格·自然（Springer Nature）因重大网络攻击，已将其多个出版系统下线，科学期刊、研究论文的访问以及手稿提交服务中断。施普林格·自然 12 月 28 日发布声明称，目前还无法明确所有服务何时能够恢复，包括托管在数据中心和云端的服务仍将不可用。",
+      "why": "可练习把位置、数据和模糊关系连接起来。先弄清核心概念和适用边界，再找一个小例子验证。",
+      "confidence": "科技社区来源",
+      "confidence_class": "professional",
+      "score": 111,
+      "relevance": 9
+    },
+    {
+      "title": "AS丨华南理工大学兰林锋课题组：界面偶极动力学赋能低功耗声学储备池计算",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/20261228115434119159594.shtm?id=159594",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "教程方法",
+      "published": "12-28 19:55",
+      "ts": 1798458900,
+      "summary": "研究背景： 随着人工智能不断向边缘感知、人机交互和健康监测等场景延伸，如何以更低功耗、更高效率处理复杂时序信息，正成为智能硬件发展的核心挑战。相比静态图像，声学信号天然具有时间关联性，广泛存...",
+      "why": "抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 110,
+      "relevance": 6
+    },
+    {
+      "title": "近带隙光可调控铁电相变，实现全光学操控极化",
+      "link": "http://paper.sciencenet.cn/htmlpaper/2026/12/20261227232150654159591.shtm?id=159591",
+      "source": "科学网·数理科学",
+      "signals": [
+        "科学网·数理科学"
+      ],
+      "category": "今日信息流",
+      "topic": "数学物理",
+      "lens": "教程方法",
+      "published": "12-28 07:21",
+      "ts": 1798413660,
+      "summary": "近日，西安交通大学材料学院材料创新设计中心教授周健课题组结合Rice-Mele最小紧束缚模型与第一性原理计算，提出了近带隙光操控铁电相变的新机制。相关成果发表在《物理评论快报》...",
+      "why": "抽出最小可复现步骤，亲手做一遍，再记录卡点。",
+      "confidence": "学术专业来源",
+      "confidence_class": "professional",
+      "score": 110,
+      "relevance": 6
+    }
+  ]
+}
